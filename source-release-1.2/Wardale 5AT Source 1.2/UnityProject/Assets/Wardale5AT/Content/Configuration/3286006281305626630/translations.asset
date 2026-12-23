@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1197832823, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: translations
+  m_EditorClassIdentifier: 
+  CSV_Url: 
+  _termsJson: '[{"Data":{"Items":[{"Language":"English","Value":"Oil-fired superheated
+    steam"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech0/description"},{"Data":{"Items":[{"Language":"English","Value":"21
+    bar gauge / 450 C steam design point"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech0/type"},{"Data":{"Items":[{"Language":"English","Value":"2
+    cylinders / Walschaerts gear"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech1/description"},{"Data":{"Items":[{"Language":"English","Value":"4-6-0;
+    three coupled driving axles"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech1/type"},{"Data":{"Items":[{"Language":"English","Value":"Self-lapping
+    train air brake"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech2/description"},{"Data":{"Items":[{"Language":"English","Value":"Separate
+    independent locomotive brake"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech2/type"},{"Data":{"Items":[{"Language":"English","Value":"Enclosed
+    cab"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech3/description"},{"Data":{"Items":[{"Language":"English","Value":"Doors,
+    sliding windows and roof hatch"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech3/type"},{"Data":{"Items":[{"Language":"English","Value":"1
+    MJ battery / steam generator"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech4/description"},{"Data":{"Items":[{"Language":"English","Value":"Auxiliary
+    electrical supply; no traction motor"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech4/type"},{"Data":{"Items":[{"Language":"English","Value":"74.310
+    t base mass"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech5/description"},{"Data":{"Items":[{"Language":"English","Value":"About
+    80.3 t with working boiler, sand and oil"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech5/type"},{"Data":{"Items":[{"Language":"English","Value":"200,000
+    complete engine + tender"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech6/description"},{"Data":{"Items":[{"Language":"English","Value":"160,000
+    engine + 40,000 tender; 75,000 operating licence"}]},"Term":"wardale5at/catalogue/PROTO5AT/tech6/type"},{"Data":{"Items":[{"Language":"English","Value":"Secondary
+    unit"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech0/description"},{"Data":{"Items":[{"Language":"English","Value":"Water
+    and oil supply to Wardale 5AT"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech0/type"},{"Data":{"Items":[{"Language":"English","Value":"Air
+    brakes"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech1/description"},{"Data":{"Items":[{"Language":"English","Value":"Train
+    brake; no independent traction"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech1/type"},{"Data":{"Items":[{"Language":"English","Value":"46,000
+    L water"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech2/description"},{"Data":{"Items":[{"Language":"English","Value":"Tender
+    tank capacity"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech2/type"},{"Data":{"Items":[{"Language":"English","Value":"8,235
+    L diesel oil"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech3/description"},{"Data":{"Items":[{"Language":"English","Value":"7,000
+    kg at 0.85 kg/L"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech3/type"},{"Data":{"Items":[{"Language":"English","Value":"3
+    MJ battery"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech4/description"},{"Data":{"Items":[{"Language":"English","Value":"Auxiliary
+    electrical supply; no traction motor"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech4/type"},{"Data":{"Items":[{"Language":"English","Value":"27.000
+    t base mass"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech5/description"},{"Data":{"Items":[{"Language":"English","Value":"80.000
+    t with full water and oil"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech5/type"},{"Data":{"Items":[{"Language":"English","Value":"Master
+    oil shutoff / 40,000 tender"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech6/description"},{"Data":{"Items":[{"Language":"English","Value":"200,000
+    engine + tender; 75,000 operating licence"}]},"Term":"wardale5at/catalogue/PROTO5AT_tender/tech6/type"}]'
+  Terms:
+  - Term: wardale5at/catalogue/PROTO5AT/tech0/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Oil-fired superheated steam
+  - Term: wardale5at/catalogue/PROTO5AT/tech0/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 21 bar gauge / 450 C steam design point
+  - Term: wardale5at/catalogue/PROTO5AT/tech1/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 2 cylinders / Walschaerts gear
+  - Term: wardale5at/catalogue/PROTO5AT/tech1/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 4-6-0; three coupled driving axles
+  - Term: wardale5at/catalogue/PROTO5AT/tech2/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Self-lapping train air brake
+  - Term: wardale5at/catalogue/PROTO5AT/tech2/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Separate independent locomotive brake
+  - Term: wardale5at/catalogue/PROTO5AT/tech3/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Enclosed cab
+  - Term: wardale5at/catalogue/PROTO5AT/tech3/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Doors, sliding windows and roof hatch
+  - Term: wardale5at/catalogue/PROTO5AT/tech4/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 1 MJ battery / steam generator
+  - Term: wardale5at/catalogue/PROTO5AT/tech4/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Auxiliary electrical supply; no traction motor
+  - Term: wardale5at/catalogue/PROTO5AT/tech5/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 74.310 t base mass
+  - Term: wardale5at/catalogue/PROTO5AT/tech5/type
+    Data:
+      Items:
+      - Language: 0
+        Value: About 80.3 t with working boiler, sand and oil
+  - Term: wardale5at/catalogue/PROTO5AT/tech6/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 200,000 complete engine + tender
+  - Term: wardale5at/catalogue/PROTO5AT/tech6/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 160,000 engine + 40,000 tender; 75,000 operating licence
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech0/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Secondary unit
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech0/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Water and oil supply to Wardale 5AT
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech1/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Air brakes
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech1/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Train brake; no independent traction
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech2/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 46,000 L water
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech2/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Tender tank capacity
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech3/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 8,235 L diesel oil
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech3/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 7,000 kg at 0.85 kg/L
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech4/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 3 MJ battery
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech4/type
+    Data:
+      Items:
+      - Language: 0
+        Value: Auxiliary electrical supply; no traction motor
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech5/description
+    Data:
+      Items:
+      - Language: 0
+        Value: 27.000 t base mass
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech5/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 80.000 t with full water and oil
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech6/description
+    Data:
+      Items:
+      - Language: 0
+        Value: Master oil shutoff / 40,000 tender
+  - Term: wardale5at/catalogue/PROTO5AT_tender/tech6/type
+    Data:
+      Items:
+      - Language: 0
+        Value: 200,000 engine + tender; 75,000 operating licence

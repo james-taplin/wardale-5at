@@ -1,0 +1,5 @@
+JimTaplin releases the first-party 5AT code and authored assets under
+The Unlicense, matching the public mod-page choice. This does not
+relicense Derail Valley, CCL or other third-party software/assets.
+Those retain their own notices and terms. The game and loader are
+separate requirements, not bundled runtime assemblies.

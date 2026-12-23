@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1615646900, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT-page
+  m_EditorClassIdentifier: 
+  HeaderColour: {r: 0.60784316, g: 0.6627451, b: 0.6784314, a: 1}
+  PageName:
+    Items:
+    - Language: 0
+      Value: Wardale 5AT
+  ConsistUnits: 1/2
+  HasNickname: 1
+  Nickname:
+    Items:
+    - Language: 0
+      Value: Proposed design / game adaptation
+  ProductionYears: 
+  Type: 1
+  Role1: 21
+  Role2: 0
+  ShowLoadRatings: 0
+  LoadFlat:
+    Tonnage: 1200
+    Rating: 1
+  LoadIncline:
+    Tonnage: 300
+    Rating: 2
+  LoadInclineWet:
+    Tonnage: 250
+    Rating: 2
+  DiagramLayout: {fileID: 1160412961122851733, guid: 6e41b9d681b2ab4468a2d89cd6e48614,
+    type: 3}
+  DiagramExtras:
+    Length: 12366
+    Width: 3052
+    Height: 3950
+    IsThinVehicle: 0
+    HasFrontBumper: 1
+    HasRearBumper: 0
+  TechList:
+    Tech1:
+      Icon: 16
+      Description: wardale5at/catalogue/PROTO5AT/tech0/description
+      Type: wardale5at/catalogue/PROTO5AT/tech0/type
+    Tech2:
+      Icon: 13
+      Description: wardale5at/catalogue/PROTO5AT/tech1/description
+      Type: wardale5at/catalogue/PROTO5AT/tech1/type
+    Tech3:
+      Icon: 5
+      Description: wardale5at/catalogue/PROTO5AT/tech2/description
+      Type: wardale5at/catalogue/PROTO5AT/tech2/type
+    Tech4:
+      Icon: 2
+      Description: wardale5at/catalogue/PROTO5AT/tech3/description
+      Type: wardale5at/catalogue/PROTO5AT/tech3/type
+    Tech5:
+      Icon: 1
+      Description: wardale5at/catalogue/PROTO5AT/tech4/description
+      Type: wardale5at/catalogue/PROTO5AT/tech4/type
+    Tech6:
+      Icon: 1
+      Description: wardale5at/catalogue/PROTO5AT/tech5/description
+      Type: wardale5at/catalogue/PROTO5AT/tech5/type
+    Tech7:
+      Icon: 17
+      Description: wardale5at/catalogue/PROTO5AT/tech6/description
+      Type: wardale5at/catalogue/PROTO5AT/tech6/type
+  HidePrice: 0
+  EaseOfOperation:
+    TotalScoreDisplay: 0
+    LearningSimplicity:
+      ScoreType: 1
+      Value: 0
+    BrakeOperation:
+      ScoreType: 1
+      Value: 0
+    WarningSystems:
+      ScoreType: 1
+      Value: 0
+    MisuseTolerance:
+      ScoreType: 1
+      Value: 0
+    RemoteConnectivity:
+      ScoreType: 1
+      Value: 0
+    ControlsLayout:
+      ScoreType: 1
+      Value: 0
+    ItemStorage:
+      ScoreType: 1
+      Value: 0
+    ReversingComfort:
+      ScoreType: 1
+      Value: 0
+    LightingOperation:
+      ScoreType: 1
+      Value: 0
+    SoundComfort:
+      ScoreType: 1
+      Value: 0
+  Maintenance:
+    TotalScoreDisplay: 0
+    EnergyEconomy:
+      ScoreType: 1
+      Value: 0
+    RepairEconomy:
+      ScoreType: 1
+      Value: 0
+    SanderAdjustability:
+      ScoreType: 1
+      Value: 0
+    WheelsLifetime:
+      ScoreType: 1
+      Value: 0
+    PowertrainLifetime:
+      ScoreType: 1
+      Value: 0
+    CollisionToughness:
+      ScoreType: 1
+      Value: 0
+  Hauling:
+    TotalScoreDisplay: 0
+    LoadRating:
+      ScoreType: 1
+      Value: 0
+    TopSpeed:
+      ScoreType: 1
+      Value: 0
+    AdhesionControl:
+      ScoreType: 1
+      Value: 0
+    HeatManagement:
+      ScoreType: 1
+      Value: 0
+    Range:
+      ScoreType: 1
+      Value: 0
+    CruiseDrivingEase:
+      ScoreType: 1
+      Value: 0
+    HillclimbDrivingEase:
+      ScoreType: 1
+      Value: 0
+    DynamicBraking:
+      ScoreType: 1
+      Value: 0
+  Shunting:
+    TotalScoreDisplay: 0
+    Visibility:
+      ScoreType: 1
+      Value: 0
+    Responsiveness:
+      ScoreType: 1
+      Value: 0
+    ShuntAcceleration:
+      ScoreType: 1
+      Value: 0
+    AccelerationDrivingEase:
+      ScoreType: 1
+      Value: 0
+    SoloBraking:
+      ScoreType: 1
+      Value: 0
+    CompressorStrength:
+      ScoreType: 1
+      Value: 0
+    Compactness:
+      ScoreType: 1
+      Value: 0
+    OutsideAccess:
+      ScoreType: 1
+      Value: 0
+  _pageNameJson: '{"Items":[{"Language":"English","Value":"Wardale 5AT"}]}'
+  _nicknameJson: '{"Items":[{"Language":"English","Value":"Proposed design / game
+    adaptation"}]}'
+  _loadJson: '{"Rating":"Medium","Tonnage":1200}'
+  _loadInclineJson: '{"Rating":"Bad","Tonnage":300}'
+  _loadInclineWetJson: '{"Rating":"Bad","Tonnage":250}'
+  _diagramJson: '{"HasFrontBumper":true,"HasRearBumper":false,"Height":3950,"IsThinVehicle":false,"Length":12366,"Width":3052}'
+  _techJson: '{"Tech1":{"Description":"wardale5at/catalogue/PROTO5AT/tech0/description","Icon":"SteamEngine","Type":"wardale5at/catalogue/PROTO5AT/tech0/type"},"Tech2":{"Description":"wardale5at/catalogue/PROTO5AT/tech1/description","Icon":"MechanicalTransmission","Type":"wardale5at/catalogue/PROTO5AT/tech1/type"},"Tech3":{"Description":"wardale5at/catalogue/PROTO5AT/tech2/description","Icon":"CompressedAirBrakeSystem","Type":"wardale5at/catalogue/PROTO5AT/tech2/type"},"Tech4":{"Description":"wardale5at/catalogue/PROTO5AT/tech3/description","Icon":"ClosedCab","Type":"wardale5at/catalogue/PROTO5AT/tech3/type"},"Tech5":{"Description":"wardale5at/catalogue/PROTO5AT/tech4/description","Icon":"Generic","Type":"wardale5at/catalogue/PROTO5AT/tech4/type"},"Tech6":{"Description":"wardale5at/catalogue/PROTO5AT/tech5/description","Icon":"Generic","Type":"wardale5at/catalogue/PROTO5AT/tech5/type"},"Tech7":{"Description":"wardale5at/catalogue/PROTO5AT/tech6/description","Icon":"UnitEffect","Type":"wardale5at/catalogue/PROTO5AT/tech6/type"}}'
+  _easeScore: '{"BrakeOperation":{"ScoreType":"NotApplicable","Value":0},"ControlsLayout":{"ScoreType":"NotApplicable","Value":0},"ItemStorage":{"ScoreType":"NotApplicable","Value":0},"LearningSimplicity":{"ScoreType":"NotApplicable","Value":0},"LightingOperation":{"ScoreType":"NotApplicable","Value":0},"MisuseTolerance":{"ScoreType":"NotApplicable","Value":0},"RemoteConnectivity":{"ScoreType":"NotApplicable","Value":0},"ReversingComfort":{"ScoreType":"NotApplicable","Value":0},"SoundComfort":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","WarningSystems":{"ScoreType":"NotApplicable","Value":0}}'
+  _maintScore: '{"CollisionToughness":{"ScoreType":"NotApplicable","Value":0},"EnergyEconomy":{"ScoreType":"NotApplicable","Value":0},"PowertrainLifetime":{"ScoreType":"NotApplicable","Value":0},"RepairEconomy":{"ScoreType":"NotApplicable","Value":0},"SanderAdjustability":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","WheelsLifetime":{"ScoreType":"NotApplicable","Value":0}}'
+  _haulScore: '{"AdhesionControl":{"ScoreType":"NotApplicable","Value":0},"CruiseDrivingEase":{"ScoreType":"NotApplicable","Value":0},"DynamicBraking":{"ScoreType":"NotApplicable","Value":0},"HeatManagement":{"ScoreType":"NotApplicable","Value":0},"HillclimbDrivingEase":{"ScoreType":"NotApplicable","Value":0},"LoadRating":{"ScoreType":"NotApplicable","Value":0},"Range":{"ScoreType":"NotApplicable","Value":0},"TopSpeed":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None"}'
+  _shuntScore: '{"AccelerationDrivingEase":{"ScoreType":"NotApplicable","Value":0},"Compactness":{"ScoreType":"NotApplicable","Value":0},"CompressorStrength":{"ScoreType":"NotApplicable","Value":0},"OutsideAccess":{"ScoreType":"NotApplicable","Value":0},"Responsiveness":{"ScoreType":"NotApplicable","Value":0},"ShuntAcceleration":{"ScoreType":"NotApplicable","Value":0},"SoloBraking":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","Visibility":{"ScoreType":"NotApplicable","Value":0}}'

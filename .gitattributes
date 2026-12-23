@@ -1,0 +1,4 @@
+* -text
+# Too big for ordinary Git; everything else is kept in it so that cloning needs no download allowance
+**/5AT128_geometry_AO_engine_linear_G_R_B_LODs.asset filter=lfs diff=lfs merge=lfs -text
+**/5AT128_geometry_AO_hardware_linear_G_R_B_LODs.asset filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,12 @@
+"""Finalize native marker-source fallback and nonrecursive Unity JSON DTO."""
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+p=ROOT/'unity_src/Editor/Proto5ATArtwork106.cs';s=p.read_text()
+a='var data=lip?level.lips:level;if(data==null)continue;'
+b='var data=lip?level.lips:new FrontLeaf106{positions=level.positions,normals=level.normals,triangles=level.triangles};if(data==null)throw new Exception("Required fitted lip geometry missing");'
+assert s.count(a)==1;s=s.replace(a,b)
+a='mount.glass_front_centre-centres[mount.name]'
+b='mount.glass_front_centre-centres[centres.ContainsKey(mount.name)?mount.name:mount.name.Replace("_red_","_white_")]'
+assert s.count(a)==1;s=s.replace(a,b)
+s=s.replace('Artwork106_v10_circular_verified','Artwork106_v11_final_optics').replace('geometry_v10_circular_verified','geometry_v11_final_optics')
+p.write_bytes(s.replace('\n','\r\n').encode());print('Native marker fallback and required lip DTO ready')

@@ -1,0 +1,91 @@
+{
+  "source": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\PROTO 5AT\\Assets\\5AT\\Electrical\\5AT_draught_fan.wav",
+  "source_sha256": "0a7aa49b828acc2e58529d59cad4695dabd34d690c6f090ca19263fbb281a1b0",
+  "source_unchanged": true,
+  "method": "Original accepted mono22050 PCM, Fourier-interpolated to mono48k for preview only. Current/proposed native response modeled with actual zero-tangent Hermite volume curves, fixed .30 master, and respective pitch curves. No RMS matching or limiter.",
+  "cues": [
+    {
+      "powered_speed": 0.25,
+      "current_starts_s": 0.0,
+      "pre4_starts_s": 3.35,
+      "current_gain": 0.082656,
+      "pre4_gain": 0.1700625,
+      "relative_gain_db": 6.266683492612196,
+      "current_pitch": 0.7875000000000001,
+      "pre4_pitch": 0.9475
+    },
+    {
+      "powered_speed": 0.3,
+      "current_starts_s": 7.0,
+      "pre4_starts_s": 10.35,
+      "current_gain": 0.100512,
+      "pre4_gain": 0.186,
+      "relative_gain_db": 5.345900589990111,
+      "current_pitch": 0.8150000000000001,
+      "pre4_pitch": 0.961
+    },
+    {
+      "powered_speed": 0.6,
+      "current_starts_s": 14.0,
+      "pre4_starts_s": 17.35,
+      "current_gain": 0.1945889212827988,
+      "pre4_gain": 0.252,
+      "relative_gain_db": 2.2456486049709814,
+      "current_pitch": 0.98,
+      "pre4_pitch": 1.042
+    },
+    {
+      "powered_speed": 1.0,
+      "current_starts_s": 21.0,
+      "pre4_starts_s": 24.35,
+      "current_gain": 0.3,
+      "pre4_gain": 0.3,
+      "relative_gain_db": 0.0,
+      "current_pitch": 1.2000000000000002,
+      "pre4_pitch": 1.15
+    }
+  ],
+  "outputs": [
+    {
+      "path": "fan_25percent_current_then_pre4.wav",
+      "sha256": "9e8db6d8f7b0bb491aaa34c2fd213d2461ad9773b09580482cb37b15b710a1d9",
+      "seconds": 7.0,
+      "peak_dbfs": -19.828748702140796,
+      "rms_dbfs": -29.846659459178714,
+      "clipped_samples": 0
+    },
+    {
+      "path": "fan_30percent_current_then_pre4.wav",
+      "sha256": "90235fd83146ced14e3a82278dbd2d0631241f8bfbd4e772b9862a21756ea413",
+      "seconds": 7.0,
+      "peak_dbfs": -19.050879951173073,
+      "rms_dbfs": -28.845007367242786,
+      "clipped_samples": 0
+    },
+    {
+      "path": "fan_60percent_current_then_pre4.wav",
+      "sha256": "8c4aafddff83103ec6d01a9c492a5fdce35df2c21bda7ddd1bdf5b87d25f3c7b",
+      "seconds": 7.0,
+      "peak_dbfs": -16.415930818343444,
+      "rms_dbfs": -25.266349515340497,
+      "clipped_samples": 0
+    },
+    {
+      "path": "fan_100percent_current_then_pre4.wav",
+      "sha256": "bcd6cf11a5ee49af39bcbce02cc0ab673e04dc5fbde5d89e45851ddb027e0be0",
+      "seconds": 7.0,
+      "peak_dbfs": -14.898025628860339,
+      "rms_dbfs": -22.752750448117368,
+      "clipped_samples": 0
+    },
+    {
+      "path": "all_current_then_pre4_at_25_30_60_100percent.wav",
+      "sha256": "781b6075e77e007d053ab8a8b7edfc5b0e198dfca88de35b0cbcc0d9ebf0eb65",
+      "seconds": 28.0,
+      "peak_dbfs": -14.898025628860339,
+      "rms_dbfs": -25.759251400051774,
+      "clipped_samples": 0
+    }
+  ],
+  "limits": "Direct raw response preview. Native spatial rolloff, cabin/Engine mixer, other locomotive noises, listener hardware and actual electrical/smoothed-state trajectory excluded. Does not establish in-game audibility."
+}

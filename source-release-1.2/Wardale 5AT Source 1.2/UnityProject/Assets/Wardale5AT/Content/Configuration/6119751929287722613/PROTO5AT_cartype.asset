@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -701297949, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT_cartype
+  m_EditorClassIdentifier: 
+  KindSelection: 2
+  id: PROTO5AT
+  carIdPrefix: '-'
+  IsSteamLocomotive: 1
+  localizationKey: ccl/car/PROTO5AT
+  NameTranslations:
+    Items:
+    - Language: 0
+      Value: Wardale 5AT
+  NameTranslationJson: '[{"Language":"English","Value":"Wardale 5AT"}]'
+  liveries:
+  - {fileID: 11400000, guid: fd5b2e4c18c0f7f42ad51c8237692581, type: 2}
+  mass: 74309.74
+  bogieSuspensionMultiplier: 1
+  rollingResistanceCoefficient: 0.002
+  wheelSlidingFrictionCoefficient: 0.13
+  wheelslipFrictionCoefficient: 0.31005773
+  brakes:
+    hasCompressor: 1
+    hasMainResConnections: 0
+    brakeValveType: 1
+    hasIndependentBrake: 1
+    hasHandbrake: 1
+    ignoreOverheating: 0
+    brakeCylinderPressureCalculation: 0
+    brakingForcePerBogieMultiplier: 0.82731
+    TrainBrakeCurveType: 0
+    TrainBrakeCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    IndBrakeCurveType: 1
+    IndBrakeCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  damage:
+    maxHealth: 8000
+    damageResistance: 50
+    damageMultiplier: 1
+    fireResistance: 7.5
+    fireDamageMultiplier: 1
+    damageTolerance: 0.01
+    ignoreDamage: 0
+    wheelsHP: 0
+    mechanicalPowertrainHP: 0
+    electricalPowertrainHP: 0
+    bodyPrice: 120000
+    wheelsPrice: 20000
+    electricalPowertrainPrice: 0
+    mechanicalPowertrainPrice: 20000
+  wheelRadius: 0.94
+  useDefaultWheelRotation: 1
+  UseCustomGauge: 0
+  Gauge: 1435
+  unusedCarDeletePreventionMode: 0
+  CargoSetup: {fileID: 0}
+  SimAudioPrefab: {fileID: 356647377524015137, guid: 041a73d6e060f414b8e78bbba6a629ce,
+    type: 3}
+  HUDLayout: {fileID: 11400000, guid: 5808515f0e7b89c4b9ba62649d8c9931, type: 2}
+  GeneralLicense: WARDALE5AT
+  JobLicenses: []
+  TutorialType: 0
+  Tutorial: {fileID: 0}
+  brakesJson: '{"brakeCylinderPressureCalculation":"Regular","brakeValveType":"SelfLap","brakingForcePerBogieMultiplier":0.82731,"hasCompressor":true,"hasHandbrake":true,"hasIndependentBrake":true,"hasMainResConnections":false,"ignoreOverheating":false,"IndBrakeCurve":{"keys":[],"postWrapMode":"ClampForever","preWrapMode":"ClampForever"},"IndBrakeCurveType":"LocoDefault","TrainBrakeCurve":{"keys":[],"postWrapMode":"ClampForever","preWrapMode":"ClampForever"},"TrainBrakeCurveType":"Linear"}'
+  damageJson: '{"bodyPrice":120000,"damageMultiplier":1,"damageResistance":50,"damageTolerance":0.01,"electricalPowertrainHP":0,"electricalPowertrainPrice":0,"fireDamageMultiplier":1,"fireResistance":7.5,"ignoreDamage":false,"maxHealth":8000,"mechanicalPowertrainHP":0,"mechanicalPowertrainPrice":20000,"wheelsHP":0,"wheelsPrice":20000}'

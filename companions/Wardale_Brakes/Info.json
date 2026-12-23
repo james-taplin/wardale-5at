@@ -1,0 +1,11 @@
+{
+  "Id": "Wardale_Brakes",
+  "DisplayName": "Wardale Brakes (5AT)",
+  "Author": "James",
+  "Version": "0.1.1",
+  "ManagerVersion": "0.27.3",
+  "AssemblyName": "Wardale_Brakes.dll",
+  "EntryMethod": "WardaleBrakes.Main.Load",
+  "Requirements": ["PROTO5AT"],
+  "LoadAfter": ["DVCustomCarLoader", "PROTO5AT"]
+}

@@ -1,0 +1,36 @@
+PROTO 5AT - PAINT KIT, UV LAYOUT 2 (Wardale 5AT 0.9 and later)
+
+Layout 2 replaces layout 1. Skins made on the UV1 kit do not fit 0.9.
+Three independent 4096 x 4096 sheets, re-packed so detail is far sharper:
+  Exterior/engine  locomotive exterior, running gear, backhead   ~189 px/m
+  Exterior/tender  tender, fittings, articulated connection       ~302 px/m
+  Cab/cab          cab interior lining, controls, fittings         ~490 px/m
+Undersides and faces turned in between the frames get roughly half density.
+Islands keep their layout-1 shape and orientation (only moved and scaled), so
+tangent-space normals behave the same way as before.
+
+FILES PER SHEET
+  UV_wire_4K.png / UV_wire_2K.png   transparent wireframe overlay
+  Part_colours_4K.png               each part in its own guide colour
+                                    (part_legend.json lists them)
+  5AT_<sheet>_albedo/metallic/normal_4K.png
+                                    the Wardale Blue Service / shared cab maps
+                                    as a starting point (4K). The 0.9 built-in DVRT New / DVRT
+                                    paints are the original art at 2K.
+3D Preview/5AT_paint_reference_uv2.obj  static LOD0 reference with UV2 coords
+
+MAP RULES (unchanged)
+Albedo sRGB RGBA, opaque. Metallic: R metallic (Skin Manager reads it as sRGB,
+so store gamma-encoded), G 255, A linear smoothness. Normal: tangent space,
+OpenGL (green up). Keep 4096 x 4096 and paint ~8 px past island edges into
+the padding without crossing into a neighbour.
+
+SKIN MANAGER
+Name the files 5AT_engine_*.png, 5AT_tender_*.png, 5AT_cab_*.png exactly.
+Engine folder: engine + cab maps, CarId PROTO5AT. Tender folder: tender maps,
+CarId PROTO5AT_tender. Add "PROTO5AT-0.9.0" to Info.json Requirements so the
+skin never loads on a layout-1 locomotive.
+
+0.9 also has a tiled surface-detail layer on the engine/tender materials
+(_DetailAlbedoMap 5AT_detail_albedo, _DetailNormalMap 5AT_detail_normal).
+A skin may override those two by shipping PNGs with the same names.

@@ -1,0 +1,115 @@
+SKIN MANAGER 4.4.1 / CCL: PRECISE HANDOFF FOR THE PATCH SESSION
+Updated 16 October 2026. No Skin Manager files changed here.
+
+CURRENT SCOPE / RELEASE STATE
+Installed 5AT remains 0.9.6 with the separate 2K companion. On 16 October James
+explicitly authorized a unified 0.9.7 main mod with its own small paint-loader
+DLL. That candidate is at build_out/release097_integrated, not yet installed.
+It excludes its code mod from SM's early scan, then invokes SM's exact existing
+single-mod loader after CCL activation. No Harmony/global SM patch is included.
+The former instruction below to keep separate packaging has been superseded.
+Dads Toolbox 0.4.0 is now installed and the latest log reports both independent
+SM guards active; it remains optional and is not bundled with the locomotive.
+See HANDOFF.md checkpoint 70 for the current implementation and test limits.
+
+ISSUE 1 - EMBEDDED SKINS ARE DISCARDED BEFORE CCL REGISTERS THEIR VEHICLES
+
+Confirmed with installed SM 4.4.1 and CCL 3.1.9. Relevant CCL 3.1.11 startup
+and registration ordering is unchanged in the inspected binaries.
+
+1. CCL Info.json deliberately loads after SkinManagerMod. SM consequently
+   subscribes UnityModManager.toggleModsListen before CCL's CarManager.
+2. A normal data-only vehicle mod (PROTO5AT, no EntryMethod) becomes Active.
+3. SM Main.OnModToggle -> SkinProvider.HandleModToggle -> ReloadSkinMod scans
+   that same mod's embedded skin.json definitions immediately.
+4. SkinConfig.LoadFromFile resolves CarId immediately against
+   Globals.G.Types.Liveries. Neither PROTO5AT nor PROTO5AT_tender exists yet.
+   It reports Unknown livery id and returns null; the six configs are discarded.
+5. The next toggle listener is CCL CarManager.HandleModToggled. It imports
+   ccl_bundle, registers the vehicle liveries and recalculates type caches.
+6. SM's CCL bridge registers paint substitutions/support but does not rescan
+   the rejected configs. A later unrelated mod activation scans that later
+   mod, not PROTO5AT. ReloadSkinsForType cannot recover discarded configs
+   because its selection first requires a retained config with that CarId.
+
+VISIBLE RESULT
+The main body can repaint through registered CCL material substitutions.
+But SM TrainCarPatches.BeforeInitializePaint destroys the root TrainCarPaint
+components on separately loaded interior/external-interactable prefabs.
+CustomPaintTheme.Apply then needs an explicit skin for those objects. The
+missing built-in skin data leaves doors/hatches on the dirty black texture
+when the body changes to pristine blue. Separate external skin packs work
+because their own activation happens after the vehicle registration.
+
+DATA IS VALID
+Six definitions = DVRT, DVRT_New, Null x PROTO5AT, PROTO5AT_tender. Eighteen
+unchanged 2K PNGs. Their actual installed disk loader rejects them before
+registration and accepts all six after registration. Repeated panel repaint
+then passes. Existing CCL material/painter targets are complete without SM.
+
+0.9.6 DATA-ONLY WORKAROUND
+A separate PROTO5AT_BuiltinPaints data mod requires SkinManagerMod and the
+matching PROTO5AT version and loads after both. Same themes, IDs and artwork;
+no DLL. This was offered as a second main Nexus file for 0.9.6. James has now
+authorized an embedded 0.9.7 loader as described above; the system-wide SM
+correction remains independent. The standalone 0.9.6 pack stays compatible.
+
+TARGETED SM CORRECTION TO INVESTIGATE
+Defer config discovery for an activating CCL vehicle pack until CCL has
+completed synchronous registration (for example, a bounded next-frame pass
+on that same ModEntry), or retain/retry unresolved configs at the appropriate
+registration boundary. Avoid an arbitrary multi-second delay, global mod
+listener reordering, fake livery IDs or endlessly rescanning all packs.
+Do not first discard valid-but-not-yet-registered definitions permanently.
+Report genuinely invalid CarIds after the registration/retry boundary.
+
+The existing public ReloadAllSkins UI action can rescan a no-EntryMethod main
+pack after registration; this is a diagnostic/manual workaround, not automatic
+first-boot correctness. Adding an EntryMethod to the vehicle pack causes SM's
+IsPotentialSkinMod filter to exclude it, so a helper would need additional
+explicit handling. No such helper is being built by this session.
+
+REGRESSION ACCEPTANCE
+Test a full clean UMM/game boot with embedded skin.json data (no companion),
+not only a fixture that manually supplies the skin after vehicle registration.
+Test both liveries and DVRT -> DVRT_New -> DVRT, all moving panels/LODs,
+streamed cab/EI reload, save/reload, external 4K paints and SM disabled.
+Do not require changes to canonical vehicle IDs, skin artwork or paint names.
+
+ISSUE 2 - SEPARATE CONFIRMED EXPLOSION/RELOAD OVERWRITE
+
+Native TrainCarExplosion.UpdateModelToExploded disables painters, applies
+ExplosionModelHandler scorch materials, sets train.isExploded=true and calls
+RefreshLoadedPrefabsExplodedState. Loaded destroyed cab/EI replacements call
+TrainCar.InitializeObjectPaint. SM TrainCarPatches.AfterInitializePaint
+unconditionally calls TrainCarPaintPatches.ReapplyThemes. It ignores both
+isExploded and disabled paint components and reapplies ordinary CCL materials
+and skin textures over the scorch appearance.
+
+Combined controlled fixture: 42 checks / 18 appearance failures; 209 painted
+engine renderers and 29 painted tender renderers overwritten. Actual installed
+SM/native methods were executed. This is confirmed for the 5AT integration;
+no universal claim about stock locomotive destruction or destroyed meshes is
+established. James plans a stock S282 + custom-skin explosion comparison.
+
+Consider a central exploded-state guard in the SM reapplication path, then
+verify repair restores ordinary repainting, destroyed cab/EI streaming does
+not repaint scorch, and save/reload preserves the correct native state.
+Check state/enable ordering on repair; do not use a permanent suppression.
+The 5AT's deleted-object explosion references are independently corrected in
+0.9.6; that pack fix does NOT correct this SM overwrite.
+
+EVIDENCE / LOCAL PATHS
+Project: C:/Users/USER/Desktop/Derail Valley Mods/5AT
+reference/cp65_repaint_lifecycle/INVESTIGATION.md
+reference/cp65_repaint_lifecycle/fixture/checks.txt (51 checks, 0 failures)
+reference/cp65_repaint_damage/destruction_skin096_confirmed/destruction-skin-reapply.txt
+reference/cp52_before_panel_paint/native/SkinProvider.cs
+reference/cp61_native_panel_paint/native/SkinManagerMod.Main.decompiled.cs
+reference/cp61_native_panel_paint/native/SkinManagerMod.SkinConfig.decompiled.cs
+reference/cp61_native_panel_paint/native/SkinManagerMod.Patches.TrainCarPatches.decompiled.cs
+reference/cp61_native_panel_paint/native/SkinManagerMod.Patches.TrainCarPaintPatches.decompiled.cs
+reference/cp61_native_panel_paint/sm_ccl/SkinManagerMod.CCL.decompiled.cs
+
+Full-game bootstrap, live radio interaction and physical blast/streaming are
+still required. Do not describe isolated fixture success as full game testing.

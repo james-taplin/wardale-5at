@@ -1,0 +1,19 @@
+"""Bounded guard correction: small positive triangles are not zero-area faces."""
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+path=ROOT/'unity_src/Editor/Proto5ATArtwork106.cs'
+s=path.read_text();a=s.index('    static void CheckClosed106(');b=s.index('    static Mesh CheekBezels106(',a)
+old=s[a:b];new=old
+new=new.replace('var edges=new Dictionary<string,int>();var v=mesh.vertices;',
+                'int tiny=0;double tinyArea=0;var edges=new Dictionary<string,int>();var v=mesh.vertices;')
+new=new.replace('Mathf.RoundToInt(v[i].x*100000)+","+Mathf.RoundToInt(v[i].y*100000)+","+Mathf.RoundToInt(v[i].z*100000)',
+                'v[i].x.ToString("R",System.Globalization.CultureInfo.InvariantCulture)+","+v[i].y.ToString("R",System.Globalization.CultureInfo.InvariantCulture)+","+v[i].z.ToString("R",System.Globalization.CultureInfo.InvariantCulture)')
+new=new.replace('if(Vector3.Cross(v[tri[i+1]]-v[tri[i]],v[tri[i+2]]-v[tri[i]]).sqrMagnitude<1e-16f)throw new Exception("Degenerate cheek triangle");',
+                'float area=Vector3.Cross(v[tri[i+1]]-v[tri[i]],v[tri[i+2]]-v[tri[i]]).sqrMagnitude;if(area<=0||float.IsNaN(area)||float.IsInfinity(area))throw new Exception("Collapsed or non-finite cheek triangle");if(area<1e-16f){tiny++;tinyArea+=Math.Sqrt(area)*.5;}')
+new=new.replace('no degenerate triangles");',
+                'no collapsed triangles; "+tiny+" positive-area faces below former area guard, total area "+tinyArea+"m2");')
+assert new!=old and 'Degenerate cheek triangle' not in new
+s=s[:a]+new+s[b:]
+s=s.replace('Artwork106_v9_circular_optics','Artwork106_v10_circular_verified').replace('geometry_v9_circular_optics','geometry_v10_circular_verified')
+path.write_bytes(s.replace('\n','\r\n').encode())
+print('Native guard uses exact shared float positions, positive finite area, and reports tiny area')

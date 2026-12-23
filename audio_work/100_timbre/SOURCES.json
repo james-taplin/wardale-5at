@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Church Organ Emulation 2019-09-24",
+    "author": "Roberto / FreePats; Aeolus by Fons Adriaensen",
+    "url": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+    "license": "CC0 1.0",
+    "local": "sources/ChurchOrganEmulation-SFZ-20190924.tar.xz",
+    "sha256": "1f0b70a2c2af14cdf051ef2d256b3bb652e7d64c0fdc8bed06642ad2af916db9",
+    "kind": "Lossless PCM capture of emulator preset, not a real pipe recording"
+  },
+  {
+    "name": "single steam train chuff",
+    "author": "birdOfTheNorth, derived from keithpeter",
+    "url": "https://freesound.org/people/birdOfTheNorth/sounds/623817/",
+    "license": "CC0 1.0",
+    "original_url": "https://freesound.org/people/keithpeter/sounds/125211/",
+    "original_license": "CC0 1.0",
+    "local": "sources/freesound_623817_hq_preview.mp3",
+    "sha256": "35d320af6aa34c36f0e03554124cf28a666633ebcfc64afaef231ab9dc706ee7",
+    "kind": "Public HQ MP3 preview; one cleaned recorded event; derived takes are not separate field recordings"
+  },
+  {
+    "name": "steam-train-leaving-moor-st-station.wav",
+    "author": "keithpeter",
+    "url": "https://freesound.org/people/keithpeter/sounds/125211/",
+    "license": "CC0 1.0",
+    "local": "sources/freesound_125211_hq_preview.mp3",
+    "sha256": "39850849b3234e8ba3400ad51285a0d8a4df569bdd1cec84e71088c9d9a0bbe4",
+    "use": "Reference/provenance only; full field recording is not mixed into drafts"
+  }
+]

@@ -1,0 +1,295 @@
+{
+  "generator": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\tools\\synthesize_5at_hooter098.py",
+  "seed": 5098501,
+  "format": "48000 Hz mono little-endian PCM signed 16-bit WAV",
+  "native_contract": "LayeredAudio continuous whistle loop driven by exhaust.WHISTLE_FLOW_NORMALIZED. Only *_loop.wav is the native candidate; *_start.wav and *_release.wav are optional offline design studies, not required native phases.",
+  "fundamental_hz": 450.0,
+  "geometry": {
+    "model_outer_bell_diameter_m": 0.11,
+    "model_inner_bell_diameter_m": 0.09,
+    "model_central_stem_diameter_m": 0.028,
+    "crown_to_inner_lip_m": 0.182,
+    "crown_to_outer_lip_m": 0.194,
+    "crown_to_languid_disc_m": 0.218,
+    "assumed_open_end_correction_factor": 0.6,
+    "note": "Visible mouth gap is not a measured fluid jet slit. Gas composition, actual sound speed, wall temperature, slit dimensions and jet feedback are unknown."
+  },
+  "physics": {
+    "annular_equivalent_radius_m": 0.042766809560686195,
+    "effective_length_m": [
+      0.2076600857364117,
+      0.2436600857364117
+    ],
+    "quarter_wave_frequency_hz_by_assumed_sound_speed": {
+      "343": [
+        351.92468943298013,
+        412.93443415430676
+      ],
+      "400": [
+        410.40780108802346,
+        481.55619143359394
+      ],
+      "450": [
+        461.7087762240264,
+        541.7507153627931
+      ],
+      "500": [
+        513.0097513600293,
+        601.9452392919924
+      ]
+    },
+    "nominal_450hz_implied_sound_speed_m_s": [
+      373.7881543255411,
+      438.5881543255411
+    ],
+    "onset_pitch_hz": [
+      375,
+      450
+    ],
+    "interpretation": "Geometry constrains pitch to a plausible mid register. Hot steam/air-mixture sound speed is assumed. Exact tuning, harmonic balance and onset are unvalidated perceptual choices."
+  },
+  "voicing": {
+    "nominal": {
+      "harmonics": [
+        1.0,
+        0.095,
+        0.39,
+        0.045,
+        0.145,
+        0.02,
+        0.063,
+        0.012,
+        0.025
+      ],
+      "breath": 0.09,
+      "roughness": 0.01,
+      "drive": 1.06,
+      "description": "Balanced, throaty single bell; recommended starting candidate."
+    },
+    "dark": {
+      "harmonics": [
+        1.0,
+        0.065,
+        0.31,
+        0.026,
+        0.08,
+        0.011,
+        0.024,
+        0.006,
+        0.009
+      ],
+      "breath": 0.11,
+      "roughness": 0.013,
+      "drive": 0.98,
+      "description": "Same 450 Hz bell pitch, softer upper harmonics and more breath; no octave-down layer."
+    },
+    "clear": {
+      "harmonics": [
+        1.0,
+        0.115,
+        0.45,
+        0.06,
+        0.205,
+        0.032,
+        0.105,
+        0.02,
+        0.048
+      ],
+      "breath": 0.07,
+      "roughness": 0.007,
+      "drive": 1.1,
+      "description": "Same 450 Hz bell pitch, brighter odd harmonics and cleaner sustained jet."
+    }
+  },
+  "files": {
+    "5at_hooter_nominal_start.wav": {
+      "duration_seconds": 0.5,
+      "samples": 24000,
+      "peak_dbfs": -9.797701167183101,
+      "rms_dbfs": -14.107149795753479,
+      "dc": 0.0003281172114220606,
+      "clipped_samples": 0,
+      "sha256": "c8bdec99c21743f97e2ce8e0500747469a5cc23b42c5bbd8bdf7e96562ce78b2"
+    },
+    "5at_hooter_nominal_loop.wav": {
+      "duration_seconds": 4.0,
+      "samples": 192000,
+      "peak_dbfs": -9.806714401897711,
+      "rms_dbfs": -13.764923317283564,
+      "dc": 0.00036233084480320646,
+      "clipped_samples": 0,
+      "seam_step": 0.011017181920834979,
+      "seam_step_dbfs": -39.15858958472083,
+      "ordinary_sample_step_rms": 0.02059857672542788,
+      "seam_step_vs_step_rms": 0.5348516097851354,
+      "seam_slope_change": 0.001251258888515877,
+      "dominant_fundamental_hz": 450.0,
+      "below_250hz_energy_fraction": 1.2812540135838368e-05,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.84495794726024,
+        "2": 0.0051252816380408135,
+        "3": 0.11943239628797106,
+        "4": 0.0011803792063414468,
+        "5": 0.018446851313988523,
+        "6": 0.000325322074726142,
+        "7": 0.004267529798567503,
+        "8": 0.00015962698531345602,
+        "9": 0.000917620677591039
+      },
+      "sha256": "3cc700cfca3ec647e936c6318f7378cf91fff09ba0b4886a5311a7101a700275"
+    },
+    "5at_hooter_nominal_release.wav": {
+      "duration_seconds": 0.42,
+      "samples": 20160,
+      "peak_dbfs": -11.065136564658625,
+      "rms_dbfs": -22.61858414157292,
+      "dc": 7.902114060749253e-05,
+      "clipped_samples": 0,
+      "sha256": "d12eb4e9041a81be23897c2e0fbc5a8a8326cf34ffc17dc004460505d2881f2b"
+    },
+    "5at_hooter_nominal_audition.wav": {
+      "duration_seconds": 11.2,
+      "samples": 537600,
+      "peak_dbfs": -9.253316233336346,
+      "rms_dbfs": -17.008297875936698,
+      "dc": 0.00019238951255037373,
+      "clipped_samples": 0,
+      "sha256": "5346abece6b15df3f38bc8e638482213aa9a996e5a0cdaec93903b3fdadf3822"
+    },
+    "5at_hooter_dark_start.wav": {
+      "duration_seconds": 0.5,
+      "samples": 24000,
+      "peak_dbfs": -9.677332980011972,
+      "rms_dbfs": -14.085743641140361,
+      "dc": 0.00018556398205511656,
+      "clipped_samples": 0,
+      "sha256": "7014ad5ebb433080da9873deec9500cfb431677c532e456e47aadee3e8fecd2b"
+    },
+    "5at_hooter_dark_loop.wav": {
+      "duration_seconds": 4.0,
+      "samples": 192000,
+      "peak_dbfs": -9.157693601743325,
+      "rms_dbfs": -13.76492288065694,
+      "dc": 0.00020774124245938493,
+      "clipped_samples": 0,
+      "seam_step": 0.014618366039002656,
+      "seam_step_dbfs": -36.70202335454271,
+      "ordinary_sample_step_rms": 0.018132063151765652,
+      "seam_step_vs_step_rms": 0.8062163647222924,
+      "seam_slope_change": 0.002014221625415813,
+      "dominant_fundamental_hz": 450.0,
+      "below_250hz_energy_fraction": 1.387157389433324e-05,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.894065582998073,
+        "2": 0.0028371924351245246,
+        "3": 0.08480261774944554,
+        "4": 0.0005780648990740221,
+        "5": 0.007158340550658023,
+        "6": 0.0001700052333504114,
+        "7": 0.0009617875865633533,
+        "8": 7.014602272689228e-05,
+        "9": 0.00017454456085944
+      },
+      "sha256": "11a3392fbe99a855a89631ac747ed2302beccae1a4b01cec992ce05cd9bb4984"
+    },
+    "5at_hooter_dark_release.wav": {
+      "duration_seconds": 0.42,
+      "samples": 20160,
+      "peak_dbfs": -11.161377454203429,
+      "rms_dbfs": -22.56859543295613,
+      "dc": 4.883718423636666e-05,
+      "clipped_samples": 0,
+      "sha256": "422ee07601f9bf959746dbff84c980736c6f3b4fffb2c750a8e078e4ee753bd2"
+    },
+    "5at_hooter_dark_audition.wav": {
+      "duration_seconds": 11.2,
+      "samples": 537600,
+      "peak_dbfs": -9.049576941143773,
+      "rms_dbfs": -16.986312582089877,
+      "dc": 0.00011047371175558455,
+      "clipped_samples": 0,
+      "sha256": "98ed27c4661e891524684f0dfd422404cf490bafad0ffbeb82611a341ea9016a"
+    },
+    "5at_hooter_clear_start.wav": {
+      "duration_seconds": 0.5,
+      "samples": 24000,
+      "peak_dbfs": -9.821483535768335,
+      "rms_dbfs": -14.124801312124998,
+      "dc": 0.0004298938973153882,
+      "clipped_samples": 0,
+      "sha256": "2e7254c73e2096bb2831bdb97d56f6d0d1459f8e3423a82d13e79d71d57e4b51"
+    },
+    "5at_hooter_clear_loop.wav": {
+      "duration_seconds": 4.0,
+      "samples": 192000,
+      "peak_dbfs": -9.808354177178787,
+      "rms_dbfs": -13.764923141355583,
+      "dc": 0.0004719736765139724,
+      "clipped_samples": 0,
+      "seam_step": 0.008087405011139276,
+      "seam_step_dbfs": -41.8438161440978,
+      "ordinary_sample_step_rms": 0.023334447698644227,
+      "seam_step_vs_step_rms": 0.3465865194496266,
+      "seam_slope_change": 0.0003051850947599355,
+      "dominant_fundamental_hz": 450.0,
+      "below_250hz_energy_fraction": 1.416279271419113e-05,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.8016682711920409,
+        "2": 0.006550512051604865,
+        "3": 0.14377157548424727,
+        "4": 0.00154892346786932,
+        "5": 0.030838664616783182,
+        "6": 0.0005265996100827221,
+        "7": 0.00920289685037821,
+        "8": 0.0002926335757160849,
+        "9": 0.0025329525405862257
+      },
+      "sha256": "a40c39243b2edcaf17d131bffe0dbe17294425f5a1a21d36e481bce7c691d8b7"
+    },
+    "5at_hooter_clear_release.wav": {
+      "duration_seconds": 0.42,
+      "samples": 20160,
+      "peak_dbfs": -10.737819613579205,
+      "rms_dbfs": -22.656929240922214,
+      "dc": 0.00010081553450262837,
+      "clipped_samples": 0,
+      "sha256": "ac72dbeda4c402add09af4344735bc6c6834e8c7b3b0be0f0582a72b1288f097"
+    },
+    "5at_hooter_clear_audition.wav": {
+      "duration_seconds": 11.2,
+      "samples": 537600,
+      "peak_dbfs": -9.509353085484765,
+      "rms_dbfs": -17.024839142951492,
+      "dc": 0.00025124073409004706,
+      "clipped_samples": 0,
+      "sha256": "1a028533f12ed41981230a7506fd7b252b5b888f24a8d7edc7ce6d932083317a"
+    }
+  },
+  "no_borrowed_recordings": true,
+  "dry_no_reverb": true,
+  "listening_performed": false,
+  "segment_joins": {
+    "nominal": {
+      "start_to_loop_step": 0.011017181920834979,
+      "loop_to_release_step": 0.011017181920834979,
+      "note": "Offline studies meet at the chosen loop reset phase. Native DV whistle uses continuous LayeredAudio, not these separate phases. A release spliced at arbitrary loop phase would need a fade."
+    },
+    "dark": {
+      "start_to_loop_step": 0.014618366039002656,
+      "loop_to_release_step": 0.014618366039002656,
+      "note": "Offline studies meet at the chosen loop reset phase. Native DV whistle uses continuous LayeredAudio, not these separate phases. A release spliced at arbitrary loop phase would need a fade."
+    },
+    "clear": {
+      "start_to_loop_step": 0.008087405011139276,
+      "loop_to_release_step": 0.008087405011139276,
+      "note": "Offline studies meet at the chosen loop reset phase. Native DV whistle uses continuous LayeredAudio, not these separate phases. A release spliced at arbitrary loop phase would need a fade."
+    }
+  },
+  "checks": {
+    "files_written": 12,
+    "all_unclipped": true,
+    "all_450hz_loop_fundamentals": true,
+    "no_octave_down_oscillator": true,
+    "all_loop_seams_within_3x_ordinary_step_rms": true
+  }
+}

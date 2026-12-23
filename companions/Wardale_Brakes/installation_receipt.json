@@ -1,0 +1,18 @@
+{
+  "installedUtc": "2026-10-10T21:39:38.5565375Z",
+  "version": "0.1.1",
+  "source": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\Wardale_Brakes\\package\\Wardale_Brakes",
+  "destination": "B:\\SteamLibrary\\steamapps\\common\\Derail Valley\\Mods\\Wardale_Brakes",
+  "installedHashes": {
+    "README.md": "107FD6EE403F5ECA7769F3C47F292330F6BA3879FB9C65E983D8E278E76D64A2",
+    "Wardale_Brakes.dll": "A373846F7E3A2BEDB7F487CE359E765330426386B912E824A5B8E6559E32F1DC",
+    "Info.json": "343654B8F6FF81945F88646583D3B9E05B79C4995AC9181A177AA69173F4C25D"
+  },
+  "filesVerified": 3,
+  "nativeBenchChecks": 27,
+  "gameWasClosed": true,
+  "heatChanged": false,
+  "truckMotionChanged": false,
+  "savesModified": false,
+  "inGameAcceptance": "Load and stopping-distance drive pending"
+}

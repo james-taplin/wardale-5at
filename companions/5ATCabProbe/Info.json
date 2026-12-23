@@ -1,0 +1,10 @@
+{
+  "Id": "5ATCabProbe",
+  "DisplayName": "5AT Cab Probe temporary diagnostics",
+  "Author": "Jim Taplin",
+  "Version": "0.1.0",
+  "ManagerVersion": "0.27.3",
+  "AssemblyName": "5ATCabProbe.dll",
+  "EntryMethod": "FiveATCabProbe.Main.Load",
+  "LoadAfter": ["DVCustomCarLoader", "PROTO5AT"]
+}

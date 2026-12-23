@@ -1,0 +1,14 @@
+**/Library/
+**/Temp/
+**/Logs/
+**/UserSettings/
+**/obj/
+Runtime/bin/
+Build/
+Model/Exchange/
+Model/Mesh edits */
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+*.zip

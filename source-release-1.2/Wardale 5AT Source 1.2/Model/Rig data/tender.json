@@ -1,0 +1,317 @@
+{
+ "info": {
+  "car": "5AT tender (separate DV car, close-coupled behind the engine)",
+  "car_origin_mm": [
+   0,
+   -9462.5,
+   0
+  ],
+  "note_coords": "all positions are in the ENGINE frame (u forward from the driving axle); subtract car_origin for tender-local",
+  "body_u_mm": [
+   -14228.0,
+   -5172.0
+  ],
+  "length_over_buffers_mm": 9716,
+  "front_coupling": {
+   "u_mm": -5116.0,
+   "z_mm": 1004.0,
+   "note": "drawbar to the engine drag beam (no buffers)"
+  },
+  "rear_coupling": {
+   "u_mm": -14888.0,
+   "z_mm": 1004.0,
+   "buffers_x_mm": [
+    -863,
+    863
+   ]
+  },
+  "bogies": [
+   {
+    "object": "tender_bogie_F",
+    "pivot_u_mm": -6766.0,
+    "wheelbase_mm": 1845.0,
+    "wheelsets": [
+     {
+      "object": "tender_wheelset_1",
+      "u_mm": -5843.5,
+      "radius_mm": 525.0
+     },
+     {
+      "object": "tender_wheelset_2",
+      "u_mm": -7688.5,
+      "radius_mm": 525.0
+     }
+    ]
+   },
+   {
+    "object": "tender_bogie_R",
+    "pivot_u_mm": -12159.0,
+    "wheelbase_mm": 1845.0,
+    "wheelsets": [
+     {
+      "object": "tender_wheelset_3",
+      "u_mm": -11236.5,
+      "radius_mm": 525.0
+     },
+     {
+      "object": "tender_wheelset_4",
+      "u_mm": -13081.5,
+      "radius_mm": 525.0
+     }
+    ]
+   }
+  ],
+  "capacities": {
+   "water_L": 45000,
+   "oil_t": 7.0,
+   "oil_m3_light_oil": 8.24,
+   "loaded_mass_t": 80,
+   "tare_estimate_t": 28,
+   "source": "wiki infobox (10,000 imp gal, 7 long tons light oil); paper (80 t, 20 t axle load)"
+  },
+  "oil_sockets": [
+   "tender_oil_socket_R",
+   "tender_oil_socket_L"
+  ],
+  "water_target": "tender_water_lid_F/R (coaming on the rear deck)",
+  "battery": {
+   "where": "well-tank compartment between the bogies, louvred doors both sides",
+   "sharing": "ResourceSharerController (ElectricCharge), see HYBRID_ELECTRICS.md",
+   "charging": "native BE2 socket behind each front battery-compartment door"
+  },
+  "handbrake": "tender_handbrake (DV wheel, interactive)",
+  "static": [
+   "tender_body",
+   "tender_vestibule_fittings",
+   "tender_oil_filler_necks",
+   "tender_battery_bays",
+   "tender_rear_lamps",
+   "tender_bogie_F",
+   "tender_bogie_R"
+  ]
+ },
+ "controls": [
+  {
+   "name": "oil_master",
+   "object": "tender_ctl_oil_master",
+   "kind": "switch",
+   "axis": "Y",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -260,
+    -5980.0,
+    2150
+   ],
+   "notches": 2,
+   "interactive": true,
+   "dv": "fiveATOilMaster.EXT_IN; closed 0, open 1; broadcast to engine burner"
+  },
+  {
+   "name": "tender_handbrake",
+   "object": "tender_ctl_handbrake",
+   "dv": "handbrake (HandbrakeControl; tender car; DV wheel, interactive)",
+   "kind": "wheel",
+   "axis": "Z",
+   "travel": [
+    -170,
+    170
+   ],
+   "pivot_mm": [
+    220.0,
+    -5900.0,
+    2260.0
+   ],
+   "note": "horizontal DV wheel on a column in the front vestibule (reach through the cab rear door)",
+   "notches": null,
+   "interactive": true
+  }
+ ],
+ "animated": [
+  {
+   "name": "oil_door_R",
+   "object": "tender_oil_door_R",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    100
+   ],
+   "pivot_mm": [
+    1300.0,
+    -5573,
+    1563
+   ],
+   "note": "oil filler door (drawn panel); DV diesel fuel socket goes in the pocket behind it (empty tender_oil_socket_R)",
+   "dv": "U04: Puller + LoadAnimations clip (door)"
+  },
+  {
+   "name": "oil_door_L",
+   "object": "tender_oil_door_L",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    -100
+   ],
+   "pivot_mm": [
+    -1300.0,
+    -5573,
+    1563
+   ],
+   "note": "oil filler door (drawn panel); DV diesel fuel socket goes in the pocket behind it (empty tender_oil_socket_L)",
+   "dv": "U04: Puller + LoadAnimations clip (door)"
+  },
+  {
+   "name": "battery_door_RF",
+   "object": "tender_battery_door_RF",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    100
+   ],
+   "pivot_mm": [
+    1300.0,
+    -8680.0,
+    665.0
+   ],
+   "note": "native charging socket inside front half of recessed service bay"
+  },
+  {
+   "name": "battery_door_LF",
+   "object": "tender_battery_door_LF",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    -100
+   ],
+   "pivot_mm": [
+    -1300.0,
+    -8680.0,
+    665.0
+   ],
+   "note": "native charging socket inside front half of recessed service bay"
+  },
+  {
+   "name": "water_lid_F",
+   "object": "tender_water_lid_F",
+   "kind": "hatch",
+   "axis": "Y",
+   "travel": [
+    0,
+    110
+   ],
+   "pivot_mm": [
+    350,
+    -12750.0,
+    3191.0
+   ],
+   "note": "water filler lid; water-crane target below",
+   "dv": "U04: Puller + LoadAnimations clip (hatch)"
+  },
+  {
+   "name": "water_lid_R",
+   "object": "tender_water_lid_R",
+   "kind": "hatch",
+   "axis": "Y",
+   "travel": [
+    0,
+    110
+   ],
+   "pivot_mm": [
+    350,
+    -13350.0,
+    3191.0
+   ],
+   "note": "water filler lid; water-crane target below",
+   "dv": "U04: Puller + LoadAnimations clip (hatch)"
+  }
+ ],
+ "lamps": [
+  {
+   "name": "lamp_T_head_white_R",
+   "object": "lamp_T_head_white_R",
+   "colour": "white",
+   "end": "rear",
+   "pos_mm": [
+    520,
+    -14276.0,
+    1650
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  },
+  {
+   "name": "lamp_T_marker_white_R",
+   "object": "lamp_T_marker_white_R",
+   "colour": "white",
+   "end": "rear",
+   "pos_mm": [
+    640,
+    -14276.0,
+    1330
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  },
+  {
+   "name": "lamp_T_marker_red_R",
+   "object": "lamp_T_marker_red_R",
+   "colour": "red",
+   "end": "rear",
+   "pos_mm": [
+    820,
+    -14276.0,
+    1330
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  },
+  {
+   "name": "lamp_T_head_white_L",
+   "object": "lamp_T_head_white_L",
+   "colour": "white",
+   "end": "rear",
+   "pos_mm": [
+    -520,
+    -14276.0,
+    1650
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  },
+  {
+   "name": "lamp_T_marker_white_L",
+   "object": "lamp_T_marker_white_L",
+   "colour": "white",
+   "end": "rear",
+   "pos_mm": [
+    -640,
+    -14276.0,
+    1330
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  },
+  {
+   "name": "lamp_T_marker_red_L",
+   "object": "lamp_T_marker_red_L",
+   "colour": "red",
+   "end": "rear",
+   "pos_mm": [
+    -820,
+    -14276.0,
+    1330
+   ],
+   "note": "HeadlightProxy renderer on the TENDER; driven by the engine rear switch (headlightsRear) over the coupling"
+  }
+ ],
+ "static": [
+  "tender_body",
+  "tender_vestibule_fittings",
+  "tender_oil_filler_necks",
+  "tender_battery_bays",
+  "tender_rear_lamps",
+  "tender_bogie_F",
+  "tender_bogie_R"
+ ]
+}

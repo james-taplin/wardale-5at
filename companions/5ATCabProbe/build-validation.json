@@ -1,0 +1,28 @@
+{
+  "status": "Compiled packaged diagnostics only not installed",
+  "payload": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\Mods (code)\\5ATCabProbe\\package\\5ATCabProbe",
+  "archive": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\Mods (code)\\5ATCabProbe\\5AT Cab Probe 0.1.0.zip",
+  "archiveSha256": "f3fb7cedafa7af61e48269516aad2d32810a65bee5e2864094f74725216f5bb2",
+  "members": [
+    "5ATCabProbe/5ATCabProbe.dll",
+    "5ATCabProbe/Info.json",
+    "5ATCabProbe/README.md"
+  ],
+  "files": [
+    {
+      "file": "5ATCabProbe.dll",
+      "bytes": 38912,
+      "sha256": "ed9138a03badbbf36a758b7e54b348714553212b2e5cdaa7f2b353ead18d3d3a"
+    },
+    {
+      "file": "Info.json",
+      "bytes": 292,
+      "sha256": "c80b1b6dbe4a297319567eeba2fd485162a8c0fdb7e0096d9efd07324ecd5d80"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5560,
+      "sha256": "94d79b19ae78b3ff7c099c77a1dd2e15ceb82bcf74f328d5a54b88a88d37047e"
+    }
+  ]
+}

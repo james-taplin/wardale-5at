@@ -1,0 +1,35 @@
+{
+  "source": "Original deterministic modal contactor synthesis (cp92) and spark transients; no borrowed samples",
+  "rate": 48000,
+  "channels": 1,
+  "bits": 16,
+  "binding": "Accepted relay on STATE == 1; clunk when STARTER_RUN falls to 0; sparks only while IGNITION == 1",
+  "preserved": "Existing fan and burner motor audio assets and playback settings",
+  "limits": "Signal/headroom checks only; no subjective or game mix acceptance",
+  "files": [
+    {
+      "name": "5AT_start_accepted_relay.wav",
+      "sha256": "9be5fa9b2223acf18f156d0d16c0f509ced894061f99fc1d3aced3ea5100694a",
+      "samples": 10560,
+      "peak": 0.89996337890625,
+      "first": 0,
+      "last": 0
+    },
+    {
+      "name": "5AT_ignition_sparks_loop.wav",
+      "sha256": "baf67a90dace48e3e335721121ad1592d37cef159fbeed5cc695e3ff5aada141",
+      "samples": 11520,
+      "peak": 0.449981689453125,
+      "first": 0,
+      "last": 0
+    },
+    {
+      "name": "5AT_starter_off_clunk.wav",
+      "sha256": "2404eaf904477006866bf8181cad9ec5ecc9c8dcca31bb200ffca04028390c9f",
+      "samples": 14400,
+      "peak": 0.89996337890625,
+      "first": 0,
+      "last": 0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 711031822, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT_pack
+  m_EditorClassIdentifier: 
+  PackId: PROTO5AT
+  PackName: Wardale 5AT
+  Author: james-taplin & Claude
+  Version: 1.3
+  HomePage: 
+  Repository: 
+  Cars:
+  - {fileID: 11400000, guid: fa18caa44936da44091de941b57bef84, type: 2}
+  - {fileID: 11400000, guid: 3de02764dae6b0b4cba0cd878b300e54, type: 2}
+  ExtraModels: []
+  PaintSubstitutions:
+  - {fileID: 11400000, guid: 2d334c24cb3b239479c4343139a79e5b, type: 2}
+  - {fileID: 11400000, guid: 9501818ea86781642bc7dafcd8cb3f96, type: 2}
+  - {fileID: 11400000, guid: 4d164dd6911e4e64ba3fa0597333b7cf, type: 2}
+  ProceduralMaterials: {fileID: 0}
+  ExtraTranslations: {fileID: 11400000, guid: b713902116e3dc64bb8c482b7b688567, type: 2}
+  AdditionalDependencies:
+  - DVCustomLicenses
+  _buttons: 0
+  ExporterVersion: 3.1.9

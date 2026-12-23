@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>5ATCabProbe</AssemblyName>
+    <RootNamespace>FiveATCabProbe</RootNamespace>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="SelfTest\**\*.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(DVRoot)\DerailValley_Data\Managed\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DV.CharacterController"><HintPath>$(DVRoot)\DerailValley_Data\Managed\DV.CharacterController.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DV.Interaction"><HintPath>$(DVRoot)\DerailValley_Data\Managed\DV.Interaction.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DV.ThingTypes"><HintPath>$(DVRoot)\DerailValley_Data\Managed\DV.ThingTypes.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DV.Utils"><HintPath>$(DVRoot)\DerailValley_Data\Managed\DV.Utils.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="WorldStreamer"><HintPath>$(DVRoot)\DerailValley_Data\Managed\WorldStreamer.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Rewired_Core"><HintPath>$(DVRoot)\DerailValley_Data\Managed\Rewired_Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(DVRoot)\DerailValley_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(DVRoot)\DerailValley_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(DVRoot)\DerailValley_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityModManager"><HintPath>$(DVRoot)\DerailValley_Data\Managed\UnityModManager\UnityModManager.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

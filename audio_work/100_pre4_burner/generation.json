@@ -1,0 +1,198 @@
+{
+  "source": "Original deterministic filtered-noise mechanical Foley, heavily damped housing modes, pump and turbulent flame synthesis; no borrowed samples",
+  "format": "Mono48000Hz16bitPCM; no mastering limiter or lossy export",
+  "mix": "Conservative source gains; native Engine mixer/spatial settings applied by authoring, preview is dry studio only",
+  "existing_audio_untouched": [
+    "fan",
+    "whistle",
+    "chuffs",
+    "old electrical motor WAVs"
+  ],
+  "files": [
+    {
+      "name": "5AT_burner_on.wav",
+      "seconds": 0.32,
+      "frames": 15360,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.77996826171875,
+      "rms": 0.05403538043695158,
+      "dc": 1.4762083689371744e-06,
+      "clipped_samples": 0,
+      "sha256": "7c2cefb08b7191fb3af81d3ddccacc79bb2bb8cfb1d566646b6de2f9618d1304"
+    },
+    {
+      "name": "5AT_burner_priming_loop.wav",
+      "seconds": 4.0,
+      "frames": 192000,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.5999755859375,
+      "rms": 0.13572895129821236,
+      "dc": -1.33514404296875e-08,
+      "clipped_samples": 0,
+      "sha256": "a4dab764701f47d118d4ffcc51913f8108625f3ef311ec8286e4e056a705eb86",
+      "loop_join_step": 0.0001220703125,
+      "p99_step": 0.04779052734375
+    },
+    {
+      "name": "5AT_burner_sparks_loop.wav",
+      "seconds": 0.5,
+      "frames": 24000,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.579986572265625,
+      "rms": 0.05555720113856633,
+      "dc": -4.3487548828125e-06,
+      "clipped_samples": 0,
+      "sha256": "5ba7ed141e94eaca3a3c378c117f0cae33ed15ded7cce173ee2c1822fe1cd911",
+      "loop_join_step": 0.0,
+      "p99_step": 0.11340393066406251
+    },
+    {
+      "name": "5AT_burner_flame_catch.wav",
+      "seconds": 0.32,
+      "frames": 15360,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.65997314453125,
+      "rms": 0.06861230027945095,
+      "dc": 1.925230026245117e-06,
+      "clipped_samples": 0,
+      "sha256": "f033db198cb610227dae9573ac687f7b8168db583eb5dbe9b2bbe8479afcab64"
+    },
+    {
+      "name": "5AT_burner_burning_loop.wav",
+      "seconds": 6.0,
+      "frames": 288000,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.65997314453125,
+      "rms": 0.1505983379285049,
+      "dc": 1.0172526041666666e-08,
+      "clipped_samples": 0,
+      "sha256": "ce0abf519afd6ce79ee1361611a41d763c79aeb9ded5e17a3ed0f8daa759c5ec",
+      "loop_join_step": 3.0517578125e-05,
+      "p99_step": 0.105865478515625
+    },
+    {
+      "name": "5AT_burner_off.wav",
+      "seconds": 0.42,
+      "frames": 20160,
+      "rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.759979248046875,
+      "rms": 0.05650001975932405,
+      "dc": 2.388727097284226e-06,
+      "clipped_samples": 0,
+      "sha256": "134cfa309c4f8b2385c34bf6269109e38ea6767a9b73ffbf0a36cfbf1216c300"
+    }
+  ],
+  "preview": {
+    "name": "PREVIEW_stages_and_contactor.wav",
+    "seconds": 12.0,
+    "frames": 576000,
+    "rate": 48000,
+    "channels": 1,
+    "bits": 16,
+    "peak": 0.467987060546875,
+    "rms": 0.030109756532496576,
+    "dc": -2.3379855685763888e-05,
+    "clipped_samples": 0,
+    "sha256": "d4b9dac179b80608b270e28d438af799923104a9b9acb94bcb75f8821c3004fd"
+  },
+  "checks": [
+    {
+      "ok": true,
+      "check": "5AT_burner_on.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_on.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_on.wav transient headroom"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_priming_loop.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_priming_loop.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_priming_loop.wav transient headroom"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_priming_loop.wav periodic join within normal sample steps"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_sparks_loop.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_sparks_loop.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_sparks_loop.wav transient headroom"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_sparks_loop.wav periodic join within normal sample steps"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_flame_catch.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_flame_catch.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_flame_catch.wav transient headroom"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_burning_loop.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_burning_loop.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_burning_loop.wav transient headroom"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_burning_loop.wav periodic join within normal sample steps"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_off.wav no clipping"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_off.wav bounded DC"
+    },
+    {
+      "ok": true,
+      "check": "5AT_burner_off.wav transient headroom"
+    }
+  ],
+  "failures": 0,
+  "limits": "Numerical checks cannot establish convincing timbre, cab audibility or final game loudness"
+}

@@ -1,0 +1,104 @@
+{
+  "status": "Unity-independent ring/trigger tests only; runtime observation overhead and native callback/order acceptance unmeasured",
+  "checks": 24,
+  "failures": 0,
+  "numericRingWriteAllocatedBytes": 0,
+  "results": [
+    {
+      "passed": true,
+      "check": "Ring keeps initial chronological order"
+    },
+    {
+      "passed": true,
+      "check": "Overflow overwrites oldest samples and remains bounded"
+    },
+    {
+      "passed": true,
+      "check": "Dump snapshot is independent of continued sampling"
+    },
+    {
+      "passed": true,
+      "check": "Clear resets bounded history"
+    },
+    {
+      "passed": true,
+      "check": "100000 warmed numeric ring writes allocate zero managed bytes"
+    },
+    {
+      "passed": true,
+      "check": "Stable first attachment does not trigger"
+    },
+    {
+      "passed": true,
+      "check": "Unstable initial attachment does not arm before .5s"
+    },
+    {
+      "passed": true,
+      "check": "High-speed car and parent loss produce independent flags"
+    },
+    {
+      "passed": true,
+      "check": "Dump waits for the complete3s post-tail"
+    },
+    {
+      "passed": true,
+      "check": "Pending capture ignores repeat/manual triggers"
+    },
+    {
+      "passed": true,
+      "check": "Cooldown suppresses a repeat manual dump"
+    },
+    {
+      "passed": true,
+      "check": "Manual capture works after30s cooldown"
+    },
+    {
+      "passed": true,
+      "check": "Stationary reported-car loss is captured while parent remains attached"
+    },
+    {
+      "passed": true,
+      "check": "Parent-only high-speed loss is captured independently of reported car"
+    },
+    {
+      "passed": true,
+      "check": "Stationary parent-only change with valid car is not automatically labelled a failure"
+    },
+    {
+      "passed": true,
+      "check": "Known repositioning suppresses automatic loss capture"
+    },
+    {
+      "passed": true,
+      "check": "Attachment reset does not create an old-car loss trigger"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture0"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture1"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture2"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture3"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture4"
+    },
+    {
+      "passed": true,
+      "check": "Manual session capture5"
+    },
+    {
+      "passed": true,
+      "check": "Six-dump session cap prevents unbounded output"
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "status": "OFFLINE PROTOTYPES; not native playback or human-listening validation",
+  "checks": 218,
+  "failures": 0,
+  "current_wavs": 58,
+  "results": [
+    {
+      "passed": true,
+      "check": "58 current candidate/audition files declared; earlier first exhaust preview excluded"
+    },
+    {
+      "passed": true,
+      "check": "Three pressures x four event slots x three takes"
+    },
+    {
+      "passed": true,
+      "check": "Three loop rates x three pressure textures"
+    },
+    {
+      "passed": true,
+      "check": "Generator completes: synthesize_5at_exhaust098.py"
+    },
+    {
+      "passed": true,
+      "check": "Generator completes: synthesize_5at_hooter098.py"
+    },
+    {
+      "passed": true,
+      "check": "Both reruns reproduce all 58 WAVs byte for byte"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_low_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_low_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_low_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_medium_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_medium_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_medium_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/oneshots/5at_high_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/oneshots/5at_high_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/oneshots/5at_high_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 12Hz matches 12Hz: exhaust/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 24Hz matches 24Hz: exhaust/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 36Hz matches 36Hz: exhaust/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 12Hz matches 12Hz: exhaust/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 24Hz matches 24Hz: exhaust/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 36Hz matches 36Hz: exhaust/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 12Hz matches 12Hz: exhaust/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 24Hz matches 24Hz: exhaust/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured loop pulse rate 36Hz matches 36Hz: exhaust/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: exhaust/5AT_exhaust_physics_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: exhaust/5AT_exhaust_physics_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: exhaust/5AT_exhaust_physics_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_nominal_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_nominal_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_nominal_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured single bell fundamental450Hz: whistle/5at_hooter_nominal_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_nominal_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_nominal_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_nominal_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_nominal_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_nominal_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_nominal_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_dark_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_dark_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_dark_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured single bell fundamental450Hz: whistle/5at_hooter_dark_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_dark_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_dark_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_dark_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_dark_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_dark_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_dark_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_clear_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_clear_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_clear_start.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop boundary within ordinary signal-step range: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Loop has negligible DC: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Measured single bell fundamental450Hz: whistle/5at_hooter_clear_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_clear_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_clear_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_clear_release.wav"
+    },
+    {
+      "passed": true,
+      "check": "Mono48kPCM16: whistle/5at_hooter_clear_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite audible non-clipped digital signal: whistle/5at_hooter_clear_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Declared SHA256 matches: whistle/5at_hooter_clear_audition.wav"
+    },
+    {
+      "passed": true,
+      "check": "Installed0.9.8 bundle unchanged by sound-prototype work"
+    },
+    {
+      "passed": true,
+      "check": "Installed0.9.8 runtime unchanged by sound-prototype work"
+    }
+  ],
+  "levels": [
+    {
+      "file": "exhaust/oneshots/5at_low_phase0_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.023524763106773,
+      "rms_dbfs": -32.38727830452214
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase0_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -12.054994535377151,
+      "rms_dbfs": -31.8654770849489
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase0_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.049683519639109,
+      "rms_dbfs": -32.66493703014326
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase1_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.404556570614083,
+      "rms_dbfs": -32.50574790724853
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase1_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -12.052870845968513,
+      "rms_dbfs": -32.437953512032166
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase1_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -11.155895360324536,
+      "rms_dbfs": -32.15809260968213
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase2_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -12.660785011715,
+      "rms_dbfs": -32.583581761679
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase2_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -12.395024160008246,
+      "rms_dbfs": -32.04238907143865
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase2_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.158730403660563,
+      "rms_dbfs": -32.58128067305458
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase3_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.545875004151402,
+      "rms_dbfs": -32.59790013605204
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase3_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -11.604901350662733,
+      "rms_dbfs": -31.7830206373436
+    },
+    {
+      "file": "exhaust/oneshots/5at_low_phase3_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -13.36989219879788,
+      "rms_dbfs": -32.73940876860547
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase0_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -8.565442463971229,
+      "rms_dbfs": -26.937588722274498
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase0_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.522007919071622,
+      "rms_dbfs": -26.755194959316988
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase0_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -9.385340884376728,
+      "rms_dbfs": -27.31296333489706
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase1_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -7.52905841854164,
+      "rms_dbfs": -26.996617354377047
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase1_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -7.953632800666911,
+      "rms_dbfs": -27.01455163275313
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase1_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.411092025357127,
+      "rms_dbfs": -26.392457990167703
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase2_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -6.8838332056788465,
+      "rms_dbfs": -26.989301000122143
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase2_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -8.573974074353224,
+      "rms_dbfs": -27.11631537036821
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase2_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -6.929037153614484,
+      "rms_dbfs": -27.334453716806276
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase3_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -7.379616037756961,
+      "rms_dbfs": -26.639954391350575
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase3_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -8.847835479417638,
+      "rms_dbfs": -27.078790610798787
+    },
+    {
+      "file": "exhaust/oneshots/5at_medium_phase3_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -6.433154093598398,
+      "rms_dbfs": -27.18047461232167
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase0_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.728167235726418,
+      "rms_dbfs": -24.305283331343333
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase0_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -4.878206987318291,
+      "rms_dbfs": -23.760553755848104
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase0_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.711268114276521,
+      "rms_dbfs": -24.283308445958617
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase1_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -4.776086826576833,
+      "rms_dbfs": -24.033389450590494
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase1_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.532025091947615,
+      "rms_dbfs": -24.46257633729929
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase1_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.906836938393257,
+      "rms_dbfs": -24.52745856160402
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase2_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -5.981985316410434,
+      "rms_dbfs": -24.542567034496724
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase2_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -2.8636498172812668,
+      "rms_dbfs": -24.238315840671838
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase2_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -6.269591852213399,
+      "rms_dbfs": -24.130096489715022
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase3_take0.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -2.8537035083195255,
+      "rms_dbfs": -24.302395554087298
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase3_take1.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -4.973549428932918,
+      "rms_dbfs": -24.106171582555746
+    },
+    {
+      "file": "exhaust/oneshots/5at_high_phase3_take2.wav",
+      "seconds": 0.48,
+      "peak_dbfs": -6.2739574436293255,
+      "rms_dbfs": -24.417008975073454
+    },
+    {
+      "file": "exhaust/loops/5at_low_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -14.001428999875998,
+      "rms_dbfs": -29.22165997637686
+    },
+    {
+      "file": "exhaust/loops/5at_low_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -12.804299770191058,
+      "rms_dbfs": -28.617281905610483
+    },
+    {
+      "file": "exhaust/loops/5at_low_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -13.851259742511346,
+      "rms_dbfs": -28.120508009773047
+    },
+    {
+      "file": "exhaust/loops/5at_medium_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -7.791569350840723,
+      "rms_dbfs": -24.589515916449614
+    },
+    {
+      "file": "exhaust/loops/5at_medium_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -7.982157915427553,
+      "rms_dbfs": -24.038915157705077
+    },
+    {
+      "file": "exhaust/loops/5at_medium_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -8.603187134593059,
+      "rms_dbfs": -23.50030818944751
+    },
+    {
+      "file": "exhaust/loops/5at_high_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -5.590858158380511,
+      "rms_dbfs": -21.64975970955839
+    },
+    {
+      "file": "exhaust/loops/5at_high_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -4.769657936252522,
+      "rms_dbfs": -21.02843653247067
+    },
+    {
+      "file": "exhaust/loops/5at_high_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -4.437328429272022,
+      "rms_dbfs": -20.549972991457995
+    },
+    {
+      "file": "exhaust/5AT_exhaust_physics_audition.wav",
+      "seconds": 32.0,
+      "peak_dbfs": -6.595323092824272,
+      "rms_dbfs": -28.7814959076424
+    },
+    {
+      "file": "whistle/5at_hooter_nominal_start.wav",
+      "seconds": 0.5,
+      "peak_dbfs": -9.797966243543481,
+      "rms_dbfs": -14.107414872113859
+    },
+    {
+      "file": "whistle/5at_hooter_nominal_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -9.806979478258091,
+      "rms_dbfs": -13.76518839364394
+    },
+    {
+      "file": "whistle/5at_hooter_nominal_release.wav",
+      "seconds": 0.42,
+      "peak_dbfs": -11.065401641019001,
+      "rms_dbfs": -22.618849217933302
+    },
+    {
+      "file": "whistle/5at_hooter_nominal_audition.wav",
+      "seconds": 11.2,
+      "peak_dbfs": -9.253581309696724,
+      "rms_dbfs": -17.008562952297076
+    },
+    {
+      "file": "whistle/5at_hooter_dark_start.wav",
+      "seconds": 0.5,
+      "peak_dbfs": -9.67759805637235,
+      "rms_dbfs": -14.08600871750074
+    },
+    {
+      "file": "whistle/5at_hooter_dark_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -9.157958678103705,
+      "rms_dbfs": -13.76518795701732
+    },
+    {
+      "file": "whistle/5at_hooter_dark_release.wav",
+      "seconds": 0.42,
+      "peak_dbfs": -11.161642530563809,
+      "rms_dbfs": -22.56886050931651
+    },
+    {
+      "file": "whistle/5at_hooter_dark_audition.wav",
+      "seconds": 11.2,
+      "peak_dbfs": -9.049842017504155,
+      "rms_dbfs": -16.98657765845026
+    },
+    {
+      "file": "whistle/5at_hooter_clear_start.wav",
+      "seconds": 0.5,
+      "peak_dbfs": -9.821748612128715,
+      "rms_dbfs": -14.125066388485376
+    },
+    {
+      "file": "whistle/5at_hooter_clear_loop.wav",
+      "seconds": 4.0,
+      "peak_dbfs": -9.808619253539167,
+      "rms_dbfs": -13.765188217715963
+    },
+    {
+      "file": "whistle/5at_hooter_clear_release.wav",
+      "seconds": 0.42,
+      "peak_dbfs": -10.738084689939583,
+      "rms_dbfs": -22.657194317282595
+    },
+    {
+      "file": "whistle/5at_hooter_clear_audition.wav",
+      "seconds": 11.2,
+      "peak_dbfs": -9.509618161845143,
+      "rms_dbfs": -17.025104219311874
+    }
+  ],
+  "remaining": [
+    "Human timbre preference",
+    "Native custom chuff sixth-port field integration",
+    "Author/import curves and pressure-layer crossfades",
+    "Compare native mixer/headroom and cab/exterior playback",
+    "Driving/reversing/wheelslip/wet cylinder/rapid whistle tests"
+  ]
+}

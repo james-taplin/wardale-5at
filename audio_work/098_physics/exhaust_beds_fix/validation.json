@@ -1,0 +1,1249 @@
+{
+  "status": "OFFLINE model and PCM checks only; human and native-game acceptance pending",
+  "model": "All production speed/pressure banks, actual C# speed keys and sampled pressure curves, native .01 playback threshold, held chuff-Hz pitch and independent source restarts, unchanged regular event clips below fade-out",
+  "limits": [
+    "No Unity audio engine, DSP voice allocation, mixer, Doppler, cab occlusion or native fixed-step execution",
+    "Injected phase offsets are controlled stress cases, not measured in-game offsets",
+    "Control holds are illustrative delayed-update scenarios; actual catch-up behavior must be measured in native test",
+    "Metrics measure envelope/transient reduction, not proof that a person cannot hear an artifact",
+    "Data-only change cannot cure frame stalls, an audio driver underrun or batched low-speed chuff events"
+  ],
+  "checks": 76,
+  "failures": 0,
+  "contract": {
+    "speed": [
+      [
+        [
+          8.0,
+          0.0
+        ],
+        [
+          12.0,
+          1.0
+        ],
+        [
+          16.0,
+          1.0
+        ],
+        [
+          24.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          16.0,
+          0.0
+        ],
+        [
+          24.0,
+          1.0
+        ],
+        [
+          28.0,
+          1.0
+        ],
+        [
+          36.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          28.0,
+          0.0
+        ],
+        [
+          36.0,
+          1.0
+        ],
+        [
+          50.0,
+          1.0
+        ]
+      ]
+    ],
+    "event": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01,
+        0.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        12.0,
+        0.0
+      ]
+    ],
+    "pressure_event": {
+      "keys": [
+        {
+          "time": 0.0,
+          "value": 0.0,
+          "inSlope": -0.00816537719219923,
+          "outSlope": -0.00816537719219923,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 1.0
+        },
+        {
+          "time": 1.0,
+          "value": 0.0,
+          "inSlope": -0.0,
+          "outSlope": -0.0,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.37559202313423157
+        },
+        {
+          "time": 2.0,
+          "value": 0.698654294013977,
+          "inSlope": 0.09688346087932587,
+          "outSlope": 0.09688346087932587,
+          "weightedMode": 0,
+          "inWeight": 0.2691377103328705,
+          "outWeight": 0.04089217633008957
+        },
+        {
+          "time": 11.0,
+          "value": 1.0,
+          "inSlope": -0.0,
+          "outSlope": -0.0,
+          "weightedMode": 0,
+          "inWeight": 0.091343455016613,
+          "outWeight": 0.0
+        }
+      ],
+      "pre": 2,
+      "post": 2,
+      "rotation": 4
+    },
+    "source_threshold": 0.01,
+    "native_rms_gain": 0.8
+  },
+  "results": [
+    {
+      "passed": true,
+      "check": "Old generators, production audio C#, authoring C#,36events, nine old loops and hooter WAVs remain byte-identical"
+    },
+    {
+      "passed": true,
+      "check": "Speed envelopes parsed from current production C#"
+    },
+    {
+      "passed": true,
+      "check": "Pressure model matches actual half-bar production keys with linear tangents"
+    },
+    {
+      "passed": true,
+      "check": "Native source playback threshold confirmed at .01 gain"
+    },
+    {
+      "passed": true,
+      "check": "Donor regular event pitch remains one in stored native contract"
+    },
+    {
+      "passed": true,
+      "check": "New generator reruns successfully"
+    },
+    {
+      "passed": true,
+      "check": "All nine candidate loop WAVs reproduce byte for byte"
+    },
+    {
+      "passed": true,
+      "check": "Only nine loop replacements declared"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Four-second mono48kPCM16 and exact declared hash: loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Finite non-clipped PCM: loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Complete-file RMS matches preceding loop within .003dB: loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Negligible DC and ordinary-step loop boundary: loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Running energy modulation reduced by at least25percent: loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_100kph_offset_0p0"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_100kph_offset_0p0"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_100kph_offset_0p25"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_100kph_offset_0p25"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_100kph_offset_0p5"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_100kph_offset_0p5"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_120kph_offset_0p0"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_120kph_offset_0p0"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_120kph_offset_0p25"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_120kph_offset_0p25"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: steady_120kph_offset_0p5"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: steady_120kph_offset_0p5"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: pressure_sweep_100kph"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: pressure_sweep_100kph"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: speed_sweep_40_to_170kph"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: speed_sweep_40_to_170kph"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: coast_reopen_120kph"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: coast_reopen_120kph"
+    },
+    {
+      "passed": true,
+      "check": "Multi-bank digital mix finite with headroom: speed_pressure_sweep_control_stalls"
+    },
+    {
+      "passed": true,
+      "check": "Exactly the same control times, loop activations and gains in A/B: speed_pressure_sweep_control_stalls"
+    },
+    {
+      "passed": true,
+      "check": "Worst measured steady overlap envelope metric improves across phase offsets: 5ms_energy_envelope_coefficient_of_variation"
+    },
+    {
+      "passed": true,
+      "check": "Worst measured steady overlap envelope metric improves across phase offsets: 5ms_RMS_envelope_p95_to_p05_db"
+    },
+    {
+      "passed": true,
+      "check": "Protected source,36events, nine old loops and hooter WAVs still byte-identical after complete checks"
+    }
+  ],
+  "multi_bank_scenarios": [
+    {
+      "scenario": {
+        "name": "steady_100kph_offset_0p0",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            100
+          ],
+          [
+            8,
+            100
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.0
+      },
+      "playback": {
+        "simulated_events": 151,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.0,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -14.064594394609621,
+        "digital_rms_dbfs": -30.387278412519933,
+        "5ms_RMS_envelope_p95_to_p05_db": 12.786536253750105,
+        "5ms_energy_envelope_coefficient_of_variation": 0.8050169654079762,
+        "10ms_normalized_RMS_rise_p95": 1.3030093157664886,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.8053436801288903,
+        "cadence_second_harmonic_over_DC": 0.5042083370707321
+      },
+      "repair": {
+        "digital_peak_dbfs": -15.830925375396097,
+        "digital_rms_dbfs": -30.394743148037392,
+        "5ms_RMS_envelope_p95_to_p05_db": 5.156946670354894,
+        "5ms_energy_envelope_coefficient_of_variation": 0.4039075155626282,
+        "10ms_normalized_RMS_rise_p95": 0.4126225559120671,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.3675306191099575,
+        "cadence_second_harmonic_over_DC": 0.2054077706022505
+      }
+    },
+    {
+      "scenario": {
+        "name": "steady_100kph_offset_0p25",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            100
+          ],
+          [
+            8,
+            100
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.25
+      },
+      "playback": {
+        "simulated_events": 151,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -13.885227100890674,
+        "digital_rms_dbfs": -30.36993431890874,
+        "5ms_RMS_envelope_p95_to_p05_db": 8.834423945007044,
+        "5ms_energy_envelope_coefficient_of_variation": 0.6575292959794674,
+        "10ms_normalized_RMS_rise_p95": 0.7578047845559018,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.6474231048502466,
+        "cadence_second_harmonic_over_DC": 0.2977986775483525
+      },
+      "repair": {
+        "digital_peak_dbfs": -15.680619997382223,
+        "digital_rms_dbfs": -30.377338136020423,
+        "5ms_RMS_envelope_p95_to_p05_db": 4.536960120374273,
+        "5ms_energy_envelope_coefficient_of_variation": 0.33850125678349036,
+        "10ms_normalized_RMS_rise_p95": 0.32182399051600374,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.29472694884330275,
+        "cadence_second_harmonic_over_DC": 0.1279361496099428
+      }
+    },
+    {
+      "scenario": {
+        "name": "steady_100kph_offset_0p5",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            100
+          ],
+          [
+            8,
+            100
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.5
+      },
+      "playback": {
+        "simulated_events": 151,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -14.594484159722661,
+        "digital_rms_dbfs": -30.40426609712041,
+        "5ms_RMS_envelope_p95_to_p05_db": 8.175213762631245,
+        "5ms_energy_envelope_coefficient_of_variation": 0.5625427820078286,
+        "10ms_normalized_RMS_rise_p95": 0.8829982462558997,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.5529891041791818,
+        "cadence_second_harmonic_over_DC": 0.49092571917509203
+      },
+      "repair": {
+        "digital_peak_dbfs": -16.35339930440339,
+        "digital_rms_dbfs": -30.401269021229037,
+        "5ms_RMS_envelope_p95_to_p05_db": 4.043138842175632,
+        "5ms_energy_envelope_coefficient_of_variation": 0.30433746378410625,
+        "10ms_normalized_RMS_rise_p95": 0.34869783768988927,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.24888155412286614,
+        "cadence_second_harmonic_over_DC": 0.19830651564363205
+      }
+    },
+    {
+      "scenario": {
+        "name": "steady_120kph_offset_0p0",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            120
+          ],
+          [
+            8,
+            120
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.0
+      },
+      "playback": {
+        "simulated_events": 181,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.0,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -12.794351967158605,
+        "digital_rms_dbfs": -28.84879729867388,
+        "5ms_RMS_envelope_p95_to_p05_db": 11.362107284472039,
+        "5ms_energy_envelope_coefficient_of_variation": 0.7227088569324922,
+        "10ms_normalized_RMS_rise_p95": 1.1400364662779048,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.7108299561240684,
+        "cadence_second_harmonic_over_DC": 0.430740114526943
+      },
+      "repair": {
+        "digital_peak_dbfs": -14.562087993495778,
+        "digital_rms_dbfs": -28.854520678733138,
+        "5ms_RMS_envelope_p95_to_p05_db": 4.900842375544002,
+        "5ms_energy_envelope_coefficient_of_variation": 0.3693449387692283,
+        "10ms_normalized_RMS_rise_p95": 0.4291490277881718,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.30479950185178195,
+        "cadence_second_harmonic_over_DC": 0.16631368812302458
+      }
+    },
+    {
+      "scenario": {
+        "name": "steady_120kph_offset_0p25",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            120
+          ],
+          [
+            8,
+            120
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.25
+      },
+      "playback": {
+        "simulated_events": 181,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -13.58217215000382,
+        "digital_rms_dbfs": -28.848382340425708,
+        "5ms_RMS_envelope_p95_to_p05_db": 10.789822302443628,
+        "5ms_energy_envelope_coefficient_of_variation": 0.6907455299590076,
+        "10ms_normalized_RMS_rise_p95": 1.07846771144822,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.6737021730775362,
+        "cadence_second_harmonic_over_DC": 0.3812398580649966
+      },
+      "repair": {
+        "digital_peak_dbfs": -14.282499846111243,
+        "digital_rms_dbfs": -28.85024494448515,
+        "5ms_RMS_envelope_p95_to_p05_db": 4.8760576029893805,
+        "5ms_energy_envelope_coefficient_of_variation": 0.35587169364411686,
+        "10ms_normalized_RMS_rise_p95": 0.399451968528888,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.28591081436685495,
+        "cadence_second_harmonic_over_DC": 0.14538979733488774
+      }
+    },
+    {
+      "scenario": {
+        "name": "steady_120kph_offset_0p5",
+        "seconds": 8,
+        "speed": [
+          [
+            0,
+            120
+          ],
+          [
+            8,
+            120
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.5
+      },
+      "playback": {
+        "simulated_events": 181,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -13.43367771461738,
+        "digital_rms_dbfs": -28.853729103711174,
+        "5ms_RMS_envelope_p95_to_p05_db": 10.38115155965163,
+        "5ms_energy_envelope_coefficient_of_variation": 0.6706437657698169,
+        "10ms_normalized_RMS_rise_p95": 1.0653821254858469,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.656046136282213,
+        "cadence_second_harmonic_over_DC": 0.42725145057148517
+      },
+      "repair": {
+        "digital_peak_dbfs": -15.068501360208288,
+        "digital_rms_dbfs": -28.85309599298884,
+        "5ms_RMS_envelope_p95_to_p05_db": 4.621325671494482,
+        "5ms_energy_envelope_coefficient_of_variation": 0.3456068211061437,
+        "10ms_normalized_RMS_rise_p95": 0.4004552337555977,
+        "cadence_first_6_harmonics_RMS_over_DC": 0.27658575643833994,
+        "cadence_second_harmonic_over_DC": 0.16516251790074757
+      }
+    },
+    {
+      "scenario": {
+        "name": "pressure_sweep_100kph",
+        "seconds": 14,
+        "speed": [
+          [
+            0,
+            100
+          ],
+          [
+            14,
+            100
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            2
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            14,
+            10
+          ]
+        ],
+        "phase_offset_cycles": 0.25
+      },
+      "playback": {
+        "simulated_events": 264,
+        "largest_active_loop_sources": 4,
+        "layer_starts": {
+          "12Hz_low": 2,
+          "12Hz_medium": 3,
+          "12Hz_high": 2,
+          "24Hz_low": 2,
+          "24Hz_medium": 3,
+          "24Hz_high": 2
+        },
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -11.605477142055967,
+        "digital_rms_dbfs": -30.754594175261587,
+        "5ms_RMS_envelope_p95_to_p05_db": 14.46095737538456,
+        "5ms_energy_envelope_coefficient_of_variation": 1.1674396693863947,
+        "10ms_normalized_RMS_rise_p95": 0.7789290970835502
+      },
+      "repair": {
+        "digital_peak_dbfs": -13.107190920922978,
+        "digital_rms_dbfs": -30.758279643216213,
+        "5ms_RMS_envelope_p95_to_p05_db": 12.11982716693543,
+        "5ms_energy_envelope_coefficient_of_variation": 0.9267232385897344,
+        "10ms_normalized_RMS_rise_p95": 0.3562533132844337
+      }
+    },
+    {
+      "scenario": {
+        "name": "speed_sweep_40_to_170kph",
+        "seconds": 16,
+        "speed": [
+          [
+            0,
+            40
+          ],
+          [
+            12,
+            170
+          ],
+          [
+            16,
+            170
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            16,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.25
+      },
+      "playback": {
+        "simulated_events": 365,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1,
+          "36Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -9.700459963632058,
+        "digital_rms_dbfs": -28.446333112576852,
+        "5ms_RMS_envelope_p95_to_p05_db": 10.777452234977174,
+        "5ms_energy_envelope_coefficient_of_variation": 0.7948344486641186,
+        "10ms_normalized_RMS_rise_p95": 1.0470608705006503
+      },
+      "repair": {
+        "digital_peak_dbfs": -9.714288729326874,
+        "digital_rms_dbfs": -28.450982701276647,
+        "5ms_RMS_envelope_p95_to_p05_db": 6.171439406188588,
+        "5ms_energy_envelope_coefficient_of_variation": 0.5556796084655049,
+        "10ms_normalized_RMS_rise_p95": 0.3851556001002053
+      }
+    },
+    {
+      "scenario": {
+        "name": "coast_reopen_120kph",
+        "seconds": 14,
+        "speed": [
+          [
+            0,
+            120
+          ],
+          [
+            14,
+            120
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        "phase_offset_cycles": 0.5
+      },
+      "playback": {
+        "simulated_events": 317,
+        "largest_active_loop_sources": 4,
+        "layer_starts": {
+          "12Hz_low": 2,
+          "12Hz_medium": 2,
+          "24Hz_low": 2,
+          "24Hz_medium": 2
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      },
+      "old": {
+        "digital_peak_dbfs": -13.437443374500283,
+        "digital_rms_dbfs": -30.52921960107666,
+        "5ms_RMS_envelope_p95_to_p05_db": 13.339027315163662,
+        "5ms_energy_envelope_coefficient_of_variation": 0.7857885282731005,
+        "10ms_normalized_RMS_rise_p95": 1.119701456969942
+      },
+      "repair": {
+        "digital_peak_dbfs": -15.068501360208288,
+        "digital_rms_dbfs": -30.517300607741525,
+        "5ms_RMS_envelope_p95_to_p05_db": 9.746249533511197,
+        "5ms_energy_envelope_coefficient_of_variation": 0.503886281224258,
+        "10ms_normalized_RMS_rise_p95": 0.4121261546544273
+      }
+    },
+    {
+      "scenario": {
+        "name": "speed_pressure_sweep_control_stalls",
+        "seconds": 16,
+        "speed": [
+          [
+            0,
+            40
+          ],
+          [
+            12,
+            170
+          ],
+          [
+            16,
+            170
+          ]
+        ],
+        "pressure": [
+          [
+            0,
+            3
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            16,
+            8
+          ]
+        ],
+        "phase_offset_cycles": 0.5,
+        "stalls": [
+          [
+            4,
+            0.207
+          ],
+          [
+            8,
+            0.179
+          ],
+          [
+            11,
+            0.469
+          ]
+        ]
+      },
+      "playback": {
+        "simulated_events": 365,
+        "largest_active_loop_sources": 4,
+        "layer_starts": {
+          "12Hz_low": 1,
+          "12Hz_medium": 2,
+          "12Hz_high": 1,
+          "24Hz_low": 1,
+          "24Hz_medium": 3,
+          "24Hz_high": 2,
+          "36Hz_low": 1,
+          "36Hz_medium": 1,
+          "36Hz_high": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": [
+          [
+            4,
+            0.207
+          ],
+          [
+            8,
+            0.179
+          ],
+          [
+            11,
+            0.469
+          ]
+        ]
+      },
+      "old": {
+        "digital_peak_dbfs": -11.307062797148236,
+        "digital_rms_dbfs": -30.229879292274838,
+        "5ms_RMS_envelope_p95_to_p05_db": 12.95838720374312,
+        "5ms_energy_envelope_coefficient_of_variation": 0.9245424033981837,
+        "10ms_normalized_RMS_rise_p95": 0.8864749128567234
+      },
+      "repair": {
+        "digital_peak_dbfs": -13.34708214328906,
+        "digital_rms_dbfs": -30.227125768584333,
+        "5ms_RMS_envelope_p95_to_p05_db": 9.988712031750419,
+        "5ms_energy_envelope_coefficient_of_variation": 0.6647173873939153,
+        "10ms_normalized_RMS_rise_p95": 0.38599722470590697
+      }
+    }
+  ],
+  "listening_wavs": [
+    {
+      "file": "auditions/steady_100kph_offset_0p0_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "83d28539faf13ee3b82f7d31ee58ceb7af861a332b7781f0dcceadabb2710487",
+      "peak_dbfs": -14.065443216019279,
+      "rms_dbfs": -30.717925625873317,
+      "dc": 5.325990564682905e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.046478271484375,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/steady_100kph_offset_0p25_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "947bbfd444e6b47dc833f40d6dd98ded71ff249bf4a49f033ec473aa691876ea",
+      "peak_dbfs": -13.88528104701745,
+      "rms_dbfs": -30.692387325824466,
+      "dc": 9.42828608494179e-08,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.04583740234375,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/steady_100kph_offset_0p5_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "34c16c00dd96c7903e1906c40919383ba76dae5f9afd7abf3dc3e37c15315f55",
+      "peak_dbfs": -14.595285333576333,
+      "rms_dbfs": -30.719419479690977,
+      "dc": 1.8127291810278798e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.04534912109375,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/steady_120kph_offset_0p0_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "4fa4ac81dcf88e792cce93a364be00519c92e0114bdb6e69aba00f1d1ef01ff0",
+      "peak_dbfs": -12.7950434595902,
+      "rms_dbfs": -29.17539650461473,
+      "dc": 4.44187837488511e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.039215087890625,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/steady_120kph_offset_0p25_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "37d04848717ab233f791679edf0d36aa36fe7743cb4d7096d77b6c25dff9c00c",
+      "peak_dbfs": -13.582516385059325,
+      "rms_dbfs": -29.168638626955254,
+      "dc": -3.6714591232000613e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.0382080078125,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/steady_120kph_offset_0p5_A_old_B_repair.wav",
+      "samples": 816000,
+      "seconds": 17.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "547c1fd1217758a53b00f8a75ec817f198442c7e19d6152a32761021205b16a7",
+      "peak_dbfs": -13.434379396952519,
+      "rms_dbfs": -29.175802631797872,
+      "dc": -7.334316478056066e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.037750244140625,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 8.0,
+      "B_starts_s": 9.0,
+      "B_ends_s": 17.0
+    },
+    {
+      "file": "auditions/pressure_sweep_100kph_A_old_B_repair.wav",
+      "samples": 1392000,
+      "seconds": 29.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "5eb6f04652fd9c92712591b2313dd95fc21c72c99c2a14bebbc77c54521b2d32",
+      "peak_dbfs": -11.60590975487099,
+      "rms_dbfs": -30.973754924590743,
+      "dc": -3.332159985070941e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.05975341796875,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 14.0,
+      "B_starts_s": 15.0,
+      "B_ends_s": 29.0
+    },
+    {
+      "file": "auditions/speed_sweep_40_to_170kph_A_old_B_repair.wav",
+      "samples": 1584000,
+      "seconds": 33.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "660d55dae7231b9315ea02c8866f4ecb74b9779e562c07f86febe37a62e8591f",
+      "peak_dbfs": -9.701052682059121,
+      "rms_dbfs": -28.63756057706479,
+      "dc": -6.194740834862295e-06,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.047515869140625,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 16.0,
+      "B_starts_s": 17.0,
+      "B_ends_s": 33.0
+    },
+    {
+      "file": "auditions/coast_reopen_120kph_A_old_B_repair.wav",
+      "samples": 1392000,
+      "seconds": 29.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "38e99cc11b237b9be08b57f4280d51abdc58522365d85b128fd1b22cd60aa574",
+      "peak_dbfs": -13.438114460281657,
+      "rms_dbfs": -30.720422333751788,
+      "dc": -9.499911604256466e-07,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.03509521484375,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 14.0,
+      "B_starts_s": 15.0,
+      "B_ends_s": 29.0
+    },
+    {
+      "file": "auditions/speed_pressure_sweep_control_stalls_A_old_B_repair.wav",
+      "samples": 1584000,
+      "seconds": 33.0,
+      "channels": 1,
+      "rate": 48000,
+      "format": "PCM16",
+      "sha256": "91fa9fdebaf5d98d1abfefbfe5f10c644988c16b48e7edc3687cd9d2ee86347e",
+      "peak_dbfs": -11.307546104191209,
+      "rms_dbfs": -30.39710031777497,
+      "dc": -2.390177562983349e-06,
+      "boundary_sample_step": 0.0,
+      "ordinary_sample_step_p99": 0.045196533203125,
+      "shared_preview_gain": 1.0,
+      "A_starts_s": 0,
+      "A_ends_s": 16.0,
+      "B_starts_s": 17.0,
+      "B_ends_s": 33.0
+    }
+  ]
+}

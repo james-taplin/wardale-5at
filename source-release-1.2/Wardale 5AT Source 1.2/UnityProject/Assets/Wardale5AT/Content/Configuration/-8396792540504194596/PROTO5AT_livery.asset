@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 945288799, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT_livery
+  m_EditorClassIdentifier: 
+  parentType: {fileID: 11400000, guid: fa18caa44936da44091de941b57bef84, type: 2}
+  id: PROTO5AT
+  NameTranslationJson: '[{"Language":"English","Value":"Wardale 5AT"}]'
+  NameTranslations:
+    Items:
+    - Language: 0
+      Value: Wardale 5AT
+  icon: {fileID: 0}
+  localizationKey: ccl/livery/PROTO5AT
+  prefab: {fileID: 3882729084554616862, guid: 1a1a40f82de659f4287f420cca899b08, type: 3}
+  interiorPrefab: {fileID: 5569620792465958612, guid: a24c93fed7040924ca10fbfa75a25043,
+    type: 3}
+  explodedInteriorPrefab: {fileID: 1901279174942334010, guid: bf043bfdb4fd37040b9b9953cca9d73a,
+    type: 3}
+  externalInteractablesPrefab: {fileID: 7911171183995576582, guid: 85d7063f10b456a498823ae2ab9d9f53,
+    type: 3}
+  explodedExternalInteractablesPrefab: {fileID: 8524220515110754411, guid: 0831da7ebb48d14448b3d0069a98a367,
+    type: 3}
+  FrontBogie: 10000
+  RearBogie: 10000
+  BufferType: 10000
+  HasMUCable: 0
+  UseCustomHosePositions: 0
+  HideHookPlates: 1
+  HideFrontCoupler: 0
+  HideBackCoupler: 1
+  TrainsetLiveries:
+  - PROTO5AT
+  - PROTO5AT_tender
+  LocoSpawnGroups:
+  - Track: 0
+    AdditionalLiveries:
+    - PROTO5AT_tender
+  - Track: 100
+    AdditionalLiveries:
+    - PROTO5AT_tender
+  _spawnGroupJson: '[{"AdditionalLiveries":["PROTO5AT_tender"],"Track":"CitySouth"},{"AdditionalLiveries":["PROTO5AT_tender"],"Track":"CityWest"}]'
+  UnlockableAsWorkTrain: 0
+  UnlockPrice: 30000
+  SummonPrice: 5000
+  CatalogPage: {fileID: 11400000, guid: c2d65d00c9423354fb0a4e019ba2276c, type: 2}
+  MaxRepeatedSpawn: 0
+  AllowOnRegionalRoutes: 1
+  AllowOnExpressRoutes: 1
+  DemonstratorPartsOrderCost: 15000
+  DemonstratorPartsInstallationCost: 10000
+  DemonstratorPartName:
+    Items:
+    - Language: 0
+      Value: PROTO 5AT Drivetrain
+  DemonstratorPartNameShort:
+    Items:
+    - Language: 0
+      Value: PROTO 5AT Drivetrain
+  DemonstratorPoster: {fileID: 0}
+  DemonstratorIcon: {fileID: 0}
+  DemonstratorRustedIcon: {fileID: 0}
+  PartsModel: 0
+  PartsCargoPrefabDM1U: {fileID: 0}
+  PartsCargoPrefabFlatbed: {fileID: 0}
+  PartsCargoMass: 10000
+  _demoPartNameJson: '{"Items":[{"Language":"English","Value":"PROTO 5AT Drivetrain"}]}'
+  _demoPartNameShortJson: '{"Items":[{"Language":"English","Value":"PROTO 5AT Drivetrain"}]}'
+  _buttons: 0

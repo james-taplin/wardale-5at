@@ -1,0 +1,832 @@
+{
+  "status": "Original offline prototype; NOT installed; no runtime/physics changes",
+  "native_contract": "OrderedChuffClips[4] at each of three pressures; each slot has three random one-shot variations. Speed loops use native chuff-Hz pitch drive. Custom reader proxy in installed CCL3.1.11 omits mandatory ashesInPipesPortId: not drop-in installable until that native field is supplied. Existing stock CopyChuffSystem is left intact.",
+  "sourced_inputs": {
+    "driver_diameter_m": 1.88,
+    "cylinder_bore_m": 0.45,
+    "rod_m": 0.09,
+    "stroke_m": 0.8,
+    "cylinders": 2,
+    "working_pressure_bar_gauge": 21,
+    "cylinder_inlet_C": 450,
+    "design_cylinder_steam_kg_s": 4.5,
+    "York_URL": "https://advanced-steam.org/wp-content/uploads/2017/07/Dave_Wardale_York_paper.pdf"
+  },
+  "derived": {
+    "wheel_circumference_m": 5.9061941887488105,
+    "exhaust_events_per_rev": 4,
+    "effective_swept_m3_per_stroke": 0.12214512237157116,
+    "event_hz_at_113kmh": 21.2582843609742,
+    "design_mass_kg_per_exhaust_event_at_113kmh": 0.2116821811011742
+  },
+  "voicing_assumptions": [
+    "Quartered double-acting two-cylinder timing produces four evenly spaced exhaust events; engine simulation remains timing authority.",
+    "Oil firing does not change beat count. Fuel combustion crackle is not added to cylinder exhaust.",
+    "Three pressure textures use representative 3,7.5,11 bar absolute, matching native6/9bar selection bands.",
+    "A fixed-volume adiabatic ideal-steam venting trace derives pulse duration from the annular cylinder swept volume,10.6%clearance and nozzle-scale area. It omits piston movement,heat transfer,condensation and actual valve area.",
+    "Calculated vented mass is only the initial blowdown portion. Subsequent piston-driven exhaust is omitted; it is not total cycle steam consumption or a validation of the rated4.5kg/s design point.",
+    "Release at90%stroke,effective area participation45%,discharge coefficient0.72,gamma1.30 and Strouhal0.20 are explicit modelling assumptions, not measured values.",
+    "Jet-noise band centre uses assumed St*ideal throat velocity/51.3mm nozzle diameter. Broadband width, acoustic efficiencies and weak137/283/515Hz tract coloration remain artistic.",
+    "High pressure and superheat do not themselves determine perceived pitch. No claim of an authentic unheard locomotive recording.",
+    "The drawn chimney cavity has no physical terminating nozzle. No resonance length is inferred from its decorative bottom cap.",
+    "Wave files are dry. Actual native spatial attenuation, mixer and enclosed-cab filtering must be auditioned in game."
+  ],
+  "profiles": {
+    "low": {
+      "pressure_abs_bar": 3.0,
+      "strength": 0.43,
+      "loop_noise_centre_Hz": 1450.0
+    },
+    "medium": {
+      "pressure_abs_bar": 7.5,
+      "strength": 0.72,
+      "loop_noise_centre_Hz": 2050.0
+    },
+    "high": {
+      "pressure_abs_bar": 11.0,
+      "strength": 1.0,
+      "loop_noise_centre_Hz": 2700.0
+    }
+  },
+  "reduced_blowdown_models": {
+    "low": {
+      "initial_pressure_bar_abs": 3.0,
+      "fixed_release_volume_m3": 0.12287799310580058,
+      "initial_ideal_gas_temperature_K": 456.60792616859527,
+      "initial_mass_kg": 0.17493641127743803,
+      "initial_blowdown_mass_kg_not_total_cycle_exhaust": 0.099792070092826,
+      "mass_outflow_peak_kg_s": 1.9171349313335326,
+      "time_to_90percent_of_released_mass_s": 0.06502083333333333,
+      "ideal_choked_throat_speed_m_s": 488.0679971380046,
+      "assumed_Strouhal_02_broad_noise_centre_Hz": 1902.799209115028
+    },
+    "medium": {
+      "initial_pressure_bar_abs": 7.5,
+      "fixed_release_volume_m3": 0.12287799310580058,
+      "initial_ideal_gas_temperature_K": 564.1255315533382,
+      "initial_mass_kg": 0.35398748814303144,
+      "initial_blowdown_mass_kg_not_total_cycle_exhaust": 0.27884317266844494,
+      "mass_outflow_peak_kg_s": 4.249343431891419,
+      "time_to_90percent_of_released_mass_s": 0.0971875,
+      "ideal_choked_throat_speed_m_s": 542.4959327881401,
+      "assumed_Strouhal_02_broad_noise_centre_Hz": 2114.993890012242
+    },
+    "high": {
+      "initial_pressure_bar_abs": 11.0,
+      "fixed_release_volume_m3": 0.12287799310580058,
+      "initial_ideal_gas_temperature_K": 616.2542536773237,
+      "initial_mass_kg": 0.475264263285995,
+      "initial_blowdown_mass_kg_not_total_cycle_exhaust": 0.40011976027240304,
+      "mass_outflow_peak_kg_s": 5.925058154383604,
+      "time_to_90percent_of_released_mass_s": 0.10752083333333333,
+      "ideal_choked_throat_speed_m_s": 567.0071999341274,
+      "assumed_Strouhal_02_broad_noise_centre_Hz": 2210.5543857080993
+    }
+  },
+  "proposed_native_loop_configuration": {
+    "status": "Authoring plan only; custom reader field gap and game audition remain",
+    "oneshot_chuff_frequency_to_master_volume": [
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        12,
+        0
+      ]
+    ],
+    "loops": [
+      {
+        "base_chuff_Hz": 12,
+        "frequency_master_keys": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            24,
+            0
+          ]
+        ]
+      },
+      {
+        "base_chuff_Hz": 24,
+        "frequency_master_keys": [
+          [
+            0,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            36,
+            0
+          ]
+        ]
+      },
+      {
+        "base_chuff_Hz": 36,
+        "frequency_master_keys": [
+          [
+            0,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            50,
+            1
+          ]
+        ]
+      }
+    ],
+    "pitch_for_each_loop": "actual chuff frequency / base chuff frequency",
+    "do_not_inherit_stock_oneshot_fade": "Stock fades single chuffs out at2Hz and uses seven lower-frequency banks; copying that fade leaves a gap with this new12Hz first bank.",
+    "pressure_selection_absolute_bar": {
+      "medium": 6,
+      "high": 9
+    },
+    "loop_layer_volume_input": "native exhaust pressure minus1bar, not regulator"
+  },
+  "blowdown_model_assumptions": {
+    "gamma": 1.3,
+    "clearance_fraction": 0.106,
+    "release_stroke_fraction": 0.9,
+    "total_nozzle_area_m2": 0.01654,
+    "effective_area_participation": 0.45,
+    "discharge_coefficient": 0.72,
+    "representative_exit_diameter_m": 0.0513
+  },
+  "common_oneshot_gain": 0.37042864061664366,
+  "common_loop_gain": 0.5993419802511664,
+  "audition_cues": [
+    {
+      "starts_s": 0.0,
+      "ends_s": 7.0,
+      "kmh": 5,
+      "chuffs_per_s": 0.9406320513705398,
+      "pressure_bank": "high"
+    },
+    {
+      "starts_s": 8.0,
+      "ends_s": 15.0,
+      "kmh": 25,
+      "chuffs_per_s": 4.7031602568527,
+      "pressure_bank": "medium"
+    },
+    {
+      "starts_s": 16.0,
+      "ends_s": 23.0,
+      "kmh": 80,
+      "chuffs_per_s": 15.050112821928638,
+      "pressure_bank": "medium"
+    },
+    {
+      "starts_s": 24.0,
+      "ends_s": 31.0,
+      "kmh": 160,
+      "chuffs_per_s": 30.100225643857275,
+      "pressure_bank": "high"
+    }
+  ],
+  "audition_is_native_render": false,
+  "validation": {
+    "file_count": 46,
+    "finite": true,
+    "pcm_no_clipping": true,
+    "format": "48000 Hz mono signed PCM16 WAV",
+    "loop_seams_checked_against_ordinary_sample_steps": true
+  },
+  "files": [
+    {
+      "file": "oneshots/5at_low_phase0_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.023259686746393,
+      "rms_dbfs": -32.38701322816176,
+      "dc_mean": -6.106351071368767e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.0377471236304818,
+      "sha256": "fa63d4b756b85a2f637490583d2e76cdc7b15d11b92cb0f7274ab4d2ce423ac0"
+    },
+    {
+      "file": "oneshots/5at_low_phase0_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -12.054729459016771,
+      "rms_dbfs": -31.86521200858852,
+      "dc_mean": -9.351591879363602e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.0388879055146946,
+      "sha256": "e9ede771f3988aa967c1782ae2afb8801a5e8ffa2b554b0a1d354d43931930f2"
+    },
+    {
+      "file": "oneshots/5at_low_phase0_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.049418443278729,
+      "rms_dbfs": -32.66467195378288,
+      "dc_mean": -9.748968304832737e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.03790398876918852,
+      "sha256": "7eccf73176188bdd9700a900f97aa6f4c1b672306684bdafa5dc30388d702ea5"
+    },
+    {
+      "file": "oneshots/5at_low_phase1_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.404291494253702,
+      "rms_dbfs": -32.50548283088814,
+      "dc_mean": -5.682482884202368e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.038380687887203564,
+      "sha256": "5d17e5f94f86fac55a1d2e8184f30dbb545aaffd6e7ea429544266ae1aaa661f"
+    },
+    {
+      "file": "oneshots/5at_low_phase1_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -12.052605769608132,
+      "rms_dbfs": -32.43768843567178,
+      "dc_mean": 6.093105190520822e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.037922910245063605,
+      "sha256": "b50e9eaecaf4c5b8d29cfe29ee5cda46468d9af593ee4bad16205a134574f8b9"
+    },
+    {
+      "file": "oneshots/5at_low_phase1_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -11.155630283964154,
+      "rms_dbfs": -32.15782753332175,
+      "dc_mean": -9.007198977296365e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.03797235023041469,
+      "sha256": "fa96459711979898b7424d16000f2744e3a5958f44915beac915f740dc50ed97"
+    },
+    {
+      "file": "oneshots/5at_low_phase2_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -12.66051993535462,
+      "rms_dbfs": -32.58331668531862,
+      "dc_mean": -7.073300373342754e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.03708731345561076,
+      "sha256": "6b90d1640c4b81fa7fc9cf22642aa98d6ecd6b55ed1687802f8d95b66bc0ea28"
+    },
+    {
+      "file": "oneshots/5at_low_phase2_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -12.394759083647866,
+      "rms_dbfs": -32.04212399507827,
+      "dc_mean": 7.682610892391053e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.037190466017639666,
+      "sha256": "60b4131efc44cb35806a9f7c6217818d4f79b0bc8cd199e6558b08aff2bcceb8"
+    },
+    {
+      "file": "oneshots/5at_low_phase2_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.158465327300185,
+      "rms_dbfs": -32.5810155966942,
+      "dc_mean": -7.020316849941289e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.037800836207159606,
+      "sha256": "0518806e8d9c4d457780730f3764aac927c7ea8ac404e5188c841f0882a420d7"
+    },
+    {
+      "file": "oneshots/5at_low_phase3_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.545609927791023,
+      "rms_dbfs": -32.597635059691655,
+      "dc_mean": -2.900847905921887e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.0378502761925107,
+      "sha256": "f68187c94d4e091d368ba972899cd503d728dab067865c6944626a713f440e3d"
+    },
+    {
+      "file": "oneshots/5at_low_phase3_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -11.604636274302354,
+      "rms_dbfs": -31.782755560983222,
+      "dc_mean": -6.60969454362934e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.03866695150608844,
+      "sha256": "b3aebb8c8f5da064cc916de1c9a95d20f2208d8fc7f74d29880d3fe34f11892e"
+    },
+    {
+      "file": "oneshots/5at_low_phase3_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -13.3696271224375,
+      "rms_dbfs": -32.739143692245094,
+      "dc_mean": -7.629627368999298e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.03738090151676983,
+      "sha256": "30a50f8ac0f3c7f7aa0fa9a334ac89c967239f38d95fa59d0ca68186c8a6109d"
+    },
+    {
+      "file": "oneshots/5at_medium_phase0_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -8.565177387610849,
+      "rms_dbfs": -26.937323645914116,
+      "dc_mean": -2.715405574035264e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.07073763237403476,
+      "sha256": "279cfadafc7b15d89ab0568104a338420fb16cb7f8421eb198462c688cd98bdb"
+    },
+    {
+      "file": "oneshots/5at_medium_phase0_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.521742842711241,
+      "rms_dbfs": -26.754929882956606,
+      "dc_mean": -4.596320654586928e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.0716153447065645,
+      "sha256": "f834429813f5e7dee042c3ccf4279707dd30ea5032cfe28d04cd677e1208a600"
+    },
+    {
+      "file": "oneshots/5at_medium_phase0_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -9.385075808016348,
+      "rms_dbfs": -27.312698258536685,
+      "dc_mean": -4.2386818716662524e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06715964232306894,
+      "sha256": "4f6830ab115091f3b93c2210c2dcab4481ec6169d87bf613148334955e338bcc"
+    },
+    {
+      "file": "oneshots/5at_medium_phase1_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -7.528793342181261,
+      "rms_dbfs": -26.996352278016673,
+      "dc_mean": -4.874484152415598e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06907071138645583,
+      "sha256": "dd029e659aa8b2b2ccda09695c5929446556ec5debf1a2439ba2c2ef4c6fa6e1"
+    },
+    {
+      "file": "oneshots/5at_medium_phase1_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -7.953367724306531,
+      "rms_dbfs": -27.014286556392754,
+      "dc_mean": -3.708846637709332e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.0703830072939237,
+      "sha256": "7ad06b2af73d18e93fb6637e8fc6dafc7d2ba7edb3ac83b1d8c513dc9497fdd1"
+    },
+    {
+      "file": "oneshots/5at_medium_phase1_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.410826948996749,
+      "rms_dbfs": -26.392192913807328,
+      "dc_mean": -2.728651454885474e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.07222022156437842,
+      "sha256": "271456a6429de94c6f59a960d432b742031167e6ffeaf8e754e2c7139f25af2d"
+    },
+    {
+      "file": "oneshots/5at_medium_phase2_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -6.883568129318466,
+      "rms_dbfs": -26.98903592376176,
+      "dc_mean": -2.7683890974315727e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06996734519486064,
+      "sha256": "e7db6aedf0cc88320990f52abef6483e9df6b747bf82d423bab1a82dff8f5de2"
+    },
+    {
+      "file": "oneshots/5at_medium_phase2_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -8.573708997992846,
+      "rms_dbfs": -27.116050294007827,
+      "dc_mean": -2.2517997443229345e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06857081820123896,
+      "sha256": "c950881b9b22a69fbd096fbfc13bfd51446138589319b5f399f66f8a31e4ae10"
+    },
+    {
+      "file": "oneshots/5at_medium_phase2_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -6.928772077254103,
+      "rms_dbfs": -27.334188640445902,
+      "dc_mean": -1.7484562720618076e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.07073763237403476,
+      "sha256": "0801c852c5d81fb59d8f5b1ce8e5728c35bad34f3e13f3216ea8208a1dc910ee"
+    },
+    {
+      "file": "oneshots/5at_medium_phase3_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -7.3793509613965815,
+      "rms_dbfs": -26.639689314990193,
+      "dc_mean": -2.476979718754091e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.07323282570879235,
+      "sha256": "80be760623f608abdc054cc28e05ed1e4d43e60c0030ccf893ce44ae8e853706"
+    },
+    {
+      "file": "oneshots/5at_medium_phase3_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -8.847570403057258,
+      "rms_dbfs": -27.078525534438405,
+      "dc_mean": -5.29835233958231e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06984527115695666,
+      "sha256": "122bdb478baaa2e198cd3e29a070885a91e4250ba2c50b4d16e89929082fa7d0"
+    },
+    {
+      "file": "oneshots/5at_medium_phase3_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -6.432889017238019,
+      "rms_dbfs": -27.18020953596129,
+      "dc_mean": -3.6161254717646115e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.06866969817194113,
+      "sha256": "f4ced922e3ee916d376f93ab5837dec2a9ccc05b99d82154b60b47313cf8eda3"
+    },
+    {
+      "file": "oneshots/5at_high_phase0_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.727902159366039,
+      "rms_dbfs": -24.305018254982954,
+      "dc_mean": -2.2385538634731105e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09924924466689032,
+      "sha256": "b738bce7010e5e69ae00f6b527b1ef9865afec5f22ab9d6ae0ebf6a5f2c113d5"
+    },
+    {
+      "file": "oneshots/5at_high_phase0_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -4.87794191095791,
+      "rms_dbfs": -23.760288679487726,
+      "dc_mean": -6.490481615988802e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.10881740775780507,
+      "sha256": "3ba14f591fa9dd32310c9d2ac521076bf3b9caf3a42d18a9eb0cf1847ec72c8c"
+    },
+    {
+      "file": "oneshots/5at_high_phase0_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.71100303791614,
+      "rms_dbfs": -24.28304336959824,
+      "dc_mean": -1.0464245870670522e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09999328592791515,
+      "sha256": "40e744c8194bb7db916b074db3daaa9c4846cad76495195b2f2ca6406f380e4f"
+    },
+    {
+      "file": "oneshots/5at_high_phase1_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -4.775821750216453,
+      "rms_dbfs": -24.033124374230113,
+      "dc_mean": -4.3711406801548563e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.10239265114291803,
+      "sha256": "3233190c74917093ce335394734e4663ddc8c0f5863781c49bd93d4a580ddaa5"
+    },
+    {
+      "file": "oneshots/5at_high_phase1_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.531760015587236,
+      "rms_dbfs": -24.46231126093891,
+      "dc_mean": -5.0334347225958507e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09911435285500612,
+      "sha256": "e90ecf7a700dd8ab86f167e0c72734480901f231edbdc8a410cb60b4fb0ea98e"
+    },
+    {
+      "file": "oneshots/5at_high_phase1_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.906571862032877,
+      "rms_dbfs": -24.527193485243647,
+      "dc_mean": -3.3114702122386063e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09927671132541888,
+      "sha256": "1cf20edcfe48777f8911222e2ac3bf9130ba3064b32b68d25e6301c306f98bc2"
+    },
+    {
+      "file": "oneshots/5at_high_phase2_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -5.981720240050055,
+      "rms_dbfs": -24.542301958136346,
+      "dc_mean": -3.788321922801531e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09937314981536245,
+      "sha256": "3752e6de842699c5e233465b283e472bd4e349a27dfd8aa66ef7f9fa9d88d0c8"
+    },
+    {
+      "file": "oneshots/5at_high_phase2_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -2.863384740920888,
+      "rms_dbfs": -24.238050764311456,
+      "dc_mean": -1.7087186295157566e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.10103518784142579,
+      "sha256": "68338cb5bb58c1600a04df1b3890e3711c9d991711bb4864aa83910067505bf1"
+    },
+    {
+      "file": "oneshots/5at_high_phase2_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -6.269326775853019,
+      "rms_dbfs": -24.129831413354644,
+      "dc_mean": -9.404575402762176e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.1037226477858817,
+      "sha256": "f0371445ed1cf02ec0c551465c9969f7181d6afe7ee347a9020a83f34e4d8cd0"
+    },
+    {
+      "file": "oneshots/5at_high_phase3_take0.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -2.8534384319591464,
+      "rms_dbfs": -24.302130477726923,
+      "dc_mean": -1.3510798465925272e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.10306283761101068,
+      "sha256": "616a58127d9337c609a3a3aaad3e126774c6baf3a7e032bea72c6d1da71cd352"
+    },
+    {
+      "file": "oneshots/5at_high_phase3_take1.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -4.973284352572539,
+      "rms_dbfs": -24.105906506195364,
+      "dc_mean": -7.417693275431194e-08,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09843256935331257,
+      "sha256": "a8c425b55564159f8c67ee74f8431d15a8c79ebd8e428e93c6d660dd54692c44"
+    },
+    {
+      "file": "oneshots/5at_high_phase3_take2.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 0.48,
+      "peak_dbfs": -6.273692367268945,
+      "rms_dbfs": -24.416743898713072,
+      "dc_mean": -4.6095665354394026e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.09595751823480934,
+      "sha256": "7b666724b7f4cf44dc2eee48fa4035e38670318b8b3117565e334d50d5988477"
+    },
+    {
+      "file": "loops/5at_low_12chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -14.001163923515618,
+      "rms_dbfs": -29.221394900016477,
+      "dc_mean": -3.814813684501998e-09,
+      "end_start_jump": 0.002044740134891812,
+      "ordinary_step_p99": 0.03057954649494919,
+      "sha256": "f8c3e58fdc759ec0a4afdeb0e25dc5410c1abada35615e43bf955ee84a5905ea"
+    },
+    {
+      "file": "loops/5at_low_24chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -12.80403469383068,
+      "rms_dbfs": -28.617016829250097,
+      "dc_mean": 2.2253079826166367e-09,
+      "end_start_jump": 0.0011597033600878933,
+      "ordinary_step_p99": 0.031403546250801107,
+      "sha256": "8c9947d65ec036b1dab1c9a8fff6bafabe20b91b354d723bd4baf52a03999480"
+    },
+    {
+      "file": "loops/5at_low_36chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -13.850994666150967,
+      "rms_dbfs": -28.12024293341267,
+      "dc_mean": -3.0677460046175424e-08,
+      "end_start_jump": 0.000640888698995941,
+      "ordinary_step_p99": 0.032319101535081024,
+      "sha256": "8d741cbf35e19bf475a5fb60a1d1924d48995043b75f4899d268aff673d509e1"
+    },
+    {
+      "file": "loops/5at_medium_12chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -7.791304274480342,
+      "rms_dbfs": -24.589250840089235,
+      "dc_mean": -1.4464501887025196e-08,
+      "end_start_jump": 0.0024719992675557726,
+      "ordinary_step_p99": 0.07132175664540544,
+      "sha256": "5a21911585d31545abf6567d2b0813736cd8b944b4dae6a3f017b7b41c1a03d1"
+    },
+    {
+      "file": "loops/5at_medium_24chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -7.981892839067174,
+      "rms_dbfs": -24.0386500813447,
+      "dc_mean": 1.8915117852357203e-08,
+      "end_start_jump": 0.0021668141727958015,
+      "ordinary_step_p99": 0.07196264534440137,
+      "sha256": "d9e32d9793a8c52e827843a40e0b933ab1f415582703364b0e7d3a93fa822a5b"
+    },
+    {
+      "file": "loops/5at_medium_36chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -8.602922058232679,
+      "rms_dbfs": -23.500043113087127,
+      "dc_mean": 1.764351329082165e-08,
+      "end_start_jump": 0.004364146855067599,
+      "ordinary_step_p99": 0.07434369945371835,
+      "sha256": "4b40c78d434679061f15296add5079f0236ac23f913870d43eb891d69c9c3af8"
+    },
+    {
+      "file": "loops/5at_high_12chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -5.590593082020133,
+      "rms_dbfs": -21.64949463319801,
+      "dc_mean": 1.1921292764074943e-08,
+      "end_start_jump": 0.00411999877925962,
+      "ordinary_step_p99": 0.12402722251045259,
+      "sha256": "27a1fae781a35121ddb90076efd24d5d6ddf54a93f7d56eb5d5fdbd190e8ff76"
+    },
+    {
+      "file": "loops/5at_high_24chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -4.769392859892142,
+      "rms_dbfs": -21.02817145611029,
+      "dc_mean": 6.516973377728927e-09,
+      "end_start_jump": 0.0018921475875118242,
+      "ordinary_step_p99": 0.12851405377361338,
+      "sha256": "c41c77d732888f97a171400557c4c60c2deaa23da49a0a98759d5784180af268"
+    },
+    {
+      "file": "loops/5at_high_36chuffs_loop.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 4.0,
+      "peak_dbfs": -4.437063352911642,
+      "rms_dbfs": -20.549707915097617,
+      "dc_mean": 2.2253079826681e-09,
+      "end_start_jump": 0.0076906643879512925,
+      "ordinary_step_p99": 0.1311075167088839,
+      "sha256": "9415ede581e5541b472f66d3490bd7524437b9dd9b67ade33ea7d02550aa50f9"
+    },
+    {
+      "file": "5AT_exhaust_physics_audition.wav",
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_bits": 16,
+      "duration_s": 32.0,
+      "peak_dbfs": -6.595058016463893,
+      "rms_dbfs": -28.781230831282024,
+      "dc_mean": -7.269206951099151e-07,
+      "end_start_jump": 0.0,
+      "ordinary_step_p99": 0.050965910824915306,
+      "sha256": "44fc0737f779a8eba4e0374af936187f8cc8e6103f77d899fe94c109213427b0"
+    }
+  ]
+}

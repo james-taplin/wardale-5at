@@ -1,0 +1,15 @@
+Unity built-in shader source adaptations
+
+5ATStandardInputAO.cginc and 5ATStandardCoreAO.cginc derive from the installed
+Unity2019.4.40f1 CGIncludes. Exact source hashes and the small AO changes are
+recorded in native-core-provenance.json. The original Unity material/pass
+implementation is retained to preserve the locomotive's native shading.
+
+Copyright Unity Technologies. The built-in shader source is supplied by Unity
+for reuse and modification. Unity's published permission and MIT-license
+clarification: https://discussions.unity.com/t/unity-shader-sources-license/641043
+Official source download route: https://unity.com/releases/editor/archive
+
+These upstream source adaptations are not represented as original 5AT work.
+The game shader extraction in support/ao100_native_review_only is strictly a
+local comparison fixture and is never included in the staged mod payload.

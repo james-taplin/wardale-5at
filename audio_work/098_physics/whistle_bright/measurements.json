@@ -1,0 +1,245 @@
+{
+  "generator": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\tools\\synthesize_5at_hooter_bright098.py",
+  "format": "48000 Hz mono signed 16-bit PCM WAV",
+  "seed": 5098502,
+  "fundamental_hz": 450.0,
+  "body_partials": {
+    "1": 1.0,
+    "2": 0.125,
+    "3": 0.245,
+    "4": 0.035
+  },
+  "edge_partials": {
+    "2": 0.115,
+    "3": 0.335,
+    "4": 0.095,
+    "5": 0.315,
+    "6": 0.07,
+    "7": 0.185,
+    "8": 0.042,
+    "9": 0.095,
+    "10": 0.023,
+    "11": 0.046,
+    "12": 0.012,
+    "13": 0.022,
+    "14": 0.005,
+    "15": 0.008
+  },
+  "original_geometry": {
+    "model_outer_bell_diameter_m": 0.11,
+    "model_inner_bell_diameter_m": 0.09,
+    "model_central_stem_diameter_m": 0.028,
+    "crown_to_inner_lip_m": 0.182,
+    "crown_to_outer_lip_m": 0.194,
+    "crown_to_languid_disc_m": 0.218,
+    "assumed_open_end_correction_factor": 0.6,
+    "note": "Visible mouth gap is not a measured fluid jet slit. Gas composition, actual sound speed, wall temperature, slit dimensions and jet feedback are unknown."
+  },
+  "original_physics": {
+    "annular_equivalent_radius_m": 0.042766809560686195,
+    "effective_length_m": [
+      0.2076600857364117,
+      0.2436600857364117
+    ],
+    "quarter_wave_frequency_hz_by_assumed_sound_speed": {
+      "343": [
+        351.92468943298013,
+        412.93443415430676
+      ],
+      "400": [
+        410.40780108802346,
+        481.55619143359394
+      ],
+      "450": [
+        461.7087762240264,
+        541.7507153627931
+      ],
+      "500": [
+        513.0097513600293,
+        601.9452392919924
+      ]
+    },
+    "nominal_450hz_implied_sound_speed_m_s": [
+      373.7881543255411,
+      438.5881543255411
+    ],
+    "onset_pitch_hz": [
+      375,
+      450
+    ],
+    "interpretation": "Geometry constrains pitch to a plausible mid register. Hot steam/air-mixture sound speed is assumed. Exact tuning, harmonic balance and onset are unvalidated perceptual choices."
+  },
+  "artistic_choices": "Brighter coherent upper partials, stronger weak-even jet partials, three quiet natural fluctuation bands, less broadband breath. Silver/trumpet are perceptual targets; visible silver finish is not an acoustic measurement.",
+  "native_contract": "Continuous LayeredAudio. Choose combined loop OR body+edge+breath layers, not both. Custom own reader/gain/pitch curves required; never retain five stock S282 chime pitch offsets.",
+  "illustrative_pitch_curve": {
+    "equation": "0.83 + 0.17 * flow**0.55",
+    "full_open_frequency_hz": 450.0,
+    "limiting_low_flow_frequency_hz": 373.5,
+    "native_flow_fact": "exhaust.WHISTLE_FLOW_NORMALIZED = min(clamp(P_absolute_bar - 1, 0, 1), handle). Above 1 bar gauge the pressure factor is already saturated; valve movement can still vary the normalised flow.",
+    "installed": false,
+    "caveat": "Proposed audition/integration curve, not validated physical tuning or an already installed change. Real jet pressure and temperature do not uniquely determine pitch from the visible mesh."
+  },
+  "dry_no_reverb": true,
+  "listening_performed": false,
+  "original_preserved_sha256": "3cc700cfca3ec647e936c6318f7378cf91fff09ba0b4886a5311a7101a700275",
+  "files": {
+    "5at_hooter_bright_loop.wav": {
+      "duration_seconds": 6.0,
+      "samples": 288000,
+      "peak_dbfs": -7.959993117181593,
+      "rms_dbfs": -13.764924149307436,
+      "dc": -7.2057591817337795e-09,
+      "clipped_samples": 0,
+      "seam_step": -0.00018311105685603346,
+      "seam_step_dbfs": -74.74570861515872,
+      "ordinary_sample_step_rms": 0.030634588392333222,
+      "seam_step_vs_step_rms": 0.005977265126299522,
+      "seam_slope_change": -0.012298959318826796,
+      "dominant_fundamental_hz": 450.0,
+      "below_250hz_energy_fraction": 9.8370357316949e-07,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.6391444498591348,
+        "2": 0.036894328598183694,
+        "3": 0.21484575470658085,
+        "4": 0.010865797817557126,
+        "5": 0.06336634132551189,
+        "6": 0.003131983404829317,
+        "7": 0.02187903933745446,
+        "8": 0.0011285883066859603,
+        "9": 0.005772557950426371
+      },
+      "energy_1500_to_7000hz_fraction": 0.10873792618727918,
+      "energy_above_8000hz_fraction": 1.0195860894473061e-08,
+      "spectral_centroid_hz": 890.1180986373172,
+      "sha256": "daaf6c6bdea263b4e28a16e42a115454fa835950aac25c62ab97150c52a15da0"
+    },
+    "5at_hooter_bright_body_loop.wav": {
+      "duration_seconds": 6.0,
+      "samples": 288000,
+      "peak_dbfs": -12.400282702045821,
+      "rms_dbfs": -15.38767305517066,
+      "dc": -1.9921804797012887e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.023102511673329884,
+      "seam_step_dbfs": -32.726816032832524,
+      "ordinary_sample_step_rms": 0.012288629599923984,
+      "seam_step_vs_step_rms": 1.8799908879965765,
+      "seam_slope_change": -0.0023499252296518003,
+      "dominant_fundamental_hz": 450.0,
+      "below_250hz_energy_fraction": 2.716170288509402e-11,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.9286128816579885,
+        "2": 0.014509594755219074,
+        "3": 0.055739958731403236,
+        "4": 0.0011375472306314066,
+        "5": 2.687197425836512e-12,
+        "6": 2.7858375633489183e-12,
+        "7": 2.894947869931846e-12,
+        "8": 2.7058364005081345e-12,
+        "9": 2.4479639183092004e-12
+      },
+      "energy_1500_to_7000hz_fraction": 0.0011375480275209414,
+      "energy_above_8000hz_fraction": 1.7873067638678648e-09,
+      "spectral_centroid_hz": 508.2310014181884,
+      "sha256": "69fdc97260c0a3f7f8024af948c4a65d21944be7679edf166b1a03df9b397748"
+    },
+    "5at_hooter_bright_edge_loop.wav": {
+      "duration_seconds": 6.0,
+      "samples": 288000,
+      "peak_dbfs": -12.032456575159644,
+      "rms_dbfs": -21.13063078885962,
+      "dc": -2.0875508217984538e-08,
+      "clipped_samples": 0,
+      "seam_step": -0.025299844355601675,
+      "seam_step_dbfs": -31.937643011828506,
+      "ordinary_sample_step_rms": 0.02505156235539933,
+      "seam_step_vs_step_rms": 1.0099108389662723,
+      "seam_slope_change": -0.010406811731315052,
+      "dominant_fundamental_hz": 473.5,
+      "below_250hz_energy_fraction": 1.0703091637434165e-10,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 1.0163828655396656e-11,
+        "2": 0.04608396848699697,
+        "3": 0.391059547037818,
+        "4": 0.03144849074777984,
+        "5": 0.3457599177462626,
+        "6": 0.017074592173605418,
+        "7": 0.11926096236205129,
+        "8": 0.006146789426890215,
+        "9": 0.03144856630907437
+      },
+      "energy_1500_to_7000hz_fraction": 0.5628556772259524,
+      "energy_above_8000hz_fraction": 6.693150643776171e-09,
+      "spectral_centroid_hz": 2034.6692732482925,
+      "sha256": "b5c811f41160ff67cedb13dc2a18481d96e25dd11202413e9d57ba7d34ee7a59"
+    },
+    "5at_hooter_bright_breath_loop.wav": {
+      "duration_seconds": 6.0,
+      "samples": 288000,
+      "peak_dbfs": -31.118366083374013,
+      "rms_dbfs": -44.39073496742628,
+      "dc": 1.0596704679208759e-10,
+      "clipped_samples": 0,
+      "seam_step": 0.0020142216254158156,
+      "seam_step_dbfs": -53.9178549119966,
+      "ordinary_sample_step_rms": 0.0014745649230790742,
+      "seam_step_vs_step_rms": 1.3659769020088497,
+      "seam_slope_change": 0.000457777642139957,
+      "dominant_fundamental_hz": 492.0,
+      "below_250hz_energy_fraction": 0.0011360607930498497,
+      "partial_energy_fraction_+/-12hz": {
+        "1": 0.00208143047776139,
+        "2": 0.011795478491402528,
+        "3": 0.01190044834307162,
+        "4": 0.009621433774995221,
+        "5": 0.0048552898086715755,
+        "6": 0.005032654840070087,
+        "7": 0.0032475780641547055,
+        "8": 0.0009577896451755092,
+        "9": 0.0002640512779365232
+      },
+      "energy_1500_to_7000hz_fraction": 0.5381705756769593,
+      "energy_above_8000hz_fraction": 1.176940276161383e-05,
+      "spectral_centroid_hz": 1711.9627538471295,
+      "sha256": "8e5f3512f631d4369bc1e09241cf1fe0095d95fba240ed1a4a2ab44dea9688b8"
+    },
+    "5at_hooter_bright_audition.wav": {
+      "duration_seconds": 11.8,
+      "samples": 566400,
+      "peak_dbfs": -7.820605627933398,
+      "rms_dbfs": -17.088725797582647,
+      "dc": 1.3637420106593854e-07,
+      "clipped_samples": 0,
+      "sha256": "2e5fc3ccc22ba17a8a5fc4a83df0ab1e5f66a80f224fee6798c8e1acaee3e9fb"
+    },
+    "5at_hooter_bright_flow_pitch_illustration.wav": {
+      "duration_seconds": 10.0,
+      "samples": 480000,
+      "peak_dbfs": -8.063338254488567,
+      "rms_dbfs": -16.487523037723296,
+      "dc": 4.6540726950894396e-07,
+      "clipped_samples": 0,
+      "sha256": "859239603c5701320d982c9d73fbaa860b85583bcae3f9bdab54bbccc5b35aa7"
+    }
+  },
+  "comparison_to_original_nominal": {
+    "old_rms_dbfs": -13.764923317283564,
+    "new_rms_dbfs": -13.764924149307436,
+    "rms_difference_db": -8.32023873475663e-07,
+    "old_spectral_centroid_hz": 620.3475144170094,
+    "new_spectral_centroid_hz": 890.1180986373172,
+    "old_energy_1500_to_7000hz_fraction": 0.02826179596190732,
+    "new_energy_1500_to_7000hz_fraction": 0.10873792618727918,
+    "note": "RMS is matched. A higher coherent upper-harmonic energy fraction is substantive spectral brightening, not merely turning the new file up."
+  },
+  "split_layer_sum_max_error_pcm16_lsb": 1,
+  "checks": {
+    "all_unclipped": true,
+    "native_combined_loop_fundamental_450hz": true,
+    "rms_matches_old_within_0_02db": true,
+    "original_nominal_hash_unchanged": true,
+    "loop_seams_not_discontinuous": true,
+    "split_layers_sum_to_combined_within_2_pcm16_lsb": true,
+    "no_clipping_or_reverb_or_octave_down": true
+  }
+}

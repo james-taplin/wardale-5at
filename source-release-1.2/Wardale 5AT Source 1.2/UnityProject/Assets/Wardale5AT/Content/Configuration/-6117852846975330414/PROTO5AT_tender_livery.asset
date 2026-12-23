@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 945288799, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT_tender_livery
+  m_EditorClassIdentifier: 
+  parentType: {fileID: 11400000, guid: 3de02764dae6b0b4cba0cd878b300e54, type: 2}
+  id: PROTO5AT_tender
+  NameTranslationJson: '[{"Language":"English","Value":"Wardale 5AT Tender"}]'
+  NameTranslations:
+    Items:
+    - Language: 0
+      Value: Wardale 5AT Tender
+  icon: {fileID: 0}
+  localizationKey: ccl/livery/PROTO5AT_tender
+  prefab: {fileID: 3565431354240334317, guid: 5dac65aa0d9960a43861fc049dd1e017, type: 3}
+  interiorPrefab: {fileID: 0}
+  explodedInteriorPrefab: {fileID: 0}
+  externalInteractablesPrefab: {fileID: 3479169194176636504, guid: 42ecd96e3b685114fbc13c4d640b8881,
+    type: 3}
+  explodedExternalInteractablesPrefab: {fileID: 2318165541227577689, guid: 7001e7214aa199b4787820924fdcb923,
+    type: 3}
+  FrontBogie: 10000
+  RearBogie: 10000
+  BufferType: 10000
+  HasMUCable: 0
+  UseCustomHosePositions: 0
+  HideHookPlates: 1
+  HideFrontCoupler: 1
+  HideBackCoupler: 0
+  TrainsetLiveries: []
+  LocoSpawnGroups: []
+  _spawnGroupJson: '[]'
+  UnlockableAsWorkTrain: 0
+  UnlockPrice: 30000
+  SummonPrice: 5000
+  CatalogPage: {fileID: 11400000, guid: d49f4fabd6a84dd4f949b00fcf952452, type: 2}
+  MaxRepeatedSpawn: 0
+  AllowOnRegionalRoutes: 1
+  AllowOnExpressRoutes: 1
+  DemonstratorPartsOrderCost: 15000
+  DemonstratorPartsInstallationCost: 10000
+  DemonstratorPartName:
+    Items:
+    - Language: 0
+      Value: PROTO 5AT tender Drivetrain
+  DemonstratorPartNameShort:
+    Items:
+    - Language: 0
+      Value: PROTO 5AT tender Drivetrain
+  DemonstratorPoster: {fileID: 0}
+  DemonstratorIcon: {fileID: 0}
+  DemonstratorRustedIcon: {fileID: 0}
+  PartsModel: 0
+  PartsCargoPrefabDM1U: {fileID: 0}
+  PartsCargoPrefabFlatbed: {fileID: 0}
+  PartsCargoMass: 10000
+  _demoPartNameJson: '{"Items":[{"Language":"English","Value":"PROTO 5AT tender Drivetrain"}]}'
+  _demoPartNameShortJson: '{"Items":[{"Language":"English","Value":"PROTO 5AT tender
+    Drivetrain"}]}'
+  _buttons: 0

@@ -1,0 +1,39 @@
+"""One-time owned-source transition from rejected V5 to blank V6 review."""
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+source=ROOT/'unity_src/Editor/Proto5ATArtwork106.cs'
+mirror=ROOT/'PROTO 5AT/Assets/5AT/Editor/Proto5ATArtwork106.cs'
+(ROOT/'reference/cp106_artwork/geometry_v5_retopology/Proto5ATArtwork106.compiled-rejected-source.txt').write_bytes(mirror.read_bytes())
+s=source.read_text(encoding='utf-8-sig')
+def sub(a,b):
+    global s
+    assert s.count(a)==1,(a[:80],s.count(a));s=s.replace(a,b)
+sub('var cutters=new Dictionary<int,List<Func<Vector3,float>>>();foreach(int side in new[]{-1,1}){var planes=new List<Func<Vector3,float>>();for(int i=0;i<segments;i++)',
+    'var cutters=new Dictionary<int,List<Func<Vector3,float>>>();foreach(int side in new[]{-1,1}){var planes=new List<Func<Vector3,float>>();if(EnableWholeFront106){planes.Add(p=>p.z-5.900f);planes.Add(p=>p.y-1.200f);cutters[side]=planes;continue;}for(int i=0;i<segments;i++)')
+sub('if(p.Max(q=>q.z)<6.25f||p.Min(q=>q.z)>7.0f||p.Max(q=>q.y)<1.20f||p.Min(q=>q.y)>2.2f||p.Max(q=>Mathf.Abs(q.x))<.49f){output[sub].AddRange(abc);continue;}',
+    '''if(EnableWholeFront106){bool step=p.All(q=>Mathf.Abs(q.x)>1.050f&&q.z>5.940f&&q.z<6.270f&&q.y>1.240f&&q.y<1.510f)&&(p.Any(q=>Mathf.Abs(q.x)<1.277f)||p.Max(q=>q.y)<1.290f);if(step||p.Max(q=>q.z)<5.9f||p.Max(q=>q.y)<1.2f){output[sub].AddRange(abc);continue;}}
+            else if(p.Max(q=>q.z)<6.25f||p.Min(q=>q.z)>7.0f||p.Max(q=>q.y)<1.20f||p.Min(q=>q.y)>2.2f||p.Max(q=>Mathf.Abs(q.x))<.49f){output[sub].AddRange(abc);continue;}''')
+# Cache Unity mesh property arrays; accessing them copies the entire mesh.
+sub('var slots=rec.source_vertex_indices.ToList();var output=new List<int>[source.subMeshCount];int cuts=0;int segments=lod==0?96:lod==1?64:40;',
+    'var slots=rec.source_vertex_indices.ToList();var output=new List<int>[source.subMeshCount];int cuts=0;int segments=lod==0?96:lod==1?64:40;var originalV=source.vertices;var originalN=source.normals;var originalT=source.tangents;var originalC=source.colors;')
+a=s.index('    static Mesh CutCheeks106');b=s.index('    static Mesh RemoveOldRims106',a)
+section=s[a:b].replace('source.vertices[abc[','originalV[abc[').replace('source.normals[abc[','originalN[abc[').replace('source.tangents[abc[','originalT[abc[').replace('source.colors[abc[','originalC[abc[')
+s=s[:a]+section+s[b:]
+sub('reference/cp106_artwork/geometry_v5_retopology','reference/cp106_artwork/geometry_v6_blank_loft')
+sub('Ids.Keys.Where(p=>EnableFlushLamps106||EnableRetopology106||p!="front_lamps")','Ids.Keys.Where(p=>EnableFlushLamps106||EnableRetopology106||EnableWholeFront106||p!="front_lamps")')
+sub('part=="front_lamps"&&EnableRetopology106?RemoveOldRims106','part=="front_lamps"&&(EnableRetopology106||EnableWholeFront106)?RemoveOldRims106')
+sub('if(part=="fairing_valance"&&EnableRetopology106){','if(part=="fairing_valance"&&(EnableRetopology106||EnableWholeFront106)){')
+sub('mesh=CutCheeks106(mesh,matrix,lod,result);CheekApertureCheck106(mesh,matrix,result,false);','mesh=CutCheeks106(mesh,matrix,lod,result);if(!EnableWholeFront106)CheekApertureCheck106(mesh,matrix,result,false);')
+sub('if(!EnableFlushLamps106&&!EnableRetopology106&&item.Key=="front_lamps")','if(!EnableFlushLamps106&&!EnableRetopology106&&!EnableWholeFront106&&item.Key=="front_lamps")')
+sub('var mesh=EnableRetopology106&&item.Key=="front_lamps"?RemoveOldRims106','var mesh=(EnableRetopology106||EnableWholeFront106)&&item.Key=="front_lamps"?RemoveOldRims106')
+sub('if(EnableRetopology106&&item.Key=="fairing_valance")mesh=CutCheeks106','if((EnableRetopology106||EnableWholeFront106)&&item.Key=="fairing_valance")mesh=CutCheeks106')
+marker='            if(EnableFlushLamps106)FlushOptics106(root,assets,result);'
+sub(marker,marker+'''
+            if(EnableWholeFront106)
+            {
+                var front=JsonUtility.FromJson<FrontLoft106>(File.ReadAllText(Path.Combine(Root106,"reference/cp106_artwork/front_loft_blank.json")));
+                foreach(var level in front.levels){var mesh=new Mesh{name="Artwork106_front_shell_LOD"+level.lod,indexFormat=UnityEngine.Rendering.IndexFormat.UInt32};mesh.vertices=level.positions;mesh.normals=level.normals;mesh.triangles=level.triangles;mesh.RecalculateBounds();CheckClosed106(mesh,result);string path=Assets106+"/"+mesh.name+".asset";if(File.Exists(path))AssetDatabase.DeleteAsset(path);AssetDatabase.CreateAsset(mesh,path);assets.Add(path);var go=new GameObject(mesh.name);go.transform.SetParent(root.transform,false);go.AddComponent<MeshFilter>().sharedMesh=mesh;var material=new Material(Shader.Find("Standard")){color=new Color(.055f,.10f,.26f)};material.SetFloat("_Glossiness",.40f);go.AddComponent<MeshRenderer>().sharedMaterial=material;go.SetActive(level.lod==0);result.lamp_cheek_meshes.Add(new HardwareRecord{support_mesh_name=mesh.name,lod=level.lod,triangles=mesh.triangles.Length/3,features=new List<string>{"Blank clean whole upper front analytic loft pending independent visual review","True central well and exact retained upper step cutouts","No lamp apertures yet; no new UVs/textures"}});}
+                var hidden=root.GetComponentsInChildren<MeshFilter>(true).Where(m=>m.name.StartsWith("lamp_F_head_")||m.name.StartsWith("lamp_F_marker_")).Select(m=>m.sharedMesh).ToArray();foreach(var mf in root.GetComponentsInChildren<MeshFilter>(true).Where(m=>hidden.Contains(m.sharedMesh))){var renderer=mf.GetComponent<Renderer>();if(renderer)renderer.enabled=false;}result.checks.Add("Blank whole-front gate: old front optics hidden for geometry review only; new lens apertures/mounts intentionally pending surface approval");
+            }''')
+source.write_bytes(s.replace('\n','\r\n').encode('utf-8'));mirror.write_bytes(source.read_bytes())
+print(source)

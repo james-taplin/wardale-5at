@@ -1,0 +1,1924 @@
+{
+  "status": "OFFLINE revision2, awaiting James listening; not imported built or installed",
+  "user_feedback": "First draft rejected: chord-like hooter, bass-heavy chuffs, lost hiss, machinegun-like medium speed and mushy high speed",
+  "hooter_method": {
+    "method": "Analysis/resynthesis from Aeolus capture: recorded harmonic phase and slow envelope, one shared 450Hz phase trajectory, explicitly controlled partial amplitudes; not unchanged sample playback",
+    "fundamental_hz": 450,
+    "partial_amplitudes": {
+      "1": 1.0,
+      "2": 0.045,
+      "3": 0.22,
+      "4": 0.012,
+      "5": 0.095,
+      "6": 0.006,
+      "7": 0.045,
+      "9": 0.02,
+      "11": 0.009
+    },
+    "relative_phase_radians": {
+      "1": 0.0,
+      "2": -3.2069237244367303,
+      "3": -10.343234150552739,
+      "4": -9.773194161610348,
+      "5": -15.32959900416093,
+      "6": -20.46206000133424,
+      "7": -23.212993989768066,
+      "9": -27.193581407508077,
+      "11": -36.19954883365982
+    },
+    "required_fundamental_over_second_db": 26.935749724493125,
+    "independent_voices": 1,
+    "suboctave": false,
+    "fifths": false,
+    "chorus": false,
+    "note": "Harmonics are not extra notes. Bass/fundamental must dominate upper octave, unlike the rejected preset-derived draft."
+  },
+  "hooter_measurements": {
+    "fundamental_over_strongest_upper_partial_db": 13.151440864132118,
+    "octave_over_fundamental_db": -26.935698515616355,
+    "near_fundamental_hz": 450.0
+  },
+  "hooter_cue": {
+    "A_seconds": 10.8,
+    "B_starts_s": 11.450000000000001,
+    "B_seconds": 10.8,
+    "matched_rms_dbfs": -17.07743928643524
+  },
+  "source_recording": "Existing CC0 keithpeter public HQ MP3 preview, twelve distinct releases, not the cleaned single event reused twelve times",
+  "source_file": "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_125211_preview_mono48.wav",
+  "source_sha256": "e05859d059112f331fd8d8f022f86e98b68e6c280ea10e8ebfe3ed389c927e21",
+  "source_extractions": [
+    {
+      "take": 0,
+      "source_peak_s": 46.58,
+      "start_s": 46.48,
+      "end_s": 46.959999999999994
+    },
+    {
+      "take": 1,
+      "source_peak_s": 47.57,
+      "start_s": 47.47,
+      "end_s": 47.949999999999996
+    },
+    {
+      "take": 2,
+      "source_peak_s": 48.37,
+      "start_s": 48.269999999999996,
+      "end_s": 48.74999999999999
+    },
+    {
+      "take": 3,
+      "source_peak_s": 49.18,
+      "start_s": 49.08,
+      "end_s": 49.559999999999995
+    },
+    {
+      "take": 4,
+      "source_peak_s": 49.91,
+      "start_s": 49.809999999999995,
+      "end_s": 50.28999999999999
+    },
+    {
+      "take": 5,
+      "source_peak_s": 50.59,
+      "start_s": 50.49,
+      "end_s": 50.97
+    },
+    {
+      "take": 6,
+      "source_peak_s": 51.19,
+      "start_s": 51.089999999999996,
+      "end_s": 51.56999999999999
+    },
+    {
+      "take": 7,
+      "source_peak_s": 51.82,
+      "start_s": 51.72,
+      "end_s": 52.199999999999996
+    },
+    {
+      "take": 8,
+      "source_peak_s": 52.43,
+      "start_s": 52.33,
+      "end_s": 52.809999999999995
+    },
+    {
+      "take": 9,
+      "source_peak_s": 52.97,
+      "start_s": 52.87,
+      "end_s": 53.349999999999994
+    },
+    {
+      "take": 10,
+      "source_peak_s": 53.49,
+      "start_s": 53.39,
+      "end_s": 53.87
+    },
+    {
+      "take": 11,
+      "source_peak_s": 54.04,
+      "start_s": 53.94,
+      "end_s": 54.419999999999995
+    }
+  ],
+  "chuff_cases": [
+    {
+      "kmh": 8,
+      "starts_s": 0,
+      "cue": {
+        "A_seconds": 5.0,
+        "B_starts_s": 5.65,
+        "B_seconds": 5.0,
+        "matched_rms_dbfs": -20.022233507170192
+      },
+      "rejected": {
+        "body_100_700_fraction": 0.6297648736547963,
+        "middle_700_3000_fraction": 0.31954202194234266,
+        "sharp_3000_9500_fraction": 0.04925954989110575,
+        "sub100_fraction": 0.00142164774629795,
+        "peak_dbfs": -13.18613337140042,
+        "rms_dbfs": -30.871031391259287
+      },
+      "revised": {
+        "body_100_700_fraction": 0.21141802303815974,
+        "middle_700_3000_fraction": 0.47106513080731627,
+        "sharp_3000_9500_fraction": 0.3175164337953274,
+        "sub100_fraction": 2.56471459515312e-07,
+        "peak_dbfs": -13.009764070456647,
+        "rms_dbfs": -30.873889631436448
+      },
+      "playback": {
+        "simulated_events": 8,
+        "largest_active_loop_sources": 0,
+        "layer_starts": {},
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      }
+    },
+    {
+      "kmh": 35,
+      "starts_s": 11.15,
+      "cue": {
+        "A_seconds": 5.0,
+        "B_starts_s": 5.65,
+        "B_seconds": 5.0,
+        "matched_rms_dbfs": -17.07743928643524
+      },
+      "rejected": {
+        "body_100_700_fraction": 0.6283538182489761,
+        "middle_700_3000_fraction": 0.3207285800808876,
+        "sharp_3000_9500_fraction": 0.04955131528719424,
+        "sub100_fraction": 0.0013537118469856841,
+        "peak_dbfs": -12.537161132167235,
+        "rms_dbfs": -24.7950153587875
+      },
+      "revised": {
+        "body_100_700_fraction": 0.21119337343660505,
+        "middle_700_3000_fraction": 0.47093565936114884,
+        "sharp_3000_9500_fraction": 0.3178696270656332,
+        "sub100_fraction": 1.152438523191394e-06,
+        "peak_dbfs": -11.308991089651306,
+        "rms_dbfs": -24.823445431394976
+      },
+      "playback": {
+        "simulated_events": 33,
+        "largest_active_loop_sources": 0,
+        "layer_starts": {},
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      }
+    },
+    {
+      "kmh": 115,
+      "starts_s": 22.3,
+      "cue": {
+        "A_seconds": 5.0,
+        "B_starts_s": 5.65,
+        "B_seconds": 5.0,
+        "matched_rms_dbfs": -17.07743928643524
+      },
+      "rejected": {
+        "body_100_700_fraction": 0.6250749921809097,
+        "middle_700_3000_fraction": 0.3234331736479137,
+        "sharp_3000_9500_fraction": 0.04785304969787673,
+        "sub100_fraction": 0.0014450485808542683,
+        "peak_dbfs": -15.510960141282325,
+        "rms_dbfs": -29.512271776265226
+      },
+      "revised": {
+        "body_100_700_fraction": 0.19238542265842212,
+        "middle_700_3000_fraction": 0.4603071223002179,
+        "sharp_3000_9500_fraction": 0.3243145544956178,
+        "sub100_fraction": 1.6677443495137684e-06,
+        "peak_dbfs": -16.391231681583967,
+        "rms_dbfs": -29.60642543892831
+      },
+      "playback": {
+        "simulated_events": 109,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.25,
+        "control_holds": []
+      }
+    }
+  ],
+  "acceleration_state": {
+    "simulated_events": 360,
+    "largest_active_loop_sources": 2,
+    "layer_starts": {
+      "12Hz_medium": 1,
+      "24Hz_medium": 1,
+      "36Hz_medium": 1
+    },
+    "phase_offset_cycles": 0.25,
+    "control_holds": []
+  },
+  "high_speed_envelope_comparison": {
+    "rejected": {
+      "digital_peak_dbfs": -15.510960141282325,
+      "digital_rms_dbfs": -29.512271776265226,
+      "5ms_RMS_envelope_p95_to_p05_db": 7.394225947642241,
+      "5ms_energy_envelope_coefficient_of_variation": 0.5233486291701738,
+      "10ms_normalized_RMS_rise_p95": 0.4934578453341012,
+      "cadence_first_6_harmonics_RMS_over_DC": 0.19917397667010342,
+      "cadence_second_harmonic_over_DC": 0.07362448341895898
+    },
+    "revised": {
+      "digital_peak_dbfs": -16.391231681583967,
+      "digital_rms_dbfs": -29.60642543892831,
+      "5ms_RMS_envelope_p95_to_p05_db": 3.110132065377085,
+      "5ms_energy_envelope_coefficient_of_variation": 0.2158282437456859,
+      "10ms_normalized_RMS_rise_p95": 0.2438347575339639,
+      "cadence_first_6_harmonics_RMS_over_DC": 0.07453764722328927,
+      "cadence_second_harmonic_over_DC": 0.01563871038734991
+    }
+  },
+  "stress_cases": [
+    {
+      "pressure_gauge_bar": 3,
+      "peak_dbfs": -19.830903939160805,
+      "playback": {
+        "simulated_events": 183,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_low": 1,
+          "24Hz_low": 1,
+          "36Hz_low": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      }
+    },
+    {
+      "pressure_gauge_bar": 5,
+      "peak_dbfs": -18.763624994432025,
+      "playback": {
+        "simulated_events": 183,
+        "largest_active_loop_sources": 4,
+        "layer_starts": {
+          "12Hz_low": 1,
+          "12Hz_medium": 1,
+          "24Hz_low": 1,
+          "24Hz_medium": 1,
+          "36Hz_low": 1,
+          "36Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      }
+    },
+    {
+      "pressure_gauge_bar": 6.5,
+      "peak_dbfs": -13.67247824940513,
+      "playback": {
+        "simulated_events": 183,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "24Hz_medium": 1,
+          "36Hz_medium": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      }
+    },
+    {
+      "pressure_gauge_bar": 8,
+      "peak_dbfs": -13.38433976873064,
+      "playback": {
+        "simulated_events": 183,
+        "largest_active_loop_sources": 4,
+        "layer_starts": {
+          "12Hz_medium": 1,
+          "12Hz_high": 1,
+          "24Hz_medium": 1,
+          "24Hz_high": 1,
+          "36Hz_medium": 1,
+          "36Hz_high": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      }
+    },
+    {
+      "pressure_gauge_bar": 10,
+      "peak_dbfs": -9.034765709488639,
+      "playback": {
+        "simulated_events": 183,
+        "largest_active_loop_sources": 2,
+        "layer_starts": {
+          "12Hz_high": 1,
+          "24Hz_high": 1,
+          "36Hz_high": 1
+        },
+        "phase_offset_cycles": 0.5,
+        "control_holds": []
+      }
+    }
+  ],
+  "source_contract": {
+    "speed": [
+      [
+        [
+          8.0,
+          0.0
+        ],
+        [
+          12.0,
+          1.0
+        ],
+        [
+          16.0,
+          1.0
+        ],
+        [
+          24.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          16.0,
+          0.0
+        ],
+        [
+          24.0,
+          1.0
+        ],
+        [
+          28.0,
+          1.0
+        ],
+        [
+          36.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          28.0,
+          0.0
+        ],
+        [
+          36.0,
+          1.0
+        ],
+        [
+          50.0,
+          1.0
+        ]
+      ]
+    ],
+    "event": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01,
+        0.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        12.0,
+        0.0
+      ]
+    ],
+    "pressure_event": {
+      "keys": [
+        {
+          "time": 0.0,
+          "value": 0.0,
+          "inSlope": -0.00816537719219923,
+          "outSlope": -0.00816537719219923,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 1.0
+        },
+        {
+          "time": 1.0,
+          "value": 0.0,
+          "inSlope": -0.0,
+          "outSlope": -0.0,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.37559202313423157
+        },
+        {
+          "time": 2.0,
+          "value": 0.698654294013977,
+          "inSlope": 0.09688346087932587,
+          "outSlope": 0.09688346087932587,
+          "weightedMode": 0,
+          "inWeight": 0.2691377103328705,
+          "outWeight": 0.04089217633008957
+        },
+        {
+          "time": 11.0,
+          "value": 1.0,
+          "inSlope": -0.0,
+          "outSlope": -0.0,
+          "weightedMode": 0,
+          "inWeight": 0.091343455016613,
+          "outWeight": 0.0
+        }
+      ],
+      "pre": 2,
+      "post": 2,
+      "rotation": 4
+    },
+    "source_threshold": 0.01,
+    "native_rms_gain": 0.8
+  },
+  "checks": 140,
+  "failures": 0,
+  "results": [
+    {
+      "passed": true,
+      "check": "Hooter fundamental dominates every upper partial by at least12dB"
+    },
+    {
+      "passed": true,
+      "check": "Hooter upper octave at least23dB below fundamental"
+    },
+    {
+      "passed": true,
+      "check": "Hooter is one nominal450Hz note"
+    },
+    {
+      "passed": true,
+      "check": "Current production control path parsed without changing it"
+    },
+    {
+      "passed": true,
+      "check": "Comparison uses identical native-model source starts and event delivery at8kmh"
+    },
+    {
+      "passed": true,
+      "check": "Raw production-model mix retains headroom at8kmh"
+    },
+    {
+      "passed": true,
+      "check": "Comparison uses identical native-model source starts and event delivery at35kmh"
+    },
+    {
+      "passed": true,
+      "check": "Raw production-model mix retains headroom at35kmh"
+    },
+    {
+      "passed": true,
+      "check": "Comparison uses identical native-model source starts and event delivery at115kmh"
+    },
+    {
+      "passed": true,
+      "check": "Raw production-model mix retains headroom at115kmh"
+    },
+    {
+      "passed": true,
+      "check": "High-speed energy-envelope variation reduced against rejected granular bed"
+    },
+    {
+      "passed": true,
+      "check": "Raw multibank acceleration mix has headroom"
+    },
+    {
+      "passed": true,
+      "check": "Unnormalised native-model mix safe through speed-bank overlap at3bar gauge"
+    },
+    {
+      "passed": true,
+      "check": "Unnormalised native-model mix safe through speed-bank overlap at5bar gauge"
+    },
+    {
+      "passed": true,
+      "check": "Unnormalised native-model mix safe through speed-bank overlap at6.5bar gauge"
+    },
+    {
+      "passed": true,
+      "check": "Unnormalised native-model mix safe through speed-bank overlap at8bar gauge"
+    },
+    {
+      "passed": true,
+      "check": "Unnormalised native-model mix safe through speed-bank overlap at10bar gauge"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_low_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_low_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_medium_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_medium_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase0_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase0_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase0_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase1_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase1_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase1_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase2_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase2_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase2_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase3_take0.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase3_take1.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/oneshots/5at_high_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/oneshots/5at_high_phase3_take2.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_low_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_low_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_low_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_medium_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_medium_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_medium_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_high_12chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_high_24chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: chuffs/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: chuffs/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: chuffs/loops/5at_high_36chuffs_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: hooter/5at_single_note_hooter_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: hooter/5at_single_note_hooter_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "Ordinary-step loop boundary: hooter/5at_single_note_hooter_loop.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/01_hooter_A_rejected_B_single_note.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/01_hooter_A_rejected_B_single_note.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/hooter_single_note.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/hooter_single_note.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/chuffs_8kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/chuffs_8kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/chuffs_35kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/chuffs_35kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/chuffs_115kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/chuffs_115kmh_A_rejected_B_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/02_chuffs_A_rejected_B_revised_at_each_speed.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/02_chuffs_A_rejected_B_revised_at_each_speed.wav"
+    },
+    {
+      "passed": true,
+      "check": "No clipped PCM: previews/03_acceleration_35_to_170kmh_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "Bounded DC: previews/03_acceleration_35_to_170kmh_revised.wav"
+    },
+    {
+      "passed": true,
+      "check": "Body remains fuller without bass dominance at 8"
+    },
+    {
+      "passed": true,
+      "check": "Sharp hiss has explicit measurable energy at 8"
+    },
+    {
+      "passed": true,
+      "check": "Body remains fuller without bass dominance at 35"
+    },
+    {
+      "passed": true,
+      "check": "Sharp hiss has explicit measurable energy at 35"
+    },
+    {
+      "passed": true,
+      "check": "Body remains fuller without bass dominance at 115"
+    },
+    {
+      "passed": true,
+      "check": "Sharp hiss has explicit measurable energy at 115"
+    },
+    {
+      "passed": true,
+      "check": "Previous drafts, releases, native sources and burner/fan files byte-identical"
+    }
+  ],
+  "files": [
+    {
+      "path": "chuffs/oneshots/5at_low_phase0_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "0467c6494dc3765462dc50e1444d6be8987e7b606ab2a273bfba4ee2d9a2d1e1",
+      "peak_dbfs": -17.927132086659505,
+      "rms_dbfs": -33.209506192182886,
+      "dc": 7.417466905381945e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase0_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "ba7587cfec8ea7bd04f11a44b8b5c904b8cca8c2d4440521022bd4de8c370447",
+      "peak_dbfs": -17.314514980603914,
+      "rms_dbfs": -32.69220397937087,
+      "dc": 2.384185791015625e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase0_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "74838192eb74690b93226027cc10dfaa1c46196d7deeead61e8a1f16310faf75",
+      "peak_dbfs": -17.782191351693513,
+      "rms_dbfs": -33.49362044130543,
+      "dc": 9.669197930230035e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase1_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "859ce5e6bdc2d8f4c8a65ff20c1f0a4f0f881f66eb9d624007f376fdaf970c42",
+      "peak_dbfs": -17.773981625526496,
+      "rms_dbfs": -33.34349933260719,
+      "dc": 6.622738308376736e-09,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase1_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "6a41e76eb7ad8ed7d325a27c5f748b2f8c842978809d10c99b8d5f6200db36c7",
+      "peak_dbfs": -17.320354234362025,
+      "rms_dbfs": -33.266139492211096,
+      "dc": -3.9736429850260414e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase1_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "c4f09d1b63325f55de75d6a4028a923c3c2fb3e6ff6c65ce7804374851a4f8d7",
+      "peak_dbfs": -16.85596024239431,
+      "rms_dbfs": -32.95834021646005,
+      "dc": 2.5166405571831597e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase2_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "f81260cb3add5dc65dfe61dea70a87d6e9e1cc61bf60739b121451531d02566c",
+      "peak_dbfs": -18.07028619839191,
+      "rms_dbfs": -33.41516640702925,
+      "dc": -3.178914388020833e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase2_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "bf9bdc8381ff5f45eafe7d898c0cf1aa5f4705c10bcdad207816e840b77a3176",
+      "peak_dbfs": -15.866196190046049,
+      "rms_dbfs": -32.8354769977994,
+      "dc": 4.1060977511935764e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase2_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "26e2afdc6e9b9dc9104427dc6a8915bd95716af761759b4f9a99419a89b6eedc",
+      "peak_dbfs": -17.479516489112367,
+      "rms_dbfs": -33.399001963188205,
+      "dc": -5.0332811143663194e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase3_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "05904d2d394a79cbc9c1d2dbe99125db25ee1ca31beeed543a1fc109592a2f31",
+      "peak_dbfs": -18.454363371315115,
+      "rms_dbfs": -33.39137058946517,
+      "dc": -2.7815500895182292e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase3_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "d4592b83110564e093b57b835b85e2834f914e50c8b5c3168d13da39474ca46e",
+      "peak_dbfs": -16.014023484693162,
+      "rms_dbfs": -32.596405919943855,
+      "dc": 9.27183363172743e-09,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_low_phase3_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "93ad936e7061acf616d23bfc0e60be96ed4834c0410ccc8fc160989a6fae0836",
+      "peak_dbfs": -16.859652437832718,
+      "rms_dbfs": -33.57783184194437,
+      "dc": 9.27183363172743e-09,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase0_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "1d8539c22ba522e16d5d072bd994a0d73bd029c8f70e40f6bf27618d063be806",
+      "peak_dbfs": -13.721636539417954,
+      "rms_dbfs": -27.724154846928016,
+      "dc": -6.092919243706597e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase0_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "5115815b1d6188ffa71d93db70c92737c3203f4f7434da0e1be2f6fca786f270",
+      "peak_dbfs": -10.889980012285875,
+      "rms_dbfs": -27.451067967885994,
+      "dc": 9.139378865559896e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase0_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "424aabcf3b1b5e8d97d60656d862207a81329590dd7ec47f5cb26a43e5154fe1",
+      "peak_dbfs": -12.333398433397846,
+      "rms_dbfs": -28.04649693081878,
+      "dc": -2.1192762586805556e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase1_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "c520d9243530e758f9ad63736217222a469bcfdc7a19d0672223fffa388e931c",
+      "peak_dbfs": -11.579729219099422,
+      "rms_dbfs": -27.70210379243768,
+      "dc": 4.238552517361111e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase1_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "b55c1506a549a1b6b1ef02c433f364b55dddd57aecd467f33f2d206fc85792cb",
+      "peak_dbfs": -11.609944542837196,
+      "rms_dbfs": -27.756391970305522,
+      "dc": 1.404020521375868e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase1_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "af7ed9081e965ac70af3ade5d497e1f0f5abccb63420f08af5d5043f8f79fe4d",
+      "peak_dbfs": -12.23743282593327,
+      "rms_dbfs": -27.15663784809296,
+      "dc": 1.1920928955078126e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase2_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "21e3205663830f00473ee8f1af554bf07c83bdd2cf2486924775c64c6fa5173a",
+      "peak_dbfs": -13.36989219879788,
+      "rms_dbfs": -27.66590204612315,
+      "dc": -8.477105034722223e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase2_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "061116090db36ec2ddf627f7fbcf0e93efee3c7dbf4162a3d7e5b7dc654eb633",
+      "peak_dbfs": -12.23743282593327,
+      "rms_dbfs": -27.839110893800797,
+      "dc": -1.4570024278428819e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase2_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "d22549a9e2627b7e05b534a1916c21fac8e850a7b5253574b4a27f90a0268abd",
+      "peak_dbfs": -12.06987491774062,
+      "rms_dbfs": -28.05198164954445,
+      "dc": -1.3245476616753471e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase3_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "f4836b2a2f1fc833be92e907b214246b9506fb229a973202077a37ecf38f5b6b",
+      "peak_dbfs": -12.427110152740383,
+      "rms_dbfs": -27.32254130897491,
+      "dc": -5.5631001790364584e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase3_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "e9f4f27a26bb0b3ffdf3ce134db19a3ef899007ff17b02fa067a444d8a59ebac",
+      "peak_dbfs": -11.03701944724953,
+      "rms_dbfs": -27.76873664984133,
+      "dc": -6.622738308376736e-09,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_medium_phase3_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "f2925e578a012d629fe59d668a624093c345b7f69af9fe304584dc61d7bb4dbf",
+      "peak_dbfs": -11.809980920882147,
+      "rms_dbfs": -27.91541009929543,
+      "dc": -1.0463926527235243e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase0_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "c5d9ee4aaf723c34c80fb0de52d4ffc95c579ecf1ed1a7d43e2aee63c1d1f1c8",
+      "peak_dbfs": -10.08520494699453,
+      "rms_dbfs": -24.885759934801747,
+      "dc": -5.6955549452039933e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase0_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "43289488ae151df7f452061a0bc0ea89ed43b380ceeb240e0b424e45cbe37cef",
+      "peak_dbfs": -9.58360878433805,
+      "rms_dbfs": -24.335650572003598,
+      "dc": 1.1920928955078126e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase0_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "651e8145a094025c5ba187e28f24dcf13f1c75b75e48f0826681925d5d912580",
+      "peak_dbfs": -8.836830930070226,
+      "rms_dbfs": -24.861449129390046,
+      "dc": 9.006924099392361e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase1_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "62d735be7b21fef9cb2d905f2aea0d351dfe283726bb887ddc193336a38feea3",
+      "peak_dbfs": -9.358828587314113,
+      "rms_dbfs": -24.639503799354078,
+      "dc": 3.4438239203559025e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase1_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "401f89daa271a5ae8ae8b36b12232c48e44293c90b573888e5c8df9206adfdad",
+      "peak_dbfs": -9.520716315671615,
+      "rms_dbfs": -25.058847905819274,
+      "dc": -1.231829325358073e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase1_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "7a8d32a6af11596b0491becd387cf1b7b2d2e006957dfb48654d1b65ecb335f6",
+      "peak_dbfs": -9.416635782716657,
+      "rms_dbfs": -25.131666136582957,
+      "dc": 1.4570024278428819e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase2_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "7329c6d0b011e7d40aaf854237ffe21468a35ac7a47b1f2cbe7d359a72655bc5",
+      "peak_dbfs": -9.494579027170488,
+      "rms_dbfs": -25.124175577897514,
+      "dc": 5.6955549452039933e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase2_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "2e80ce1a36155096e0fdb46e6052fc7d79567f6c6dab4da0a4089dc456bd371f",
+      "peak_dbfs": -9.20219670831073,
+      "rms_dbfs": -24.83353741215817,
+      "dc": 5.0332811143663194e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase2_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "fdf8f1b6c32858e71620980a1339f71b957d4a787fcfe3c5e08240ddd04f482b",
+      "peak_dbfs": -8.062261984288012,
+      "rms_dbfs": -24.728798442334465,
+      "dc": -4.9008263481987845e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase3_take0.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "66aa9e681f6b8afba228352d22ba6e60282c3910d48c94ee6c54ca5492a8d696",
+      "peak_dbfs": -9.75141051505021,
+      "rms_dbfs": -24.844543999493176,
+      "dc": -5.298190646701389e-09,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase3_take1.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "a6dfd3b910b7533f52953016b33809d083740a01dafa6655fe8f3e559425acfb",
+      "peak_dbfs": -8.075013147723348,
+      "rms_dbfs": -24.74530037756962,
+      "dc": -1.231829325358073e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/oneshots/5at_high_phase3_take2.wav",
+      "seconds": 0.48,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "0c9b14f63b38faab9ac313dc402ca3f4ecad167df8cfe6108c79bce53adfcb08",
+      "peak_dbfs": -9.175474396781135,
+      "rms_dbfs": -24.965439657130513,
+      "dc": -9.271833631727431e-08,
+      "clipped_samples": 0
+    },
+    {
+      "path": "chuffs/loops/5at_low_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "6c32fcd88b5181956dd52cf7524a52af37f7ac756bcf9f4bede6357f50263b94",
+      "peak_dbfs": -14.753214950497009,
+      "rms_dbfs": -29.286134072763787,
+      "dc": 2.559026082356771e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.005859375,
+      "seam_vs_p99_step": 0.14339058999253174
+    },
+    {
+      "path": "chuffs/loops/5at_low_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "9dc09c1924227b05d0e9b452f56a94eba03b107176033f92b9cdf2c72820e663",
+      "peak_dbfs": -15.443508228955691,
+      "rms_dbfs": -28.68056453216951,
+      "dc": -5.022684733072917e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.004058837890625,
+      "seam_vs_p99_step": 0.09261838440111421
+    },
+    {
+      "path": "chuffs/loops/5at_low_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "d934eb12664ac1b9e43e10c07f86e2b9407af65a2f824364f561e86ca731f08d",
+      "peak_dbfs": -14.828884094030169,
+      "rms_dbfs": -28.182530707958172,
+      "dc": 2.209345499674479e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.01934814453125,
+      "seam_vs_p99_step": 0.41601049868766404
+    },
+    {
+      "path": "chuffs/loops/5at_medium_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "1269f4cc9185c311a71883a59e39c039cf06afe165e253e7a4ca6bf7f62adf4d",
+      "peak_dbfs": -11.1129123690276,
+      "rms_dbfs": -24.57376030705342,
+      "dc": 2.4318695068359373e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.013824462890625,
+      "seam_vs_p99_step": 0.19695652173913045
+    },
+    {
+      "path": "chuffs/loops/5at_medium_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "52a7e08a91b765848443588c1434aa1795bc41693114bf1bf344b5376dae584d",
+      "peak_dbfs": -10.377889706527053,
+      "rms_dbfs": -24.023128549949014,
+      "dc": -9.854634602864583e-09,
+      "clipped_samples": 0,
+      "seam_step": 0.029327392578125,
+      "seam_vs_p99_step": 0.3912866449511401
+    },
+    {
+      "path": "chuffs/loops/5at_medium_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "1af261c7ccc7ac145b83f1159fb241c8ed3007c06abc093ff8d6d34b38006ffd",
+      "peak_dbfs": -10.076744114805882,
+      "rms_dbfs": -23.48532382403807,
+      "dc": -2.0821889241536458e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.040985107421875,
+      "seam_vs_p99_step": 0.5123959374594644
+    },
+    {
+      "path": "chuffs/loops/5at_high_12chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "13ab36646557140d4c5f2bbfc7d274634c38dd201314b6eb977054594153dc71",
+      "peak_dbfs": -7.608891360316611,
+      "rms_dbfs": -21.488614961909853,
+      "dc": 1.5894571940104166e-10,
+      "clipped_samples": 0,
+      "seam_step": 0.001739501953125,
+      "seam_vs_p99_step": 0.017319858281019312
+    },
+    {
+      "path": "chuffs/loops/5at_high_24chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "4b6e91c05aa82490b2c0b7e929bb90c016571d56268acb69ef77f4a08b66b65b",
+      "peak_dbfs": -5.680116640845738,
+      "rms_dbfs": -20.86844153929126,
+      "dc": -2.686182657877604e-08,
+      "clipped_samples": 0,
+      "seam_step": 0.01409912109375,
+      "seam_vs_p99_step": 0.13061916878710772
+    },
+    {
+      "path": "chuffs/loops/5at_high_36chuffs_loop.wav",
+      "seconds": 4.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "b25a6343f76be24d452a6dfa0a3e32ac8aa3bb2ef24e6ee4026f43b49167b67e",
+      "peak_dbfs": -7.305540771331732,
+      "rms_dbfs": -20.377433797537524,
+      "dc": -3.0199686686197916e-09,
+      "clipped_samples": 0,
+      "seam_step": 0.119873046875,
+      "seam_vs_p99_step": 1.0485851575013347
+    },
+    {
+      "path": "hooter/5at_single_note_hooter_loop.wav",
+      "seconds": 6.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "5ab2c20b288d95ddfffd3bb5b6290467a0c5a5dd5f0fdd583fa6ec60be3ab051",
+      "peak_dbfs": -8.532107444654272,
+      "rms_dbfs": -13.765453192027817,
+      "dc": 9.218851725260417e-09,
+      "clipped_samples": 0,
+      "seam_step": 0.001678466796875,
+      "seam_vs_p99_step": 0.053501945525291826
+    },
+    {
+      "path": "previews/01_hooter_A_rejected_B_single_note.wav",
+      "seconds": 22.25,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "059553a3b16cb1b39e5c798be466a87e198adf6c25755172187432ba5aa92727",
+      "peak_dbfs": -4.055298571419174,
+      "rms_dbfs": -17.20646629133214,
+      "dc": -1.997926976350363e-05,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/hooter_single_note.wav",
+      "seconds": 10.8,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "e7bf0c41e495321332424b31ea78e671c910684bfc37cc9d11b363bfdd03dcc3",
+      "peak_dbfs": -9.040830199675453,
+      "rms_dbfs": -17.07770376641394,
+      "dc": -2.9193030463324653e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/chuffs_8kmh_A_rejected_B_revised.wav",
+      "seconds": 10.65,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "b6d342689820f2a30fa37c0a3924f1f649c0ab07e96dbec642d89c0c05ab89bb",
+      "peak_dbfs": -2.1584613831352866,
+      "rms_dbfs": -20.427230880026322,
+      "dc": 4.547787757360133e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/chuffs_35kmh_A_rejected_B_revised.wav",
+      "seconds": 10.65,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "1e4bffc7915eafcf5e55868b73e8e9a6441565ec2d6b5bdd5b81b0415268fadf",
+      "peak_dbfs": -3.5634083784355446,
+      "rms_dbfs": -17.417468371681903,
+      "dc": -1.639901938759292e-07,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/chuffs_115kmh_A_rejected_B_revised.wav",
+      "seconds": 10.65,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "b914ca9373ed691f26623437b0fc836f8440eb14bbaf49c46ead31a1c6c5c3e9",
+      "peak_dbfs": -3.07633042099323,
+      "rms_dbfs": -17.43173565466258,
+      "dc": 4.3255920887739635e-06,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/02_chuffs_A_rejected_B_revised_at_each_speed.wav",
+      "seconds": 33.45,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "1fcb973256662641be2189970a0c79bc2ee1bafab1053011ddc97c83a3e3feae",
+      "peak_dbfs": -2.1584613831352866,
+      "rms_dbfs": -18.414127082048946,
+      "dc": 1.46978936150232e-06,
+      "clipped_samples": 0
+    },
+    {
+      "path": "previews/03_acceleration_35_to_170kmh_revised.wav",
+      "seconds": 16.0,
+      "rate": 48000,
+      "channels": 1,
+      "format": "PCM16",
+      "sha256": "fab56dfc96a3a447c2d13a91cd4dd8b1290490dc950683a56b25eea909b459fd",
+      "peak_dbfs": -11.656479818758713,
+      "rms_dbfs": -28.189559076992698,
+      "dc": -2.5081634521484376e-07,
+      "clipped_samples": 0
+    }
+  ],
+  "protected_hashes": {
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\audio-validation.json": "d88f19a391f1dedba05f8334987f906e4f7533d4104a6c5c135e401d9ee39426",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\README.md": "0d5dd32e81ff7d89cac4f4f8cc709badffcbe74a3189a1e3a33219edfa6000bf",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\5AT_exhaust_physics_audition.wav": "44fc0737f779a8eba4e0374af936187f8cc8e6103f77d899fe94c109213427b0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\5AT_exhaust_speed_audition.wav": "3821dba33aebe8b73f9f845b8e043c7f1a929eefe794da7fd71881dea6c01adb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\exhaust_design_and_checks.json": "b3e45a71b2f5b5adc608172c83e475f692de2c3c95d76f3d4220c2a99b168e24",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\generation.json": "21ead7f4c318f78562a73f122d193c91790fedcf5cc4cf44751e451498808cce",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\README.md": "ea0bb633551f094027c3423a4708996b2bc1b17bdab77741420b3478429968bd",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\validation.json": "190290c8a7559af0c362acd0600e234a0571b0a33ca21cad5085e8f7a214d390",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\5AT_exhaust_hiss_audition.wav": "1dbc72e9a918cfb5872f358c92873180c2b7f67a6f2f8f1a03036a26c8e5c983",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\5AT_hiss_AB_matched_main.wav": "1dacd56292a476d0a608fd317d602b4055a49968c3ed92af34c53848241e673f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\exhaust_hiss_design_and_checks.json": "c8c9d3dbbaee8b6eafc87dcfedb6bc2c278adc24be5d433b327cf329f171d921",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_clear_audition.wav": "1a028533f12ed41981230a7506fd7b252b5b888f24a8d7edc7ce6d932083317a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_clear_loop.wav": "a40c39243b2edcaf17d131bffe0dbe17294425f5a1a21d36e481bce7c691d8b7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_clear_release.wav": "ac72dbeda4c402add09af4344735bc6c6834e8c7b3b0be0f0582a72b1288f097",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_clear_start.wav": "2e7254c73e2096bb2831bdb97d56f6d0d1459f8e3423a82d13e79d71d57e4b51",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_dark_audition.wav": "98ed27c4661e891524684f0dfd422404cf490bafad0ffbeb82611a341ea9016a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_dark_loop.wav": "11a3392fbe99a855a89631ac747ed2302beccae1a4b01cec992ce05cd9bb4984",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_dark_release.wav": "422ee07601f9bf959746dbff84c980736c6f3b4fffb2c750a8e078e4ee753bd2",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_dark_start.wav": "7014ad5ebb433080da9873deec9500cfb431677c532e456e47aadee3e8fecd2b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_nominal_audition.wav": "5346abece6b15df3f38bc8e638482213aa9a996e5a0cdaec93903b3fdadf3822",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_nominal_loop.wav": "3cc700cfca3ec647e936c6318f7378cf91fff09ba0b4886a5311a7101a700275",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_nominal_release.wav": "d12eb4e9041a81be23897c2e0fbc5a8a8326cf34ffc17dc004460505d2881f2b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\5at_hooter_nominal_start.wav": "c8bdec99c21743f97e2ce8e0500747469a5cc23b42c5bbd8bdf7e96562ce78b2",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\DESIGN.md": "2eb27739079425de65f1583bdec90e5e4f7590d82fdf5b41a161fa41fb233373",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle\\measurements.json": "552551c62e938d3f6e999252d199aca47ec9ef59d456c157e95a81cde2575871",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_audition.wav": "2e5fc3ccc22ba17a8a5fc4a83df0ab1e5f66a80f224fee6798c8e1acaee3e9fb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_body_loop.wav": "69fdc97260c0a3f7f8024af948c4a65d21944be7679edf166b1a03df9b397748",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_breath_loop.wav": "8e5f3512f631d4369bc1e09241cf1fe0095d95fba240ed1a4a2ab44dea9688b8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_edge_loop.wav": "b5c811f41160ff67cedb13dc2a18481d96e25dd11202413e9d57ba7d34ee7a59",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_flow_pitch_illustration.wav": "859239603c5701320d982c9d73fbaa860b85583bcae3f9bdab54bbccc5b35aa7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\5at_hooter_bright_loop.wav": "daaf6c6bdea263b4e28a16e42a115454fa835950aac25c62ab97150c52a15da0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\DESIGN.md": "9dc14acbf610e512fcb73afc63a38cc3626dcd017dd36f62446432b40ac4d5e9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\whistle_bright\\measurements.json": "ae6950ac37472e3c9f28935ea1caa81792e087ccd8c57c5a180cebbec2dbf8c9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_high_12chuffs_loop.wav": "27a1fae781a35121ddb90076efd24d5d6ddf54a93f7d56eb5d5fdbd190e8ff76",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_high_24chuffs_loop.wav": "c41c77d732888f97a171400557c4c60c2deaa23da49a0a98759d5784180af268",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_high_36chuffs_loop.wav": "9415ede581e5541b472f66d3490bd7524437b9dd9b67ade33ea7d02550aa50f9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_low_12chuffs_loop.wav": "f8c3e58fdc759ec0a4afdeb0e25dc5410c1abada35615e43bf955ee84a5905ea",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_low_24chuffs_loop.wav": "8c9947d65ec036b1dab1c9a8fff6bafabe20b91b354d723bd4baf52a03999480",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_low_36chuffs_loop.wav": "8d741cbf35e19bf475a5fb60a1d1924d48995043b75f4899d268aff673d509e1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_medium_12chuffs_loop.wav": "5a21911585d31545abf6567d2b0813736cd8b944b4dae6a3f017b7b41c1a03d1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_medium_24chuffs_loop.wav": "d9e32d9793a8c52e827843a40e0b933ab1f415582703364b0e7d3a93fa822a5b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\loops\\5at_medium_36chuffs_loop.wav": "4b40c78d434679061f15296add5079f0236ac23f913870d43eb891d69c9c3af8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase0_take0.wav": "b738bce7010e5e69ae00f6b527b1ef9865afec5f22ab9d6ae0ebf6a5f2c113d5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase0_take1.wav": "3ba14f591fa9dd32310c9d2ac521076bf3b9caf3a42d18a9eb0cf1847ec72c8c",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase0_take2.wav": "40e744c8194bb7db916b074db3daaa9c4846cad76495195b2f2ca6406f380e4f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase1_take0.wav": "3233190c74917093ce335394734e4663ddc8c0f5863781c49bd93d4a580ddaa5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase1_take1.wav": "e90ecf7a700dd8ab86f167e0c72734480901f231edbdc8a410cb60b4fb0ea98e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase1_take2.wav": "1cf20edcfe48777f8911222e2ac3bf9130ba3064b32b68d25e6301c306f98bc2",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase2_take0.wav": "3752e6de842699c5e233465b283e472bd4e349a27dfd8aa66ef7f9fa9d88d0c8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase2_take1.wav": "68338cb5bb58c1600a04df1b3890e3711c9d991711bb4864aa83910067505bf1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase2_take2.wav": "f0371445ed1cf02ec0c551465c9969f7181d6afe7ee347a9020a83f34e4d8cd0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase3_take0.wav": "616a58127d9337c609a3a3aaad3e126774c6baf3a7e032bea72c6d1da71cd352",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase3_take1.wav": "a8c425b55564159f8c67ee74f8431d15a8c79ebd8e428e93c6d660dd54692c44",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_high_phase3_take2.wav": "7b666724b7f4cf44dc2eee48fa4035e38670318b8b3117565e334d50d5988477",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase0_take0.wav": "fa63d4b756b85a2f637490583d2e76cdc7b15d11b92cb0f7274ab4d2ce423ac0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase0_take1.wav": "e9ede771f3988aa967c1782ae2afb8801a5e8ffa2b554b0a1d354d43931930f2",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase0_take2.wav": "7eccf73176188bdd9700a900f97aa6f4c1b672306684bdafa5dc30388d702ea5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase1_take0.wav": "5d17e5f94f86fac55a1d2e8184f30dbb545aaffd6e7ea429544266ae1aaa661f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase1_take1.wav": "b50e9eaecaf4c5b8d29cfe29ee5cda46468d9af593ee4bad16205a134574f8b9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase1_take2.wav": "fa96459711979898b7424d16000f2744e3a5958f44915beac915f740dc50ed97",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase2_take0.wav": "6b90d1640c4b81fa7fc9cf22642aa98d6ecd6b55ed1687802f8d95b66bc0ea28",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase2_take1.wav": "60b4131efc44cb35806a9f7c6217818d4f79b0bc8cd199e6558b08aff2bcceb8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase2_take2.wav": "0518806e8d9c4d457780730f3764aac927c7ea8ac404e5188c841f0882a420d7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase3_take0.wav": "f68187c94d4e091d368ba972899cd503d728dab067865c6944626a713f440e3d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase3_take1.wav": "b3aebb8c8f5da064cc916de1c9a95d20f2208d8fc7f74d29880d3fe34f11892e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_low_phase3_take2.wav": "30a50f8ac0f3c7f7aa0fa9a334ac89c967239f38d95fa59d0ca68186c8a6109d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase0_take0.wav": "279cfadafc7b15d89ab0568104a338420fb16cb7f8421eb198462c688cd98bdb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase0_take1.wav": "f834429813f5e7dee042c3ccf4279707dd30ea5032cfe28d04cd677e1208a600",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase0_take2.wav": "4f6830ab115091f3b93c2210c2dcab4481ec6169d87bf613148334955e338bcc",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase1_take0.wav": "dd029e659aa8b2b2ccda09695c5929446556ec5debf1a2439ba2c2ef4c6fa6e1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase1_take1.wav": "7ad06b2af73d18e93fb6637e8fc6dafc7d2ba7edb3ac83b1d8c513dc9497fdd1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase1_take2.wav": "271456a6429de94c6f59a960d432b742031167e6ffeaf8e754e2c7139f25af2d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase2_take0.wav": "e7db6aedf0cc88320990f52abef6483e9df6b747bf82d423bab1a82dff8f5de2",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase2_take1.wav": "c950881b9b22a69fbd096fbfc13bfd51446138589319b5f399f66f8a31e4ae10",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase2_take2.wav": "0801c852c5d81fb59d8f5b1ce8e5728c35bad34f3e13f3216ea8208a1dc910ee",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase3_take0.wav": "80be760623f608abdc054cc28e05ed1e4d43e60c0030ccf893ce44ae8e853706",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase3_take1.wav": "122bdb478baaa2e198cd3e29a070885a91e4250ba2c50b4d16e89929082fa7d0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust\\oneshots\\5at_medium_phase3_take2.wav": "f4ced922e3ee916d376f93ab5837dec2a9ccc05b99d82154b60b47313cf8eda3",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\coast_reopen_120kph_A_old_B_repair.wav": "38e99cc11b237b9be08b57f4280d51abdc58522365d85b128fd1b22cd60aa574",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\pressure_sweep_100kph_A_old_B_repair.wav": "5eb6f04652fd9c92712591b2313dd95fc21c72c99c2a14bebbc77c54521b2d32",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\speed_pressure_sweep_control_stalls_A_old_B_repair.wav": "91fa9fdebaf5d98d1abfefbfe5f10c644988c16b48e7edc3687cd9d2ee86347e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\speed_sweep_40_to_170kph_A_old_B_repair.wav": "660d55dae7231b9315ea02c8866f4ecb74b9779e562c07f86febe37a62e8591f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_100kph_offset_0p0_A_old_B_repair.wav": "83d28539faf13ee3b82f7d31ee58ceb7af861a332b7781f0dcceadabb2710487",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_100kph_offset_0p25_A_old_B_repair.wav": "947bbfd444e6b47dc833f40d6dd98ded71ff249bf4a49f033ec473aa691876ea",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_100kph_offset_0p5_A_old_B_repair.wav": "34c16c00dd96c7903e1906c40919383ba76dae5f9afd7abf3dc3e37c15315f55",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_120kph_offset_0p0_A_old_B_repair.wav": "4fa4ac81dcf88e792cce93a364be00519c92e0114bdb6e69aba00f1d1ef01ff0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_120kph_offset_0p25_A_old_B_repair.wav": "37d04848717ab233f791679edf0d36aa36fe7743cb4d7096d77b6c25dff9c00c",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\auditions\\steady_120kph_offset_0p5_A_old_B_repair.wav": "547c1fd1217758a53b00f8a75ec817f198442c7e19d6152a32761021205b16a7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_high_12chuffs_loop.wav": "cf47081c629050f4b1febcb4e66f390d4438a86388e2e07126cd2da008810e28",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_high_24chuffs_loop.wav": "965a7e324193c707022259bf0f2e6c2e9921e080fab9c2254c87893b9cd63a25",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_high_36chuffs_loop.wav": "8ac69ccfba4d5a26a73d477890700c346097fa69179f881042c8e24e7aa04196",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_low_12chuffs_loop.wav": "043496ce0b65a4240226ea2793ec87caa8603ef7c6d131b088291a2d9e358e98",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_low_24chuffs_loop.wav": "cf407af19da7047bac87cf4904fcb7da6d83c96b2cd546137916f92364625bb8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_low_36chuffs_loop.wav": "d4dca03116f549a680232b1998ad1011312fea7339f744c9c950e5a014414895",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_medium_12chuffs_loop.wav": "2ed09ae8eb8b9ec8e17670f295aa1b7b2c2086aadb81d920db2ffe7611204484",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_medium_24chuffs_loop.wav": "cfb9d9259011ae9727fe3a8de0103f5e715c8a721c700cfcaf10792478c40dd7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_beds_fix\\loops\\5at_medium_36chuffs_loop.wav": "d3e2a17f8a15dbcd311e1949fd06c84584f09efae4842195e2d91416dca892a3",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_high_12chuffs_loop.wav": "3e49547fa56a82bd8acbb99d5ced0342e17b13f235f7c665a06818b961720870",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_high_24chuffs_loop.wav": "9be9b216b36af316766f0c4f516ba202b7fc97edb8dd4bfd756476f4130b520a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_high_36chuffs_loop.wav": "f1a795a916c9fc4b635eb4deda6b9cee3d9f23c61081a86d22c0a00ec845c8a0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_low_12chuffs_loop.wav": "987640a6fda654223e7635dcecaa682362fd3f4c48c11e89d4bd9ed32942657d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_low_24chuffs_loop.wav": "ba3470a1c36815ce5592b05b45a24c6f3c59b73f0c3076727c55e6b05a9f5e36",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_low_36chuffs_loop.wav": "a4359fbaadfbac0c6984e07da7c90ac41ce2b4e4900a65b2cc5f0ef33a0b9a74",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_medium_12chuffs_loop.wav": "85ed8e17eb19d355beca16e503612201ff810b9073336c029c76c947b10f2938",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_medium_24chuffs_loop.wav": "9aae9fef82b11ce39da005a24879ad1a20448ce82eafff41a8105d176de2e96c",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\loops\\5at_medium_36chuffs_loop.wav": "8e95254cd8d4c354cd40cf6d82c6a00adbf6a96a3c4f3ae1bf8f84ebc48ecf00",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase0_take0.wav": "78b4521f7f704fd132e274ee2336cc48f087f9d1819c2b6c22dd6d2e5188c101",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase0_take1.wav": "a33e390f89b6389e5126734a7ee85cd52dc9cb1c93014545a92b2b113af5b215",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase0_take2.wav": "333bd3d9450f4a3becd2ab860d5848eec7feb22e5d64a80830644114210b8f71",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase1_take0.wav": "d7897f32bd69c63395ef9862c75af700b6648b184c23d23b27f00de56d4caefa",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase1_take1.wav": "535eb526d22c95a6e6198061a32100b8102a711e249f5172d48d61d51771d5f0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase1_take2.wav": "b68ae0ff301839b7221410f4d85bbf589aace68c4942cafd7e30e7b2562bd84f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase2_take0.wav": "e3c8dc434c07bfa631090f9a40dfc6861fdeb3c300f3527dba28e166404b7b58",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase2_take1.wav": "2c89b7348f4025c4562c4e895bc6257b2e7a2b64a1731a86e9b13528b6c72e75",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase2_take2.wav": "e32717d4b5c408435b42f7e8db844edbb7e3fab4917130c81c341e76b926a4ba",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase3_take0.wav": "b240b079561e163006d632fc0c487038dd4e4f8bb22cddc9199c32ca055375c5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase3_take1.wav": "5b2fa19dc8b35d510ac591eae77269a22d625a22eb2b2d48baa7cab51d201b64",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_high_phase3_take2.wav": "5f2a93f1bf72d60377c8748af5ff396b52361577146ca7fb35ca5791d96c9c16",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase0_take0.wav": "291f35b7156d882661fd53a5c4b5c4a3e0016beb7bc957902c8a354afa4c01d5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase0_take1.wav": "d2456c37e66d28870ef2a9b3b21529f1ef546c6ee6c04f78ae1e02a0e20e2cf8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase0_take2.wav": "d232fbc9a5a24015648273c69fe2b56ca90624a3353bc02c3ba818bca824e41b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase1_take0.wav": "fc9ca2418ad1510e7b6c5c1ed35615c33ae91ccc5a19825ffba65b8dc346975b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase1_take1.wav": "c2547edc89bf715647146bb133acf00463ccab821421568b15a2ec4bf0c07f1b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase1_take2.wav": "c4924aa5add93683f12837189941f8062b86c9f0fd26a64d044682a228d8db2b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase2_take0.wav": "9376f6b83cf1f8e490d9af7288400fcc3f5e3b94c2db811dccf7a37c6554bc6e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase2_take1.wav": "29e847c4b645a5753b903344bc3413f23fd9627fb4400b32e4365dd97b0588be",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase2_take2.wav": "1506ebdc6418303b689a673fef26ccd2bafc477f8873604d741c3130b5197c37",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase3_take0.wav": "79850bff36714f16bec5481d44d6869d6e13da07b8d582ed613bf75a93d89cf9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase3_take1.wav": "8649fd4041499667ea25c3edf849ffa7e2121d6a468f902168f818fd2e81ce64",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_low_phase3_take2.wav": "e7a8491e5f34fae9421edf20ce10230d7c89c149c84bd9589e5bdfe11d521e53",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase0_take0.wav": "095c84344b03ef9dbdd4ba5917fa0e52895c432f281c5520648db51f28500bbb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase0_take1.wav": "2b88cb2fd8f2b126127336dc1080d9c482ea47dffd042b67f800f19b31d7e9fc",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase0_take2.wav": "7386a76a0d9721e6919e17a934683e4212ce5c4de1d0ef58547f629f4af19532",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase1_take0.wav": "ee45892954a23a374bc641d063c728fb1b57bced1584aae135f4aef9e2ea245b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase1_take1.wav": "16166312f7deae8f023a112f2642fbe33505c5ad3ffc2eb2abafce1b2c17e564",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase1_take2.wav": "80e9204e052b3cf31df4241e5c04c738da7912b1959f9216bb5074b41cc8f454",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase2_take0.wav": "2ec526206a54f42c7c15bbfa2472878787fba7454d10c909f1cfadb5bcc05cc5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase2_take1.wav": "43fd1fd3e890be04c65783fa7bd13fd4771326ae7e6e1af2c8a4a09097a52d82",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase2_take2.wav": "be6aeff263bb9d939592520f53715ba2a5f66ae7bfa160d17c1a61fc70a87bb6",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase3_take0.wav": "a505e26a9023630df15a098185919467e4c21dd80cdaeabc396bfd6d6a88beed",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase3_take1.wav": "9cb6e6c50f1af2553a8fd51f7b43191d1202cd857ae2c4d5cbfab1fac8bb40cb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\098_physics\\exhaust_hiss\\oneshots\\5at_medium_phase3_take2.wav": "8fb7b1e5370ad23740290ec9cc9e83f57d1a435c7f977afe7da70d00fff6ae46",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\generation.json": "fbdae8d5a02ef3b605dfccf16ae2107eebac124e335c604d20683bb6f612021c",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\README.md": "2b9581da152cb2493ec6f31bd25473e42b39db59489856eb1b70a265f89f002b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\SOURCES.json": "777b5e768132d5a5df6e86bf472d28b1ef64a98fcb2f5d95ebbab8100702af56",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\01_hooter_comparison.wav": "1174280c8a80e3f8cab5dd59dd97fe8932ae455125cc64b827f84a1dbee05bb9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\02_chuffs_comparison.wav": "8c65f8afcf3b0b2e347c9c2ed062f4ae123206243d071ca2477ed0b709ef3903",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_115kmh_current099.wav": "682c985ae845d0d0e1b148d3fc1d67f96bb2a241226c34d18bff09da0ac7018a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_115kmh_recorded_body.wav": "35e6f693bd219f4b2060ae0214320ddedf51522820e4f5a1590a4bae62aa2155",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_35kmh_current099.wav": "4f67a05796e65d0212b69d0335bb7f4a813512ef7322ee402d70328be512b2ff",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_35kmh_recorded_body.wav": "bb7aa99fa9ef7601e5e08647a697821d866466b3f6c01d38f6419613a347171e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_8kmh_current099.wav": "4c086459c31fbb689d58b4d9aa5c00c87370df5792fa3bf2f8a9f88e59e611d0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\chuffs_8kmh_recorded_body.wav": "ac759ce40fa31a7159c17b302e86f805c39f65e72949cd88c873d9dcebf4a5c4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\hooter_bright.wav": "c9fd856ca2251207b22a41a232dc561218b282bbc28db545ca61cc67767ba281",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\hooter_current099.wav": "01474cd167189a1805e34db8f6503e09c81d4a6d6c5de3d95151d11970b0e5af",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\previews\\hooter_rounded.wav": "9aff939cd6559a2fa9f35f4d885109f27499e8912ecdb6db4413140cf99c6ba8",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924.tar.xz": "1f0b70a2c2af14cdf051ef2d256b3bb652e7d64c0fdc8bed06642ad2af916db9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_125211.html": "69561c44cd004a396bc5cf4369b572dcbaeec3caed651611702c75e3f4363979",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_125211_hq_preview.mp3": "39850849b3234e8ba3400ad51285a0d8a4df569bdd1cec84e71088c9d9a0bbe4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_125211_preview_mono48.wav": "e05859d059112f331fd8d8f022f86e98b68e6c280ea10e8ebfe3ed389c927e21",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_623817.html": "7220f2e512e60c5aa328afedde72d4671a086284e05446c7375daa201679dd41",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_623817_hq_preview.mp3": "35d320af6aa34c36f0e03554124cf28a666633ebcfc64afaef231ab9dc706ee7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\freesound_623817_preview_mono48.wav": "ae0b2293331025efc7bd3d8900573f798ffae44d6c2be9d874fde22545558e8f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_high_12chuffs_loop.wav": "4c7d1e99a1b1a5da16d1374f5daa11f46f90e50807e2b6505f471fe8ab02ccc0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_high_24chuffs_loop.wav": "c138c84edb53c928425c0969a737b45f273f39ce8f8db8d7abced926806e624c",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_high_36chuffs_loop.wav": "b11814d3f80835d18a1a9ec1554b85dcd73c6fc96a79c24b93b1aa7895f4e0e1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_low_12chuffs_loop.wav": "7151e7bf4173985462d9043060655c30bb3e4499f6aa96a35074fb9e77ab9cec",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_low_24chuffs_loop.wav": "0df4a575df5f790916e548b26e959fa32fd846cc3ff4ed30c1f0a30f641661e5",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_low_36chuffs_loop.wav": "0940431a30b3424291a2d31dc93c11c29b84d71ad9d31e9daa3d9ae848094b36",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_medium_12chuffs_loop.wav": "4d6312f75c03756c5857e47539ff9deed9d27ec384b23a7a1d50b2c2cfc05c64",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_medium_24chuffs_loop.wav": "0f92aa7f77e12a2bf89d5fc74b2e0324f50cea298406972ebf3bcc7aa747fc8d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\loops\\5at_medium_36chuffs_loop.wav": "db25af2f52dfdab335b6faa547652d495d30955f9a66fcc5f0c31114bc3e9ed0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase0_take0.wav": "d853090c888e71bf4adb5ad37f6d9e3f242d346bc9966b78369523c50c67c0ea",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase0_take1.wav": "e3ce47da693fc1e3497ce59a24689e7459d2b87a7aa3e8d0903532a1a88d7c9b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase0_take2.wav": "35251719af8ec19af28524dfbb3799266d5ad5b75a70ff9a6aae621ef2fbb2a0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase1_take0.wav": "8ad21d40ede3b90b2cad68a7367ba72677e9df3fb7a89793a3d83a8129d693ba",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase1_take1.wav": "e3ac09346687f50cd76c2ce8b3f924103f5f4e730e8459f7ed7b4aa2fe67f8a9",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase1_take2.wav": "3cb42a7d6d4f25569bb297c21325fa5215d9b541e3df69ff35e8d80a5e91ac80",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase2_take0.wav": "5630856a70b6c0c45c1ccd9e537a459b692cba20ec942669b87a5c318b79c901",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase2_take1.wav": "0db10650823a746abe62d4edd088ab660edca69e5c9cfe957ccbb0a8edf29306",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase2_take2.wav": "1653cda9cd2e5128d81872342286de2958d00ee5b1582ddde2af87a7df7026e4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase3_take0.wav": "3bdc77e7608485c48601a634b3031825d303ff803085c7f6dd5693296dab61e3",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase3_take1.wav": "f52373e53821f9c98b3d8d1202eb6640a72a7a09dbdfb058a5233d314e25dac6",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_high_phase3_take2.wav": "ea65921967292a1ab934a9ea2921e6cc5f059827673b95b78f47c068a0ca8bb6",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase0_take0.wav": "8f950bdc6bfa8da01c8b612426d7a9db51f5674be748f02f6b4601f4eed2b170",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase0_take1.wav": "c8d0ca426b6d77d8398174f43302805f9e58b9cbe6adba7dd826b8eef14bb842",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase0_take2.wav": "cf40964b69f8fb001731594bd9cc92beac74302bda56f2b7f692c9b025613999",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase1_take0.wav": "81355cfd0e119226441514ae113c6f76a23e54ff4b0deb3960d77bd725603656",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase1_take1.wav": "79f1c020a4c0846feb7de2b776eed036a57511b759cde37c4d6ceda08f4ef8e1",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase1_take2.wav": "8a8c5ce48d2e72d137555ab4f55285b1fe551ac5204c2f9bac7a1b92b11b2cf7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase2_take0.wav": "12beefca8387dccd6552a8540629d58c9ccb7ded895d277b20a14242914e8dff",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase2_take1.wav": "f53f05ad6aa003295e05a892de8ab94fd48552e8fd17a22dbfd6c4380e7d9db4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase2_take2.wav": "64841d6b436e48449ea8c9c1061d04ca9622dcdb2c30f2379a5045ce391253ff",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase3_take0.wav": "e285218d2995d4648e4aa52c22802e9297b92187978e4fec2ef03797cee29c3e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase3_take1.wav": "ead9769db695ad8d9a87b61248ec22c80b692a22ede223e860e18a42e31e0b4f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_low_phase3_take2.wav": "76a6571f8cfbaabdb9cd63fa73e02f9e8c830c10ca5123ec17992c7c2205e496",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase0_take0.wav": "7292cb0d6454aac10280fe05ee5740d07c9e88f628070a157ee0d241c077757b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase0_take1.wav": "5482d188eb0e3b7ada286c31ac6a5ba9f128b490f5ff4b2a1effbea3a498850f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase0_take2.wav": "ac3560afd3af22f4efd70ae83a20e07e1c072f9997c87b218dcd663ebe62c5ca",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase1_take0.wav": "1d3c629b0799f1038179c9c0294e10aa9728f1c915310aa41c7e6bc0c867b418",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase1_take1.wav": "f1ef695fd1f3083b092cf890197636a9eb3932077ac5698bedbfb0448b8a2078",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase1_take2.wav": "53f439e281c38e721fb5423c0efbf0cc97fbe4d5d309a41ddb0144d3fae35829",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase2_take0.wav": "82fc25e48b10d8596ec631d08077767602bc25b2dd2cca1632a3fa1c2e6c2766",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase2_take1.wav": "14b76dcdee589fef8868c949928dbe8ebbe1edbe4f58ae71718f892879c98359",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase2_take2.wav": "b38c0ff51f760c4d04ef84e809998b1282cfbd2bcbf6a32476efb8650700fba4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase3_take0.wav": "4fe35e8e92c42ae767d45f2904d5bd5793413a0b639e8abf14f5247cc33cddcb",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase3_take1.wav": "408ff4c93136120a7229cfb4009fc737d9671dc17929719ba643f6bf7d897f8f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\chuffs\\oneshots\\5at_medium_phase3_take2.wav": "5e6dcb65d0d81e4138b0823c0fd801b1d27a0862def8f738cc4e2d0ae23a814f",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\hooter\\bright\\5at_hooter_loop.wav": "7e94991019db06ab4da3d01050d3ae8d08fc0ae3b12be68fdcee33a27802f27d",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\hooter\\rounded\\5at_hooter_loop.wav": "1f50752968d5a4c2f517c45d57073327cc00b4f78a28e62d0ef182f3ac9c988e",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\ChurchOrganEmulation-20190924.sfz": "6f651ff60ee2ff019e08062e753d0bf4dd4e635efb1acb2a3e50c6816644b5c7",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\readme.txt": "bb1f4e4dbd29a1c7bc8695ead55c77722e1f880c7cbb9dd95fecc82f61b2b23b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C2.wav": "73ad99c7aa95cef8b6e6503ec9c1efd33bdd1fae34b4276ba7419077eb098278",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C3.wav": "e5b802ee1f046a3d5d4f5c505d102cedef597f9859b84ffbad1319d287efea5a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C4.wav": "0b1fe8d4c3b6054287ca41bb352c27cba2064f1d957afd195b227616f030af0a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C5.wav": "ac9c4b6149ea89ef025ea27d801d6e3d2becd979543fc712f118be445a49ba30",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C6.wav": "2cc1dc6c0ec339dcf545febbec51c33e767a672137f5c33009c66999a2a19559",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\C7.wav": "560bda182c023879be304646522bb64191cb2affb094cd16870535f5e36299c4",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\F#2.wav": "4258c611a1be2dd889dac2996cdc5a7301a86ba090bdbf4ef0159ecde6d09e39",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\F#3.wav": "4e013423deb82e9de7f1c2e32c9fc46debb1f9f7668b53936e4683abbef788de",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\F#4.wav": "b1129e59b1223b11a2292c6662ffa4fc13d8743fe21fc04ef0acac3f1bc020dc",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\F#5.wav": "d6ed69990c7fa5270148fd1e075669728295c2d3690ad9706b47eb52bd6a576a",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\audio_work\\100_timbre\\sources\\ChurchOrganEmulation-SFZ-20190924\\samples\\F#6.wav": "a362db7429c158cb92bb7153913e3d58cd965e9c7925827cda40cec03a555232",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\PROTO 5AT\\Assets\\5AT\\Electrical\\5AT_buzzer.wav": "2b27c627434ab5010d0f05c87102010fe521584c80b6f3e31890ceea2584ac5b",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\PROTO 5AT\\Assets\\5AT\\Electrical\\5AT_draught_fan.wav": "0a7aa49b828acc2e58529d59cad4695dabd34d690c6f090ca19263fbb281a1b0",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\PROTO 5AT\\Assets\\5AT\\Electrical\\5AT_starting_burner.wav": "e32452ed849b47fb5001652eada25aee5a581648d9a98c49470aa40982f04664",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\runtime\\Wardale5ATAudio.cs": "41b06fe5d599dfb42a61021960e142a283d4b03a3342e91166ae8a421729b6bf",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\unity_src\\Editor\\Proto5ATExhaustAudio098.cs": "7ec6fb406466bb6d833f64569a0fabab9522261ee380a952357105c510ebb079",
+    "C:\\Users\\USER\\Desktop\\Derail Valley Mods\\5AT\\build_out\\release099\\Wardale 5AT 0.9.9.zip": "dc0dc72d10fc1051ea28c679bc31e71dd63e929fb3c1b8639901396dcadf4b15"
+  },
+  "limitations": [
+    "No subjective listening pass or real game audio renderer claimed",
+    "Donor recording remains lossy public preview with distant/station sound; final WAV source preferable",
+    "Recorded releases are field-extracted candidates, not measured 5AT/Lempor sounds",
+    "Running beds are recording-spectrum reconstruction with independent continuous turbulence, not direct original recording playback",
+    "Offline native control model omits Unity DSP, Doppler, cab acoustics, input scheduling and device behaviour",
+    "Only draft outputs authored; burner/fan, production curves, runtime, Unity assets and installation untouched"
+  ]
+}

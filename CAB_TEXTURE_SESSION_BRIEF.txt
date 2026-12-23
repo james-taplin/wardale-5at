@@ -1,0 +1,87 @@
+HISTORICAL TEXTURE BRIEF — superseded; retained for design context only.
+Current state (9 October 2026): model 0.1.26, native 4K cab/exterior materials,
+skins 1.0.1. The 2K delivery, old version and fire-view-window instructions below
+are obsolete. Current authority: HANDOFF.md and tools/cab_materials_v2.py.
+
+PROTO 5AT — CAB INTERIOR TEXTURES AND MATERIALS
+New-session brief, 9 October 2026
+
+Task
+James will supply the current 4K UV package. Design and implement high-quality
+cab interior textures and materials for PROTO 5AT, using deterministic Python
+pixel editing at the actual 2048 x 2048 delivery resolution throughout. Develop the visual
+design, then express it through measured UV masks, layered scripts and material
+maps. James has selected 2K throughout this texture work. Produce real detail
+at that resolution; enlarging a small generated image
+does not satisfy the task. Image generation may help with a separate concept
+reference, but the production atlases must follow the supplied UVs exactly.
+Keep the supplied 4K guides as source references and transform pixel coordinates
+consistently for 2K output; normalized UV coordinates and island placement stay intact.
+
+Project and baseline
+Project: C:\Users\USER\Desktop\Derail Valley Mods\5AT
+Unity project: the PROTO 5AT subfolder; Unity 2019.4.40f1, built-in rendering.
+Installed baseline when this brief was written: 0.1.17, CCL 3.1.9 ONLY.
+Read HANDOFF.md, README.txt and FEATURES.md for current state. Recheck the latest
+UV handover: a 4K UV preparation pass is underway, so the supplied package and
+its matching mesh/layout are authoritative. Preserve controls, gauge calibration,
+water glasses, lubricator toggle, FUEL CUT emission and the fire-view window.
+This task changes cab appearance; steam simulation and exterior livery stay intact.
+
+The requested v4 workflow — exact location
+C:\Users\USER\Desktop\Derail Valley Mods\Derail Valley Skins\Derail-Valley-Texture-Session-Kit-v4.zip
+Inside: Derail-Valley-Texture-Session-Kit-v4\START-HERE.md, ROUTE-CHOOSER.md,
+QUALITY-NOTES.md, DIRECT-CCL-ROUTE.md and TEST-AND-HANDOFF.md.
+The kit is working-method documentation with optional tools, not an installer.
+
+The detailed Python pixel workflow and analysis helpers are alongside that ZIP:
+C:\Users\USER\Desktop\Derail Valley Mods\Derail Valley Skins\LLM-PIXEL-PIPELINE-ADDENDUM.md
+Read its measure -> model -> author -> verify workflow and Appendix A helpers.
+It labels itself a v5 companion; use it as a supplement to the requested v4 kit.
+Its helpers were tested on synthetic data, not established as game acceptance.
+
+Implementation approach
+1. Hash and preserve the supplied sources. Identify each cab surface using the
+   supplied UV guide, matching mesh and object/material layout. Prove uncertain
+   regions with an ID/checker preview before painting them.
+2. Establish a coherent material palette: painted panels, cast metal, polished
+   brass/steel, rubber, glass and floor surfaces. Keep labels readable; use subtle,
+   physically located wear and grime, with suitable differences in reflectivity.
+3. Author at 2K with Pillow/NumPy and suitable helpers from the addendum. Save
+   masks/layers, use fixed seeds, supersample lettering and vector boundaries,
+   and avoid coarse masks, repeated noise blocks and indiscriminate sharpening.
+4. Deliver albedo, metallic/smoothness and tangent-space normal maps. Confirm
+   bindings/encoding: this project's metallic map uses R=metallic and A=smoothness;
+   material data is linear, albedo is sRGB. Check normal orientation/importing
+   against the actual shader rather than copying unrelated bundle packing rules.
+5. Inspect 1:1 crops and UV seams, verify untouched regions/channels, and render
+   the cab in context under daylight and cab lighting. Record game validation
+   separately from offline previews.
+
+Integration points, relative to the project root
+- textures\5AT_cab_albedo.png, 5AT_cab_metallic.png, 5AT_cab_normal.png.
+- renders\textured_current\paint_layout.json and texture_report.json; matching
+  Blender/FBX assets and the new supplied UV package. Parse the layout JSON;
+  it is a large single-line file.
+- unity_src\Editor\Proto5ATTextures.cs owns imports/material binding. Its cab
+  import currently caps resolution at 2048, matching the selected 2K delivery.
+  Verify finished maps and exported assets are 2048; do not raise the import cap.
+- unity_src\Shaders\5ATDryInterior.shader currently clamps smoothness to 0.28.
+  Review this deliberately when implementing material differences; the current
+  clamp can suppress glossy brass/steel even when the map is correct.
+- unity_src\Editor\Proto5ATFuelIndicators.cs and tools\fuel_instrument_art.py
+  own the separate fuel dial/lamp materials and artwork. Other controls and
+  fittings may also have separate materials: inspect ownership before editing.
+- Authoritative code is unity_src; Assets\5AT\Editor contains generated copies.
+
+Use the source Unity build pipeline for integration; bundle patching is not
+automatically required by the kit. Keep the supplied UV layout/geometry intact.
+BuildTextures.ps1 rebakes and overwrites maps unless -ReuseBake is used; preserve
+the authored artwork and deliberately select the correct build path. Only one
+Unity writer may use this project at a time. Do not replace the installed pack
+while the game is running.
+
+Deliverables
+Finished 2K maps and material setup, reusable authoring scripts plus masks/layers,
+source/output hashes, close-up and full-cab previews, and a short integration/
+validation handover. A successful script run alone is not visual verification.

@@ -1,0 +1,57 @@
+WARDALE 5AT — CAB GADGET PLACEMENT SCAN
+16 October 2026. HISTORICAL INITIAL SCAN, superseded by HANDOFF checkpoint 72.
+Expanded native support is now implemented in the release097_gadgets candidate.
+Backhead and wheelwell blanket exclusions below were rejected by James; current
+implementation includes clear fixed backhead patches and exposed wheelwell
+tops/sides, plus both rear walls. Read checkpoint 72 and Proto5ATGadgets.cs for
+the actual configuration. Physical gadget gameplay acceptance remains pending.
+
+Outcome
+CCL already supports CustomizationPlacementMeshesProxy and
+TrainCarCustomizationProxy. The current 5AT generator configures neither.
+No additional gadget DLL is justified by this scan.
+
+Candidate fixed mounting surfaces (Unity locomotive frame, metres)
+1. Side walls above sliding windows: inward face about x=+/-1.275,
+   y=3.17..3.52, z=-4.05..-2.77. Trim before roof curvature/front rake.
+2. Fireman's rear wall above folded-seat/jacket geometry, below raised hooks:
+   approximately x=.65..1.15, y=2.60..3.00, z=-4.975.
+3. Rear side-wall pillars near z=-5.00..-4.74: small accessories only,
+   conditional on rear door swing and player clearance.
+These bounds are source-derived candidates, NOT final verified polygons.
+Extract inward-facing triangles from the current generated visible model and
+clip approved regions; do not create blind rectangular mounting surfaces.
+
+Exclude initially
+Backhead and all controls/gauges; cab doors, rear door, electrical cabinet door,
+roof hatch, sliding and fixed glass; seats, lamp lens, grab handles, gangway and
+roof openings; floor/wheelwell covers and general running gear safety guards.
+Do not obstruct electrical panels, hooks, player head/feet or climbing routes.
+
+Evidence
+blender/body.py: side walls/openings near line 589; floor/wheelwell geometry near
+742; rear wall near 763; rear fittings near 805. All are consolidated into broad
+parts, particularly cab_shell. Registering that entire mesh is inappropriate.
+blender/cab.py: lighting panel near 123; seats near 126; electrical cabinet near
+298. Current Unity seat/fitting corrections must be included in clearance checks.
+unity_src/Editor/Proto5ATCab.cs: moving visuals are separated into control prefabs.
+
+Native implementation constraints
+reference/cp34_gameplay/game/DV.Customization/CustomizationPlacementMeshes.cs:
+automatic interior-collider generation clones every interior collider. Set
+generateFromTrainInteriorCols=false and register curated placement meshes.
+Explicit generation copies position and rotation, not scale: use baked geometry
+and unit-scale mounting objects. Generated colliders share a holder rather than
+following individual moving panels. Start with fixed surfaces only.
+
+Electrical mapping
+fiveATFuse.MAIN and MAIN+AUX fiveATAux.OUT are existing fuse candidates.
+Speed source is traction.WHEEL_SPEED_KMH_EXT_IN. Confirm each gadget's native
+units/requirements and intended power circuit before mapping. Do not expose MU
+or diesel-specific control functions as a side effect of supporting placement.
+
+Acceptance still required
+Current-model surface extraction and clearance inspection; native gadget
+placement, fastening, wiring, removal, power switching; movement, save/reload,
+distance streaming, repainting and desktop/VR input checks. This scan is source
+inspection, not a fresh gameplay test. No existing walking colliders were changed.

@@ -1,0 +1,17 @@
+{
+  "Id": "PROTO5AT",
+  "DisplayName": "Wardale 5AT",
+  "Version": "1.2",
+  "Author": "JimTaplin",
+  "ManagerVersion": "0.27.3",
+  "AssemblyName": "Wardale5ATPaints.dll",
+  "EntryMethod": "Wardale5AT.Paints.Load",
+  "HomePage": "https://www.nexusmods.com/derailvalley/mods/1770",
+  "Requirements": [
+    "DVCustomCarLoader",
+    "DVCustomLicenses"
+  ],
+  "LoadAfter": [
+    "SkinManagerMod"
+  ]
+}
