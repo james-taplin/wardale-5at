@@ -2,7 +2,7 @@
 blender -b -P build.py -- EXCHANGE OUT [only these nodes]
 Jobs that share OUT each write their own parts list; tools/w13.sh gear runs several at once."""
 import sys, os, json, time, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from exchange import *; import forge, gear, frame, boiler; from forge import Paint, shade, shade_part, tree
+from exchange import *; import forge, gear, frame, boiler, cab; from forge import Paint, shade, shade_part, tree
 A = sys.argv[sys.argv.index('--') + 1:]; m = Model(A[0]); out = A[1]; only = A[2:]; os.makedirs(out, exist_ok=True); edits, count, start = [], {}, time.time()
 for q in (0, 1, 2):
     forge.Q = q
@@ -32,7 +32,8 @@ def veiled(P, boxes):
 fresh = []
 boiler.prepare(m, m.placed(next(i for i in m.find('PROTO5AT_template/Model/5AT/engine/boiler/', 0) if m.nodes[i]['render'])))
 def nodes(group, q): return [i for i, p in enumerate(m.path) if p == group.replace('*', str(q)) and m.nodes[i]['mesh']] if '*' in group else [i for i in m.find(group + '/', q) if m.nodes[i]['render']]
-for book in (frame, boiler):
+cab.prepare(m); around = [tree(m.placed(i), m.mesh(i).tris) for g in cab.AROUND for i in nodes(g, 0)]
+for book in (frame, boiler, cab):
     if only and not any(book.__name__ + ':' in o for o in only) and not (book is frame and any(o.startswith('chassis') for o in only)): continue
     for q in (0, 1, 2):
         forge.Q = q; fixed, new = book.edits()
@@ -61,6 +62,7 @@ for book in (frame, boiler):
         for name, (stuff, part, *home) in new.items():
             if only and name not in only and book.__name__ + ':new' not in only: continue
             if not part.solids or part.finish() is None: continue
-            v, n, t, solid, _ = part.finish(); ao = shade_part(part, v, n, t, solid, (), (32, 16, 8)[q]); file = f'new_{name.replace(" ", "_")}_{q}.mesh'; write(f'{out}/{file}', Mesh(v, n, {0: np.c_[v[:, 2] + v[:, 0], v[:, 1]], 2: np.c_[ao, np.zeros(len(v)), np.full(len(v), 4.)]}, [t])); fresh.append(dict(home=home[0] if home else 'PROTO5AT_template', name=name, stuff=stuff, lod=q, file=file)); count.setdefault('new ' + name, []).append((len(t), 0))
+            v, n, t, solid, _ = part.finish(); ao = shade_part(part, v, n, t, solid, around if book is cab else (), (32, 16, 8)[q]); file = f'new_{name.replace(" ", "_")}_{q}.mesh'; k = np.abs(n).argmax(1); own = np.zeros(len(v), int); own[t] = solid[:, None]; shift = np.random.default_rng(7).random((solid.max() + 1, 2))[own]      # paint in metres, seen along the nearest axis; each piece starts somewhere else in the grain
+            write(f'{out}/{file}', Mesh(v, n, {0: np.where(k[:, None] == 0, v[:, [2, 1]], np.where(k[:, None] == 1, v[:, [0, 2]], v[:, [0, 1]])) + shift, 2: np.c_[ao, np.zeros(len(v)), np.full(len(v), 4.)]}, [t])); fresh.append(dict(home=home[0] if home else 'PROTO5AT_template', name=name, stuff=stuff, lod=q, file=file)); count.setdefault('new ' + name, []).append((len(t), 0))
 json.dump(dict(meshes=edits, fresh=fresh), open(f'{out}/parts{"_" + "".join(x for x in only[0] if x.isalnum()) if only else ""}.json', 'w'), indent=0)
 for k, c in count.items(): print('W13', k, ' '.join(f'{a} (was {b})' for a, b in c), f'{time.time() - start:.0f} s')

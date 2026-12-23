@@ -7,15 +7,25 @@ public static class W13Parts
     [Serializable] public class Fresh{public string name,stuff,file,home;public int lod;}
     [Serializable] public class List{public Fresh[] fresh;}
     const string Prefabs="Assets/Wardale5AT/Content/Prefabs/",Meshes="Assets/Wardale5AT/Content/Meshes/W13",Mats="Assets/Wardale5AT/Content/Materials/W13";
-    // name, colour, metallic, smoothness: the bare metals and rubber that no paint covers
+    // name, colour, metallic, smoothness, texture (see model/stuff.py), pictures to the metre: the bare metals, wood and leather that no paint covers
     static readonly object[][] Stuff={
-        new object[]{"brass",new Color(.70f,.53f,.27f),1f,.60f},new object[]{"copper",new Color(.68f,.38f,.27f),1f,.52f},new object[]{"steel",new Color(.55f,.56f,.57f),1f,.58f},new object[]{"iron",new Color(.17f,.17f,.18f),.35f,.34f},
-        new object[]{"rubber",new Color(.045f,.045f,.048f),0f,.32f},new object[]{"lagging",new Color(.34f,.32f,.28f),0f,.12f},new object[]{"red",new Color(.46f,.045f,.035f),0f,.55f},new object[]{"wood",new Color(.30f,.17f,.09f),0f,.42f},new object[]{"leather",new Color(.085f,.075f,.07f),0f,.38f},new object[]{"cream",new Color(.72f,.68f,.55f),0f,.45f},new object[]{"black",new Color(.05f,.05f,.055f),0f,.45f}};
+        new object[]{"brass",new Color(.80f,.61f,.31f),1f,.86f,"metal",2f},new object[]{"copper",new Color(.78f,.44f,.31f),1f,.76f,"metal",2f},new object[]{"steel",new Color(.62f,.63f,.64f),1f,.84f,"metal",2f},new object[]{"iron",new Color(.17f,.17f,.18f),.35f,.34f,null,1f},
+        new object[]{"tread",Color.white,1f,1f,"tread",2f},new object[]{"wood",Color.white,0f,1f,"wood",1f},new object[]{"rubber",new Color(.045f,.045f,.048f),0f,.32f,null,1f},new object[]{"lagging",new Color(.34f,.32f,.28f),0f,.12f,null,1f},
+        new object[]{"red",new Color(.46f,.045f,.035f),0f,.55f,null,1f},new object[]{"leather",new Color(.10f,.068f,.05f),0f,.33f,null,1f},new object[]{"cream",new Color(.55f,.52f,.44f),0f,.12f,null,1f},new object[]{"black",new Color(.05f,.05f,.055f),0f,.45f,null,1f}};
+    const string Pictures="Assets/Wardale5AT/Content/Textures/W13/";
+    static Texture2D Picture(string name)
+    {
+        string path=Pictures+name+".png";if(!File.Exists(path))return null;var i=(TextureImporter)AssetImporter.GetAtPath(path);if(!i){AssetDatabase.ImportAsset(path);i=(TextureImporter)AssetImporter.GetAtPath(path);}
+        var type=name.EndsWith("_n")?TextureImporterType.NormalMap:TextureImporterType.Default;bool colour=name.EndsWith("_a");if(i.textureType!=type||i.sRGBTexture!=colour||i.anisoLevel!=8){i.textureType=type;i.sRGBTexture=colour;i.anisoLevel=8;i.wrapMode=TextureWrapMode.Repeat;i.mipmapEnabled=true;i.SaveAndReimport();}
+        return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+    }
     public static Material Of(string name)
     {
         Directory.CreateDirectory(Mats);string path=Mats+"/W13 "+name+".mat";var m=AssetDatabase.LoadAssetAtPath<Material>(path);var s=Stuff.Single(x=>(string)x[0]==name);
         if(!m){m=new Material(Shader.Find("5AT/Standard Geometry AO"));AssetDatabase.CreateAsset(m,path);}
-        m.shader=Shader.Find("5AT/Standard Geometry AO");m.SetColor("_Color",(Color)s[1]);m.SetFloat("_Metallic",(float)s[2]);m.SetFloat("_Glossiness",(float)s[3]);m.SetFloat("_GeometryAOStrength",1);m.enableInstancing=true;EditorUtility.SetDirty(m);return m;
+        m.shader=Shader.Find("5AT/Standard Geometry AO");m.SetColor("_Color",(Color)s[1]);m.SetFloat("_Metallic",(float)s[2]);m.SetFloat("_Glossiness",(float)s[3]);m.SetFloat("_GlossMapScale",(float)s[3]);m.SetFloat("_GeometryAOStrength",1);
+        string set=(string)s[4];if(set!=null){Texture2D a=Picture(set+"_a"),n=Picture(set+"_n"),g=Picture(set+"_m");m.SetTexture("_MainTex",a);m.SetTextureScale("_MainTex",Vector2.one*(float)s[5]);m.SetTexture("_MetallicGlossMap",g);m.EnableKeyword("_METALLICGLOSSMAP");if(n){m.SetTexture("_BumpMap",n);m.EnableKeyword("_NORMALMAP");}}
+        m.enableInstancing=true;EditorUtility.SetDirty(m);return m;
     }
     public static void Import(string json)
     {

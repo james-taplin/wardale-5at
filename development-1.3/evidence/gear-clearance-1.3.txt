@@ -1,0 +1,6 @@
+W13 parts 16 fixed 51 positions 96
+W13 reverse_arm_L through chassis_centre: 96 of 96, x -1.195..-1.034 y 1.79..1.99 z 1.07..1.32
+W13 reverse_arm_L through fairing_valance: 96 of 96, x -1.062..-1.038 y 2.14..2.28 z 0.99..1.33
+W13 reach_rod through cab_fittings: 96 of 96, x -1.064..-1.036 y 2.27..2.33 z -2.92..-1.93
+W13 reach_rod through cab_shell: 96 of 96, x -1.061..-1.039 y 2.27..2.33 z -2.23..-1.28
+Left over: the reversing shaft in its own bearings and the reach rod in its opening through the cab front, the same as in 1.2.

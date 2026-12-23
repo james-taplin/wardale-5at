@@ -57,6 +57,16 @@ def bands():
     return p
 
 
+def backhead():
+    """Bolted flange and lap strips on the backhead."""
+    p = Part(); z = -2.7300; D = lambda x, y: frame((x, y, z), (0, 0, -1), (1, 0, 0)); a = np.radians(np.arange(-52, 233, 5.5))
+    for t in a[np.sin(a) > -.32]: r = firebox(t, -2.5) - .040; x, y = r * math.cos(t), CY + r * math.sin(t); p.add(nut(.022, .010), D(x, y), 25)
+    for y, x0, x1 in ((2.232, -.77, .77), (1.795, -.60, .60)): p.add(block(x0, x1, y - .016, y + .016, z - .004, z + .002, .001), None, 30); [p.add(rivet(.012, .004, 6), frame((x, y, z - .004), (0, 0, -1)), 60) for x in np.arange(x0 + .03, x1, .0755)]
+    for x in np.arange(-.70, .71, .14):
+        for y in (2.03, 1.50) if abs(x) < .6 else (2.03,): p.add(lathe([(.017, 0), (.017, .005), (.011, .009), (0, .010)], 10), D(x, y), 40)                    # stay caps
+    return p
+
+
 HX, HY, HR = .435, 3.432, .236
 def heaters():
     """Two feedwater heaters behind the chimney, each a flanged cylinder with a bent exhaust pipe into the smokebox."""
@@ -168,7 +178,7 @@ def pumps():
         y = .850
         while y < 1.30: f += [(r * .78, y), (r * 1.12, y + .005), (r * .78, y + .012)] if forge.Q == 0 else []; y += .042 if s < 0 else .064
         p.always(lathe(f + [(r * .78, 1.31), (r * 1.10, 1.315), (r * 1.10, 1.340), (r * .55, 1.345), (r * .55, 1.440), (r * 1.10, 1.445), (r * 1.10, 1.470), (r * .95, 1.475), (r * .95, y1 - .075), (r * 1.10, y1 - .070), (r * 1.10, y1 - .045), (r * .9, y1 - .040), (r * .7, y1 - .012), (0, y1)], n), M, 28); ringed(p, M @ xy(1.340), r * .95, 8, .016); ringed(p, M @ xy(y1 - .045), r * .97, 10, .016)
-        p.add(tube([(s * (1.11 + r * 1.0), 1.52, z), (s * (1.11 + r * 1.35), 1.52, z), (s * (1.11 + r * 1.35), 1.28, z), (s * (1.11 + r * 1.0), 1.28, z)], .012, 8, bend=.02), None, 40); p.always(block(*sorted((s * .62, s * 1.04)), 1.50, 1.62, z - .035, z + .035, .005), None, 30); p.add(block(*sorted((s * .62, s * 1.04)), 1.00, 1.08, z - .035, z + .035, .005), None, 30)
+        p.add(tube([(s * (1.11 + r * 1.0), 1.52, z), (s * (1.11 + r * 1.35), 1.52, z), (s * (1.11 + r * 1.35), 1.28, z), (s * (1.11 + r * 1.0), 1.28, z)], .012, 8, bend=.02), None, 40); p.always(block(*sorted((s * .62, s * 1.04)), 1.50, 1.62, z - .035, z + .035, .005), None, 30); p.add(block(*sorted((s * .62, s * 1.04)), 1.425, 1.475, z - .030, z + .030, .005), None, 30)
         for a in range(4): t = math.pi / 4 + math.pi / 2 * a; p.add(tube([(s * 1.11 + r * .85 * math.cos(t), 1.34, z + r * .85 * math.sin(t)), (s * 1.11 + r * .85 * math.cos(t), 1.45, z + r * .85 * math.sin(t))], .009, 6), None, 40)
     return p
 
@@ -184,7 +194,7 @@ def lens(): p = Part(); p.always(lathe([(.0765, 6.700), (.070, 6.7035), (.045, 6
 ALL = ((-9, -9, -9), (9, 9, 9))
 def edits():
     root = 'PROTO5AT_template/Model/5AT/engine/'; b, c = clacks(); lb, lc, ld = lubricators()
-    fixed = {root + 'boiler': ([((0, 1.39, -2.71), (.99, 3.61, 6.49)), ((0, 1.63, .5), (.99, 3.61, 3.78)), ((0, 1.88, 6.48), (.74, 3.35, 6.80)), ((.89, 2.95, -1.49), (.93, 3.03, -.53))], {0: Part().join(shell(), bands())}, [((-1, 1.60, 3.71), (1, 3.60, 3.77)), ((-1, 1.60, 2.61), (1, 3.60, 2.67)), ((-1, 1.60, 1.41), (1, 3.60, 1.47)), ((-1, 1.60, .51), (1, 3.62, .57)), ((-.93, 2.94, -1.49), (.93, 3.04, -.52))]),
+    fixed = {root + 'boiler': ([((0, 1.39, -2.71), (.99, 3.61, 6.49)), ((0, 1.63, .5), (.99, 3.61, 3.78)), ((0, 1.88, 6.48), (.74, 3.35, 6.80)), ((.89, 2.95, -1.49), (.93, 3.03, -.53))], {0: Part().join(shell(), bands(), backhead())}, [((-1, 1.60, 3.71), (1, 3.60, 3.77)), ((-1, 1.60, 2.61), (1, 3.60, 2.67)), ((-1, 1.60, 1.41), (1, 3.60, 1.47)), ((-1, 1.60, .51), (1, 3.62, .57)), ((-.93, 2.94, -1.49), (.93, 3.04, -.52))]),
              root + 'boiler_fittings': ([ALL], {0: Part().join(dome(), rails())}), root + 'chimney': ([ALL], {0: chimney()}), root + 'compressor_feedpump': ([ALL], {0: pumps()}), root + 'front_lamps': ([((0, 3.14, 6.6), (.10, 3.28, 6.72))], {0: lamp()}),
              'PROTO5AT_template/Artwork106 heater casings LOD*': ([ALL], {0: heaters()}), 'PROTO5AT_template/Artwork106 heater hardware LOD*': ([((.10, 3.05, 2.15), (.75, 3.60, 2.25)), ((.10, 3.05, 3.74), (.75, 3.62, 4.06)), ((.54, 3.20, -1.55), (.92, 3.28, 3.95))], {})}
     new = {'Brass valves': ('brass', Part().join(valves())), 'Clack valves': ('brass', b), 'Clack pipes': ('copper', c), 'Steam pipe L': ('steel', dogleg()), 'Lagged feed pipe': ('lagging', lagged()), 'Feed pipe clips': ('steel', lag_clips()), 'Lubricators': ('iron', lb), 'Lubricator pipes': ('copper', lc), 'Lubricator unions': ('brass', ld), 'Smokebox lens': ('glass', lens(), 'mesh')}
