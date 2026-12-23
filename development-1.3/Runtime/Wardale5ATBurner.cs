@@ -318,6 +318,12 @@ namespace Wardale5AT
         private bool inferLegacyWarmup;
         private bool inferLegacyMain;
         private int initializationTicks;
+        // Set by a load that had the main flame alight. The tender's oil and master
+        // valve reach the engine through the coupling, which can be a little later
+        // than the engine's first tick. 1.2 read that as "no oil" and put the fire out.
+        private bool resumeMain;
+        private float resumeTime, relitTime;
+        private const float TenderWait = 10, RelightTime = 1.5f;
         private bool pendingRequest;
         public readonly Port Control;
         public readonly BurnerLogic Logic = new BurnerLogic();
@@ -362,6 +368,19 @@ namespace Wardale5AT
                     return;
                 }
             }
+            bool relight = false;
+            if (resumeMain)
+            {
+                resumeTime += delta;
+                bool oil = Read("FUEL_MASTER") >= .5f && Read("FUEL_AMOUNT") > .00001f;
+                if (!oil && resumeTime < TenderWait && !request && Read("BROKEN") < .5f)
+                    return; // Nothing is fed or put out until the tender answers.
+                // The few seconds without oil may have emptied the firebox. Light it
+                // again from the saved flame, once, for as long as the feed needs.
+                relight = oil && relitTime < RelightTime;
+                relitTime += delta;
+                if (!relight) resumeMain = false;
+            }
             request |= pendingRequest;
             pendingRequest = false;
             var input = new BurnerLogic.Inputs {
@@ -374,6 +393,8 @@ namespace Wardale5AT
                 ExhaustAir = Read("EXHAUST_AIR"), CombustionAir = Read("COMBUSTION_AIR"), ForwardSpeed = Read("FORWARD_SPEED"),
                 StartupSetting = gameParams == null ? 2 : gameParams.SteamStartupMultiplier
             };
+            if (relight && !input.FlameOn) { input.FlameOn = true; input.Combustion = Math.Max(input.Combustion, .001f); }
+            else relight = false;
             if (inferLegacyWarmup)
             {
                 // Older saves contain only oilValve/val. Avoid granting a fresh
@@ -432,7 +453,7 @@ namespace Wardale5AT
             else
             {
                 inputs["EXTINGUISH_REQUEST"].Value = 0;
-                if (Logic.Ignite) inputs["REQUEST"].Value = 1;
+                if (Logic.Ignite || (relight && Logic.MainEnable)) inputs["REQUEST"].Value = 1;
             }
         }
 
@@ -457,6 +478,8 @@ namespace Wardale5AT
                 warmupComplete, (bool?)data["mainProven"] ?? false);
             inferLegacyWarmup = data["warmupComplete"] == null;
             inferLegacyMain = data["mainProven"] == null;
+            resumeMain = Logic.MainProven;
+            resumeTime = relitTime = 0;
         }
     }
 }

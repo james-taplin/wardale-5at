@@ -2258,10 +2258,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ScriptToAffect: {fileID: 366568902698518280}
   Replacements:
-  - ReplacementName: LeverNotch_12_DeepMetal
-    FieldName: notch
-    IsArray: 0
-    ArrayIndex: 0
   - ReplacementName: LeverDrag_10_MetalSqueak
     FieldName: drag
     IsArray: 0
@@ -2270,7 +2266,7 @@ MonoBehaviour:
     FieldName: limitHit
     IsArray: 0
     ArrayIndex: 0
-  _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_12_DeepMetal"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_10_MetalSqueak"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_06_MetalHeavy"}]'
+  _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_10_MetalSqueak"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_06_MetalHeavy"}]'
 --- !u!1 &5784570825533219836
 GameObject:
   m_ObjectHideFlags: 0

@@ -60,8 +60,8 @@ MonoBehaviour:
     fireDamageMultiplier: 1
     damageTolerance: 0.01
     ignoreDamage: 0
-    wheelsHP: 0
-    mechanicalPowertrainHP: 0
+    wheelsHP: 2000
+    mechanicalPowertrainHP: 2500
     electricalPowertrainHP: 0
     bodyPrice: 120000
     wheelsPrice: 20000
@@ -71,7 +71,7 @@ MonoBehaviour:
   useDefaultWheelRotation: 1
   UseCustomGauge: 0
   Gauge: 1435
-  unusedCarDeletePreventionMode: 0
+  unusedCarDeletePreventionMode: 12
   CargoSetup: {fileID: 0}
   SimAudioPrefab: {fileID: 356647377524015137, guid: 041a73d6e060f414b8e78bbba6a629ce,
     type: 3}
@@ -81,4 +81,4 @@ MonoBehaviour:
   TutorialType: 0
   Tutorial: {fileID: 0}
   brakesJson: '{"brakeCylinderPressureCalculation":"Regular","brakeValveType":"SelfLap","brakingForcePerBogieMultiplier":0.82731,"hasCompressor":true,"hasHandbrake":true,"hasIndependentBrake":true,"hasMainResConnections":false,"ignoreOverheating":false,"IndBrakeCurve":{"keys":[],"postWrapMode":"ClampForever","preWrapMode":"ClampForever"},"IndBrakeCurveType":"LocoDefault","TrainBrakeCurve":{"keys":[],"postWrapMode":"ClampForever","preWrapMode":"ClampForever"},"TrainBrakeCurveType":"Linear"}'
-  damageJson: '{"bodyPrice":120000,"damageMultiplier":1,"damageResistance":50,"damageTolerance":0.01,"electricalPowertrainHP":0,"electricalPowertrainPrice":0,"fireDamageMultiplier":1,"fireResistance":7.5,"ignoreDamage":false,"maxHealth":8000,"mechanicalPowertrainHP":0,"mechanicalPowertrainPrice":20000,"wheelsHP":0,"wheelsPrice":20000}'
+  damageJson: '{"bodyPrice":120000,"damageMultiplier":1,"damageResistance":50,"damageTolerance":0.01,"electricalPowertrainHP":0,"electricalPowertrainPrice":0,"fireDamageMultiplier":1,"fireResistance":7.5,"ignoreDamage":false,"maxHealth":8000,"mechanicalPowertrainHP":2500,"mechanicalPowertrainPrice":20000,"wheelsHP":2000,"wheelsPrice":20000}'

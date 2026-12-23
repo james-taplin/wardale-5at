@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   PackId: PROTO5AT
   PackName: Wardale 5AT
-  Author: james-taplin & Claude
+  Author: JimTaplin
   Version: 1.3
-  HomePage: 
+  HomePage: https://www.nexusmods.com/derailvalley/mods/1770
   Repository: 
   Cars:
   - {fileID: 11400000, guid: fa18caa44936da44091de941b57bef84, type: 2}

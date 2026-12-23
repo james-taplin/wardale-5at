@@ -14744,8 +14744,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ID: fiveATCharge
-  capacity: 3
-  defaultValue: 3
+  capacity: 24
+  defaultValue: 24
   type: 5
 --- !u!114 &3711647938431488024
 MonoBehaviour:
@@ -16076,7 +16076,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6268391228784771180
 Transform:
   m_ObjectHideFlags: 0
@@ -18274,7 +18274,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3356952834838244441
 Transform:
   m_ObjectHideFlags: 0
@@ -20915,7 +20915,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 393217
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5256150387106606734
 Transform:
   m_ObjectHideFlags: 0
