@@ -59,7 +59,7 @@ def coupled(name):
             disc(w, y, z, 1.096, [(.066, 0), (.066, .008), (.060, .013), (.030, .013), (.026, .008), (0, .008)], seg(28)); ring_bolts(w, y, z, 1.109, .046, 4, .020, .009, turn=.5)
             w.always(lathe([(.050, 0), (.050, .100), (.030, .104), (.030, .149), (.044, .150), (.044, .155), (0, .155)], seg(24)), pin(*t, 1.094), 30); w.add(nut(.048, .010), pin(*t, 1.247), 25)
         else: disc(w, y, z, 0, [(.105, .830), (.105, .866), (.070, .868), (.070, .925)], seg(28), only=9)
-        w.solids = [(v * [side, 1, 1], f, s, c) for v, f, s, c in w.solids]; p.join(w)
+        w.solids = [(v * [side, 1, 1], f, s, c, g) for v, f, s, c, g in w.solids]; p.join(w)
     p.always(lathe([(.105, -.712), (.105, -.30), (.098, -.26), (.098, .26), (.105, .30), (.105, .712)], seg(28)), WHEEL, 35); return p
 
 
@@ -71,7 +71,7 @@ def carrying(R, rim, xface, rb, axle, end):
         w.always(lathe([(0, xface - .090), (rb + .02, xface - .090), (rb + .02, xface - .072), (rm, xface - .058), (rim, xface - .040), (rim, xface + .010), (rim - .015, xface + .008), (rim - .045, xface - .012), (rm + .02, xface - .020), (rm - .02, xface - .018), (rb + .045, xface + .004), (rb + .012, xface + .022), (rb, xface + .030), (rb, end - .030), (rb - .006, end - .024), (axle + .010, end - .024), (axle, end - .020), (axle, end - .008), (axle - .007, end - .002), (axle * .55, end - .002), (axle * .5, end - .010), (0, end - .010)], n), WHEEL, 33)
         for i in range(6): t = math.pi / 3 * i; w.add(nut(.020, .007), at(axle * .76 * math.cos(t), axle * .76 * math.sin(t), end - .002), 25)
         for i in range(2): t = math.pi * i + .6; w.add(lathe([(.024, 0), (.024, .004), (.017, .004), (.014, .001), (0, .001)], 14), at(rm * math.cos(t), rm * math.sin(t), xface - .020), 30)
-        w.solids = [(v * [s, 1, 1], f, sm, c) for v, f, sm, c in w.solids]; p.join(w)
+        w.solids = [(v * [s, 1, 1], f, sm, c, g) for v, f, sm, c, g in w.solids]; p.join(w)
     p.always(lathe([(axle * .92, -.70), (axle * .86, -.3), (axle * .86, .3), (axle * .92, .70)], seg(20)), WHEEL, 35); return p
 
 

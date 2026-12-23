@@ -15,22 +15,28 @@ def frame(o, z, x=None):
 def move(v, M): return np.asarray(v, float) @ M[:3, :3].T + M[:3, 3]
 
 
+def flip(c):
+    if not isinstance(c, tuple): return c
+    k = np.array([-1., 1, 1]); return (c[0], lambda p, f=c[1]: f(np.asarray(p) * k) * k) if c[0] in ('like', 'old') else (c[0], np.asarray(c[1]) * k)
+
+
 class Part:
     def __init__(s): s.solids = []
     def add(s, vf, M=None, smooth=35, paint='near', only=0):
-        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place; only: the last level of detail that still has it."""
+        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place; ('like', function) looks at the old surface at function(position); ('old', function) does the same but may also use old pieces that are otherwise kept out; only: the last level of detail that still has it."""
         if Q > only: return s
-        v, f = vf; v = np.asarray(v, float); v = move(v, M) if M is not None else v; s.solids.append((v, f, smooth, paint)); return s
+        v, f = vf; v = np.asarray(v, float); v = move(v, M) if M is not None else v; s.solids.append((v, f, smooth, paint, only >= 9)); return s
     def always(s, vf, M=None, smooth=35, paint='near'): return s.add(vf, M, smooth, paint, only=9)
     def mirrored(s):
-        p = Part(); p.solids = [(v * [-1, 1, 1], f, a, (c[0], np.asarray(c[1]) * [-1, 1, 1]) if isinstance(c, tuple) else c) for v, f, a, c in s.solids]; return p
+        p = Part(); p.solids = [(v * [-1, 1, 1], f, a, flip(c), big) for v, f, a, c, big in s.solids]; return p
     def join(s, *others):
         for o in others: s.solids += o.solids
         return s
     def finish(s):
         """-> v, n, triangles (M,3), solid number per triangle, paint rules."""
         V, N, T, S, rules = [], [], [], [], []; base = 0
-        for k, (v, f, angle, paint) in enumerate(s.solids):
+        s.big = []
+        for k, (v, f, angle, paint, big) in enumerate(s.solids):
             t = np.array([(q[0], q[i], q[i + 1]) for q in f for i in range(1, len(q) - 1)], int); src = np.concatenate([[i] * (len(q) - 2) for i, q in enumerate(f)]); p = v[t]; c = np.cross(p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]); mid = v.mean(0)
             if np.einsum('ij,ij->', p[:, 0] - mid, c) < 0: t = t[:, ::-1]; c = -c
             area = np.linalg.norm(c, axis=1); ok = area > 1e-11; t, c, area, src = t[ok], c[ok], area[ok], src[ok]
@@ -44,7 +50,7 @@ class Part:
                 if not L: continue
                 L = np.array(L); G = g[L]; same = G @ G.T >= C - 1e-6; n = same @ (G * area[L][:, None]); n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-12
                 for j, ti in enumerate(L): out[ti, key[ti] == a] = n[j]
-            corner = np.concatenate([v[t].reshape(-1, 3), out.reshape(-1, 3)], 1); u, idx = np.unique(np.round(corner, 5), axis=0, return_inverse=True); V.append(u[:, :3]); N.append(u[:, 3:]); T.append(idx.reshape(-1, 3) + base); S.append(np.full(len(t), len(rules))); rules.append(paint); base += len(u)
+            corner = np.concatenate([v[t].reshape(-1, 3), out.reshape(-1, 3)], 1); u, idx = np.unique(np.round(corner, 5), axis=0, return_inverse=True); V.append(u[:, :3]); N.append(u[:, 3:]); T.append(idx.reshape(-1, 3) + base); S.append(np.full(len(t), len(rules))); rules.append(paint); s.big.append(big); base += len(u)
         if not V: return None
         return np.concatenate(V), np.concatenate(N), np.concatenate(T), np.concatenate(S), rules
 
@@ -149,6 +155,15 @@ def plate(outline, t, c=0, holes=(), pockets=(), back=()):
     return orient(np.array(v), f)
 
 
+def loft(rows, cap0=False, cap1=False, loop=False):
+    """A skin over rows of equally many points, each row a closed line."""
+    m = len(rows[0]); v = np.concatenate([np.asarray(r, float) for r in rows]); k = len(rows); f = []
+    for i in range(k if loop else k - 1): a, b = i * m, (i + 1) % k * m; f += [(a + j, a + (j + 1) % m, b + (j + 1) % m, b + j) for j in range(m)]
+    if cap0: f.append(tuple(range(m))[::-1])
+    if cap1: f.append(tuple(range((k - 1) * m, k * m)))
+    return v, f
+
+
 def box(sx, sy, sz, c=0): v, f = plate(rect(sx, sy, c), sz, c * .8); return v - [0, 0, sz / 2], f
 def bar(a, b, w, h, c=0, up=(0, 1, 0)):
     """A rectangular bar from a to b: w across, h along 'up'."""
@@ -185,7 +200,7 @@ def ball(r, n=None): n = n or seg(16); k = max(4, n // 2); return lathe([(r * ma
 class Paint:
     """Finds the paint for new faces on the old painted surface, so that every existing skin still lands where it did."""
     def __init__(s, v, uv, tri):
-        s.v, s.uv, s.tri = v, uv, tri; s.tree = BVHTree.FromPolygons([Vector(q) for q in v], [tuple(map(int, t)) for t in tri]); p = v[tri]; c = np.cross(p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]); s.n = c / (np.linalg.norm(c, axis=1, keepdims=True) + 1e-15)
+        s.full = s; s.v, s.uv, s.tri = v, uv, tri; s.tree = BVHTree.FromPolygons([Vector(q) for q in v], [tuple(map(int, t)) for t in tri]); p = v[tri]; c = np.cross(p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]); s.n = c / (np.linalg.norm(c, axis=1, keepdims=True) + 1e-15)
         key = np.unique(np.round(np.c_[v, uv], 5), axis=0, return_inverse=True)[1].reshape(-1); par = list(range(key.max() + 1))
         def root(a):
             while par[a] != a: par[a] = par[par[a]]; a = par[a]
@@ -206,18 +221,26 @@ class Paint:
         if island not in s.trees: ids = np.flatnonzero(s.island == island); s.trees[island] = (ids, BVHTree.FromPolygons([Vector(q) for q in s.v], [tuple(map(int, t)) for t in s.tri[ids]]))
         ids, tree = s.trees[island]; loc, _, f, _ = tree.find_nearest(Vector(p)); return s.at(ids[f], np.array(loc))
     def map(s, v, n, tri, solid, rules, grain=.02):
-        """-> new vertex order (index list), uv, triangles. Vertices split where a solid crosses from one painted piece to another."""
-        out, uv, T = {}, [], np.zeros_like(tri); src = []; spot = {}
-        for t, (a, b, c) in enumerate(tri):
-            r = rules[solid[t]]
-            if isinstance(r, tuple):
-                if solid[t] not in spot: p = np.asarray(r[1], float); f = s.tree.find_nearest(Vector(p))[2]; loc = np.array(s.tree.find_nearest(Vector(p))[0]); spot[solid[t]] = (s.at(f, loc), p)
-                base, p0 = spot[solid[t]]; tag = -1 - solid[t]
-            else: m = v[[a, b, c]].mean(0); g = unit(np.cross(v[b] - v[a], v[c] - v[a])); tag = s.island[s.face(m, g)]
-            for k, i in enumerate((a, b, c)):
-                if (i, tag) not in out:
-                    out[i, tag] = len(src); src.append(i); d = v[i] - (p0 if tag < 0 else 0); uv.append(base + np.clip(np.array([d[2] + .5 * d[0], d[1] + .5 * d[0]]) * grain, -.004, .004) if tag < 0 else s.on(tag, v[i]))
-                T[t, k] = out[i, tag]
+        """-> new vertex order (index list), uv, triangles. Each triangle takes its paint from one old piece; vertices split where neighbours take theirs from different places."""
+        out, src, uv, T, spot, like = {}, [], [], np.zeros_like(tri), {}, {}
+        for t, ids in enumerate(tri):
+            r = rules[solid[t]]; q = v[ids]
+            if isinstance(r, tuple) and r[0] == 'spot':
+                if solid[t] not in spot: loc, _, f, _ = s.tree.find_nearest(Vector(np.asarray(r[1], float))); spot[solid[t]] = (s.at(f, np.array(loc)), np.asarray(r[1], float))
+                base, p0 = spot[solid[t]]; d = q - p0; U = base + np.clip(np.c_[d[:, 2] + .5 * d[:, 0], d[:, 1] + .5 * d[:, 0]] * grain, -.004, .004)
+            else:
+                if isinstance(r, tuple): q = np.array([r[1](p) for p in q])
+                z = s.full if isinstance(r, tuple) and r[0] == 'old' else s; m = q.mean(0); g = unit(np.cross(q[1] - q[0], q[2] - q[0])); f = z.face(m, g); a, b, c = z.v[z.tri[f]]; A, B, C = z.uv[z.tri[f]]; u, w = b - a, c - a; uu, uw, ww = u @ u, u @ w, w @ w; D = uu * ww - uw * uw
+                def flat(p): d = p - a; x, y = d @ u, d @ w; return A + (ww * x - uw * y) / D * (B - A) + (uu * y - uw * x) / D * (C - A)
+                here = z.at(f, m); k = math.sqrt(abs((B - A)[0] * (C - A)[1] - (B - A)[1] * (C - A)[0]) / max(math.sqrt(max(D, 0)), 1e-12)); U = []
+                for p in q:
+                    e = z.on(z.island[f], p); reach = k * np.linalg.norm(p - m)
+                    if np.linalg.norm(e - here) > 2.2 * reach + .003 and D > 1e-14: e = flat(p); e = here + (e - here) * min(1, 1.5 * reach / (np.linalg.norm(e - here) + 1e-9))      # across a seam: carry on from the middle of the triangle instead
+                    U.append(e)
+            for j, i in enumerate(ids):
+                key = (i, round(U[j][0], 4), round(U[j][1], 4))
+                if key not in out: out[key] = len(src); src.append(i); uv.append(U[j])
+                T[t, j] = out[key]
         return np.array(src), np.array(uv), T
 
 
@@ -238,6 +261,14 @@ def shade(v, n, trees, rays=40, reach=.9, lift=.0015, floor=.18):
             s += (near / reach) ** .7
         val[j] = s / rays
     return floor + (1 - floor) * np.clip(val[idx] * 1.12, 0, 1)
+
+
+def shade_part(part, v, n, t, solid, old=(), rays=40):
+    """Shading for a finished part. Bolts and other small things are shaded by everything, but do not smear their own shadow over the big sheets they sit on, whose corners are far apart."""
+    big = np.array(part.big, bool)[solid]; large = np.zeros(len(v), bool); large[t[big]] = True; out = np.ones(len(v)); every = list(old) + [tree(v, t)]
+    if large.any(): out[large] = shade(v[large], n[large], list(old) + [tree(v, t[big])], rays)
+    if (~large).any(): out[~large] = shade(v[~large], n[~large], every, rays)
+    return out
 
 
 def tree(v, tri): return BVHTree.FromPolygons([Vector(q) for q in v], [tuple(map(int, t)) for t in tri])
