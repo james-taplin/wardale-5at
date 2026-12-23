@@ -1,0 +1,932 @@
+{
+ "controls": [
+  {
+   "name": "regulator",
+   "object": "ctl_regulator",
+   "dv": "throttle (throttle.EXT_IN)",
+   "kind": "lever",
+   "axis": "Y",
+   "travel": [
+    0,
+    65
+   ],
+   "pivot_mm": [
+    -300,
+    -2820.0,
+    3050
+   ],
+   "note": "pull up/right to open; multiple-valve regulator",
+   "notches": 21
+  },
+  {
+   "name": "reverser",
+   "object": "ctl_reverser",
+   "dv": "reverser (reverser.CONTROL_EXT_IN)",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    -1080,
+    1080
+   ],
+   "pivot_mm": [
+    -1050,
+    -2950,
+    2300
+   ],
+   "note": "screw reverser: designed for +/-3 turns (full rev..full fwd). DV hinge limit is +/-177 deg, so the CCL build must map value to wheel spin (or use +/-170 deg); cut-off pointer slides on the scale",
+   "notches": 41
+  },
+  {
+   "name": "reverser_pointer",
+   "object": "ctl_reverser_pointer",
+   "dv": "follows reverser (indicator)",
+   "kind": "slide",
+   "axis": "Z",
+   "travel": [
+    -115,
+    115
+   ],
+   "pivot_mm": [
+    -975,
+    -2850,
+    2130
+   ],
+   "note": "linear: -115 mm full reverse .. +115 mm full forward",
+   "notches": null
+  },
+  {
+   "name": "train_brake",
+   "object": "ctl_train_brake",
+   "dv": "trainBrake (brake.EXT_IN)",
+   "kind": "lever",
+   "axis": "Z",
+   "travel": [
+    0,
+    110
+   ],
+   "pivot_mm": [
+    -300,
+    -3000,
+    2200
+   ],
+   "note": "native self-lapping: release 0 .. proportional service .. full service 110; holds selected pressure automatically",
+   "notches": 11
+  },
+  {
+   "name": "independent_brake",
+   "object": "ctl_independent_brake",
+   "dv": "independent (indBrake.EXT_IN)",
+   "kind": "lever",
+   "axis": "Z",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -300,
+    -3170,
+    2160
+   ],
+   "note": "release 0 .. full application 90",
+   "notches": 11
+  },
+  {
+   "name": "brake_cutout",
+   "object": "ctl_brake_cutout",
+   "dv": "brakeCutout.EXT_IN",
+   "kind": "switch",
+   "axis": "Y",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -420,
+    -3030,
+    1970
+   ],
+   "note": "click to isolate/enable the train brake",
+   "notches": 2
+  },
+  {
+   "name": "whistle",
+   "object": "ctl_whistle",
+   "dv": "horn (whistle.EXT_IN), spring return",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    30
+   ],
+   "pivot_mm": [
+    -640,
+    -2790.0,
+    3420
+   ],
+   "note": "pull handle down/back; spring-return",
+   "notches": null
+  },
+  {
+   "name": "cylinder_cocks",
+   "object": "ctl_cylinder_cocks",
+   "dv": "cocks (cylinderCock.EXT_IN)",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    60
+   ],
+   "pivot_mm": [
+    -480,
+    -2770.0,
+    1760
+   ],
+   "note": "closed 0 .. open 60",
+   "notches": null
+  },
+  {
+   "name": "sander",
+   "object": "ctl_sander",
+   "dv": "sander (sander.CONTROL_EXT_IN)",
+   "kind": "pedal",
+   "axis": "X",
+   "travel": [
+    0,
+    12
+   ],
+   "pivot_mm": [
+    -470,
+    -3050,
+    1430.0
+   ],
+   "note": "air sanding foot pedal (P 24.1); object rest rotation X=-12 deg (toe up), pressed = flat",
+   "notches": null
+  },
+  {
+   "name": "headlight_front",
+   "object": "ctl_headlight_front",
+   "dv": "headlightsFront (combined direction/intensity; native decoder)",
+   "kind": "rotary",
+   "axis": "X",
+   "travel": [
+    -90,
+    90
+   ],
+   "pivot_mm": [
+    -1255,
+    -4060,
+    2350
+   ],
+   "note": "rear full -90 / rear dipped -60 / rear markers -30 / off 0 / front markers +30 / front dipped +60 / front full +90; opposite end red",
+   "notches": 7
+  },
+  {
+   "name": "cab_light",
+   "object": "ctl_cab_light",
+   "dv": "cabLight",
+   "kind": "rotary",
+   "axis": "X",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -1255,
+    -3980,
+    2350
+   ],
+   "note": "off 0 .. on 90",
+   "notches": null
+  },
+  {
+   "name": "warning_buzzer",
+   "object": "ctl_warning_buzzer",
+   "dv": "bell (ControlType 15) -> ElectricBell -> modern warning buzzer sound",
+   "kind": "rotary",
+   "axis": "X",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -1255,
+    -3900,
+    2350
+   ],
+   "note": "off 0 .. on 90",
+   "notches": null
+  },
+  {
+   "name": "wipers",
+   "object": "ctl_wipers",
+   "dv": "wipers (DVControlType.Wipers; WipersSimControlInputProxy -> WiperControllerProxy, 4 speeds)",
+   "kind": "rotary",
+   "axis": "X",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -1255,
+    -3820,
+    2350
+   ],
+   "note": "off 0 .. on 90",
+   "notches": null
+  },
+  {
+   "name": "compressor",
+   "object": "ctl_compressor",
+   "dv": "steam compressor admission (compressorControl.EXT_IN; native pressure governor, no battery)",
+   "kind": "rotary",
+   "axis": "X",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -1255,
+    -3740,
+    2350
+   ],
+   "note": "off 0 .. on 90",
+   "notches": null
+  },
+  {
+   "name": "blower",
+   "object": "ctl_blower",
+   "dv": "blower (blower.EXT_IN)",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    720
+   ],
+   "pivot_mm": [
+    470,
+    -2825.0,
+    3080
+   ],
+   "note": " travel 2 turns closed->open",
+   "notches": null
+  },
+  {
+   "name": "oil_burner",
+   "object": "ctl_oil_burner",
+   "dv": "oilValve (ExternalControl -> CCL stoker CONTROL), HUD dynamic-brake slot",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    720
+   ],
+   "pivot_mm": [
+    430,
+    -2825.0,
+    2060
+   ],
+   "note": "oil firing valve (ALCo 1610 OilFiringCfg.ValveId); sets the firing rate travel 2 turns closed->open",
+   "notches": null
+  },
+  {
+   "name": "atomiser",
+   "object": "ctl_atomiser",
+   "dv": "atomizerValve (ExternalControl -> atomizer.OUT), HUD Gearbox A slot, 5 notches",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    720
+   ],
+   "pivot_mm": [
+    700,
+    -2825.0,
+    2060
+   ],
+   "note": "atomiser strength (ALCo 1610 OilFiringCfg.AtomizerValveId; LocoControlsReader.gearboxA): burner idles below 2 bar atomiser travel 2 turns closed->open",
+   "notches": 5
+  },
+  {
+   "name": "feed_pump",
+   "object": "ctl_feed_pump",
+   "dv": "injector (injector.EXT_IN)",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    720
+   ],
+   "pivot_mm": [
+    650,
+    -2825.0,
+    2720
+   ],
+   "note": "KP4 feed-pump steam valve (P 15) travel 2 turns closed->open",
+   "notches": null
+  },
+  {
+   "name": "lubricator",
+   "object": "ctl_lubricator",
+   "dv": "lubricator (lubricatorControl.EXT_IN)",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    360
+   ],
+   "pivot_mm": [
+    0,
+    -2810.0,
+    3525
+   ],
+   "note": "1 turn; wheel horizontal; object rest rotation X=+90 deg (local Y = up)",
+   "notches": null
+  },
+  {
+   "name": "dynamo",
+   "object": "ctl_dynamo",
+   "dv": "dynamoControl.EXT_IN: on/off steam turbine admission, up to 5 kW charging",
+   "kind": "wheel",
+   "axis": "Y",
+   "travel": [
+    0,
+    360
+   ],
+   "pivot_mm": [
+    260,
+    -2810.0,
+    3525
+   ],
+   "note": "1 turn; wheel horizontal; object rest rotation X=+90 deg (local Y = up)",
+   "notches": null
+  },
+  {
+   "name": "damper",
+   "object": "ctl_damper",
+   "dv": "damper (damper.EXT_IN) = burner air register",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    -70
+   ],
+   "pivot_mm": [
+    300,
+    -2770.0,
+    1640
+   ],
+   "note": "",
+   "notches": null
+  },
+  {
+   "name": "blowdown",
+   "object": "ctl_blowdown",
+   "dv": "blowdown (blowdown.EXT_IN)",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    -60
+   ],
+   "pivot_mm": [
+    560,
+    -2770.0,
+    1600
+   ],
+   "note": "",
+   "notches": null
+  },
+  {
+   "name": "sight_hole",
+   "object": "ctl_sight_hole",
+   "dv": "fireDoor (fireboxDoor.EXT_IN) = burner sight-hole cover",
+   "kind": "flap",
+   "axis": "X",
+   "travel": [
+    0,
+    -80
+   ],
+   "pivot_mm": [
+    0,
+    -2780.0,
+    1920
+   ],
+   "note": "oil-fired: replaces the firehole door",
+   "notches": null
+  },
+  {
+   "name": "ignition_spray",
+   "object": "ctl_ignition_spray",
+   "dv": "firebox.IGNITION_EXT_IN (ignite only; Shovel separately primes oil)",
+   "kind": "button",
+   "axis": "Y",
+   "travel": [
+    0,
+    14
+   ],
+   "pivot_mm": [
+    215,
+    -2775.0,
+    1975
+   ],
+   "note": "push (towards +Y) 14 mm, spring return; ignition only",
+   "notches": null
+  },
+  {
+   "name": "battery_breaker",
+   "object": "ctl_battery_breaker",
+   "dv": "MAIN battery breaker (IndependentFuses MAIN; InteractableFuseFeederProxy) - like the DV diesels",
+   "kind": "rotary",
+   "axis": "Y",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -680,
+    -4945.0,
+    2880.0
+   ],
+   "note": "off 0 (bar horizontal) .. on 90 (vertical); inside the cabinet",
+   "notches": null
+  },
+  {
+   "name": "fuse_lights",
+   "object": "ctl_fuse_lights",
+   "dv": "fuse LIGHTS (InteractableFuseFeederProxy)",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    -120
+   ],
+   "pivot_mm": [
+    -1130,
+    -4910.0,
+    2950.0
+   ],
+   "note": "MCB toggle: up = on (0), down = off (-120)",
+   "notches": null
+  },
+  {
+   "name": "fuse_compressor",
+   "object": "ctl_fuse_compressor",
+   "dv": "fuse AUX (InteractableFuseFeederProxy; wipers and control load)",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    -120
+   ],
+   "pivot_mm": [
+    -1084,
+    -4910.0,
+    2950.0
+   ],
+   "note": "MCB toggle: up = on (0), down = off (-120)",
+   "notches": null
+  },
+  {
+   "name": "fuse_buzzer",
+   "object": "ctl_fuse_buzzer",
+   "dv": "fuse BUZZER (InteractableFuseFeederProxy)",
+   "kind": "lever",
+   "axis": "X",
+   "travel": [
+    0,
+    -120
+   ],
+   "pivot_mm": [
+    -1038,
+    -4910.0,
+    2950.0
+   ],
+   "note": "MCB toggle: up = on (0), down = off (-120)",
+   "notches": null
+  },
+  {
+   "name": "handbrake",
+   "object": "ctl_handbrake",
+   "dv": "handbrake (HandbrakeControl; DV wheel, interactive)",
+   "kind": "wheel",
+   "axis": "X",
+   "travel": [
+    -170,
+    170
+   ],
+   "pivot_mm": [
+    950.0,
+    -3800.0,
+    2250.0
+   ],
+   "note": "DV wheel on a pillar, fireman side ahead of the door; full DV hinge range",
+   "notches": null,
+   "interactive": true
+  }
+ ],
+ "indicators": [
+  {
+   "name": "boiler_pressure",
+   "object": "needle_boiler_pressure",
+   "port": "boiler.PRESSURE",
+   "scale": "0..350 psi (24.1 bar), red line 305 psi",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    0,
+    -2794.0,
+    3130
+   ]
+  },
+  {
+   "name": "steam_chest",
+   "object": "needle_steam_chest",
+   "port": "steamEngine.STEAM_CHEST_PRESSURE",
+   "scale": "0..350 psi",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    -300,
+    -2794.0,
+    3200
+   ]
+  },
+  {
+   "name": "speedometer",
+   "object": "needle_speedometer",
+   "port": "traction.WHEEL_SPEED_KMH_EXT_IN",
+   "scale": "0..200 km/h",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    -650,
+    -2794.0,
+    3100
+   ]
+  },
+  {
+   "name": "brake_duplex",
+   "object": "needle_brake_duplex",
+   "port": "brake pipe / main reservoir",
+   "scale": "0..10 bar",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    -650,
+    -2794.0,
+    2720
+   ]
+  },
+  {
+   "name": "brake_cylinder",
+   "object": "needle_brake_cylinder",
+   "port": "brake cylinder",
+   "scale": "0..6 bar",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    -650,
+    -2794.0,
+    2440
+   ]
+  },
+  {
+   "name": "oil_level",
+   "object": "needle_oil_level",
+   "port": "oil.NORMALIZED (tender fuel)",
+   "scale": "0..1",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    260,
+    -2794.0,
+    3200
+   ]
+  },
+  {
+   "name": "steam_temp",
+   "object": "needle_steam_temp",
+   "port": "decor (superheat pyrometer)",
+   "scale": "0..500 C",
+   "axis": "Y",
+   "sweep_deg": 270,
+   "pivot_mm": [
+    700,
+    -2794.0,
+    3200
+   ]
+  },
+  {
+   "name": "water_column_L",
+   "object": "water_column_L",
+   "port": "boiler.WATER_LEVEL_NORMALIZED",
+   "axis": "scaleZ",
+   "scale": "0..1 of visible glass",
+   "pivot_mm": [
+    -330,
+    -2762.0,
+    2520
+   ]
+  },
+  {
+   "name": "water_column_R",
+   "object": "water_column_R",
+   "port": "boiler.WATER_LEVEL_NORMALIZED",
+   "axis": "scaleZ",
+   "scale": "0..1 of visible glass",
+   "pivot_mm": [
+    330,
+    -2762.0,
+    2520
+   ]
+  },
+  {
+   "name": "battery_volts",
+   "object": "needle_battery_volts",
+   "port": "battery.VOLTAGE_NORMALIZED",
+   "axis": "Y",
+   "sweep_deg": 120,
+   "scale": "0..1",
+   "pivot_mm": [
+    -720,
+    -4822.0,
+    2990.0
+   ],
+   "note": "child of the cabinet door; rest rotation Y=-60"
+  }
+ ],
+ "animated": [
+  {
+   "name": "buzzer_audio",
+   "object": "audio_buzzer",
+   "kind": "audio_source",
+   "driven_by": "bell.BELL_NORMALIZED -> buzzer loop (LayeredAudio); empty transform inside the front fairing"
+  },
+  {
+   "name": "electrical_cabinet_door",
+   "object": "cab_electrical_door",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    -1180,
+    -4838.0,
+    550.0
+   ],
+   "note": "hinged on the outboard edge, opens into the cab",
+   "dv": "U04: Puller/lever SimControl + LoadAnimations clip"
+  },
+  {
+   "name": "wiper_R",
+   "object": "wiper_R",
+   "kind": "wiper",
+   "axis": "Y",
+   "travel": [
+    -11,
+    11
+   ],
+   "pivot_mm": [
+    1103.24658203125,
+    -2328.177734375,
+    3555.51123046875
+   ],
+   "note": "CCL RotaryWiperDriverProxy: rotate about local Y (window normal), arm hangs along local -Z; maxAngle 22; WiperProxy start/end = empties at the blade ends",
+   "dv": "Wipers (DVControlType.Wipers / OverridableControlType 16) via WiperControllerProxy"
+  },
+  {
+   "name": "wiper_L",
+   "object": "wiper_L",
+   "kind": "wiper",
+   "axis": "Y",
+   "travel": [
+    -11,
+    11
+   ],
+   "pivot_mm": [
+    -1103.24658203125,
+    -2328.177734375,
+    3555.51123046875
+   ],
+   "note": "CCL RotaryWiperDriverProxy: rotate about local Y (window normal), arm hangs along local -Z; maxAngle 22; WiperProxy start/end = empties at the blade ends",
+   "dv": "Wipers (DVControlType.Wipers / OverridableControlType 16) via WiperControllerProxy"
+  },
+  {
+   "name": "rear_door",
+   "object": "cab_rear_door",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    100
+   ],
+   "pivot_mm": [
+    -324,
+    -4972.0,
+    0
+   ],
+   "note": "gangway door to the tender; hinged driver side, opens into the cab",
+   "dv": "U04: Puller/lever SimControl + LoadAnimations clip (door)"
+  },
+  {
+   "name": "side_window_R",
+   "object": "cab_side_window_R",
+   "kind": "window_slide",
+   "axis": "Y",
+   "travel": [
+    0,
+    560
+   ],
+   "pivot_mm": [
+    1267.0,
+    -3766.0,
+    2813.5
+   ],
+   "note": "slides forward (mm) behind the fixed front pane",
+   "dv": "U04: Puller SimControl + LoadAnimations clip"
+  },
+  {
+   "name": "side_window_L",
+   "object": "cab_side_window_L",
+   "kind": "window_slide",
+   "axis": "Y",
+   "travel": [
+    0,
+    560
+   ],
+   "pivot_mm": [
+    -1267.0,
+    -3766.0,
+    2813.5
+   ],
+   "note": "slides forward (mm) behind the fixed front pane",
+   "dv": "U04: Puller SimControl + LoadAnimations clip"
+  },
+  {
+   "name": "door_R",
+   "object": "cab_door_R",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    90
+   ],
+   "pivot_mm": [
+    1305.0,
+    -4128,
+    0
+   ],
+   "note": "hinged on the outer face at the front edge, opens outward",
+   "dv": "U04: Puller/lever SimControl + LoadAnimations clip (door)"
+  },
+  {
+   "name": "door_L",
+   "object": "cab_door_L",
+   "kind": "door",
+   "axis": "Z",
+   "travel": [
+    0,
+    -90
+   ],
+   "pivot_mm": [
+    -1305.0,
+    -4128,
+    0
+   ],
+   "note": "hinged on the outer face at the front edge, opens outward",
+   "dv": "U04: Puller/lever SimControl + LoadAnimations clip (door)"
+  },
+  {
+   "name": "roof_hatch",
+   "object": "roof_hatch",
+   "kind": "hatch",
+   "axis": "X",
+   "travel": [
+    0,
+    -25
+   ],
+   "pivot_mm": [
+    0,
+    -3150,
+    3842.0
+   ],
+   "note": "front friction hinges with stops; rear lifts to 25 degrees",
+   "dv": "U04: Puller SimControl + LoadAnimations clip (hatch)"
+  }
+ ],
+ "windows": [
+  {
+   "name": "window_front_R",
+   "object": "window_front_R",
+   "size_m": [
+    0.408,
+    1.288
+   ],
+   "wipers": [
+    "wiper_R"
+   ]
+  },
+  {
+   "name": "window_front_L",
+   "object": "window_front_L",
+   "size_m": [
+    0.408,
+    1.288
+   ],
+   "wipers": [
+    "wiper_L"
+   ]
+  }
+ ],
+ "lamps": [
+  {
+   "name": "lamp_F_head_white_R",
+   "object": "lamp_F_head_white_R",
+   "colour": "white",
+   "end": "front",
+   "pos_mm": [
+    940,
+    6768,
+    1570
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_marker_white_R",
+   "object": "lamp_F_marker_white_R",
+   "colour": "white",
+   "end": "front",
+   "pos_mm": [
+    625,
+    6763.0,
+    1620
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_marker_red_R",
+   "object": "lamp_F_marker_red_R",
+   "colour": "red",
+   "end": "front",
+   "pos_mm": [
+    625,
+    6760.0,
+    1620
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_head_white_L",
+   "object": "lamp_F_head_white_L",
+   "colour": "white",
+   "end": "front",
+   "pos_mm": [
+    -940,
+    6768,
+    1570
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_marker_white_L",
+   "object": "lamp_F_marker_white_L",
+   "colour": "white",
+   "end": "front",
+   "pos_mm": [
+    -625,
+    6763.0,
+    1620
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_marker_red_L",
+   "object": "lamp_F_marker_red_L",
+   "colour": "red",
+   "end": "front",
+   "pos_mm": [
+    -625,
+    6760.0,
+    1620
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  },
+  {
+   "name": "lamp_F_smokebox_white",
+   "object": "lamp_F_smokebox_white",
+   "colour": "white",
+   "end": "front",
+   "pos_mm": [
+    0,
+    6701,
+    3210
+   ],
+   "note": "HeadlightProxy renderer; dual marker colours share one aperture"
+  }
+ ],
+ "electrics": "see HYBRID_ELECTRICS.md",
+ "reverser_rig": {},
+ "conventions": "5AT cab interior: backhead fittings, gauges (separate needles), controls\n(separate objects, origin = pivot), seats.  Driver LEFT (x<0), fireman RIGHT.\nEvery control is listed in CONTROLS with its DV mapping, axis and travel;\nbuild() writes that list to controls.json next to the renders.\n\nConventions (for the DV/CCL build):\n- object origin = pivot; rest pose (identity rotation) = control value 0\n- 'axis' is the object's LOCAL rotation axis ('X','Y','Z'); travel in degrees\n  (or mm for 'slide'); positive = increasing value.\n- gauge needles: identity = zero reading, rotate about local Y (face normal),\n  'sweep' degrees for full scale. Water columns scale local Z 0..1.\n"
+}

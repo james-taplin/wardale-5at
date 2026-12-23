@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1503932075, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: PROTO5AT_hud
+  m_EditorClassIdentifier: 
+  HUDType: 1000
+  CustomHUDSettings:
+    Powertrain: S
+    BasicControls:
+      AmpMeter: 0
+      Throttle: 2
+      TMOrOilTemp: 0
+      Reverser: 2
+      GearboxA: 1
+      Speedometer: 1
+      GearboxB: 0
+      RPM: 0
+      TurbineOrVoltage: 0
+      Power: 0
+      WheelslipIndicator: 0
+      Sander: 1
+    Braking:
+      BrakePipe: 1
+      BrakeType: 1
+      MainReservoir: 1
+      IndependentBrake: 1
+      BrakeCylinder: 1
+      DynamicBrake: 1
+      ReleaseCylinder: 1
+      Handbrake: 1
+      BrakeCutout: 1
+    Steam:
+      SteamMeter: 1
+      CylinderCocks: 1
+      BoilerWater: 1
+      Injector: 1
+      FireboxCoal: 1
+      Damper: 1
+      FireTemperature: 1
+      Blower: 1
+      Shovel: 0
+      Firedoor: 0
+      LightFirebox: 1
+      Blowdown: 1
+      ChestPressure: 1
+      FuelDump: 0
+      Dynamo: 1
+      AirPump: 1
+      Lubricator: 1
+    Cab:
+      FuelDisplay: 0
+      Wipers: 0
+      OilLevel: 1
+      CabLightStyle: 0
+      GearLight: 0
+      SandLevel: 1
+      Headlights1: 0
+      BellOrWater: 2
+      Headlights2: 3
+      TenderCoal: 1
+      HornStyle: 2
+    Mechanical:
+      Alerter: 0
+      Pantograph: 0
+      CabOrientation: 0
+      TMOfflineIndicator: 0
+      StarterFuse: 0
+      ElectricsFuse: 0
+      TractionMotorFuse: 0
+      Starter: 0
+      FuelCutoff: 0
+  _json: '{"BasicControls":{"AmpMeter":"None","GearboxA":"Display","GearboxB":"None","Power":"None","Reverser":"Cutoff","RPM":"None","Sander":"Display","Speedometer":"Display","Throttle":"Regulator","TMOrOilTemp":"None","TurbineOrVoltage":"None","WheelslipIndicator":"None"},"Braking":{"BrakeCutout":"Display","BrakeCylinder":"Display","BrakePipe":"Display","BrakeType":"SelfLapping","DynamicBrake":"Display","Handbrake":"Display","IndependentBrake":"Display","MainReservoir":"Display","ReleaseCylinder":"Display"},"Cab":{"BellOrWater":"TenderWater","CabLightStyle":"None","FuelDisplay":"None","GearLight":"None","Headlights1":"None","Headlights2":"BellSlider","HornStyle":"Whistle","OilLevel":"Display","SandLevel":"Display","TenderCoal":"Display","Wipers":"None"},"Mechanical":{"Alerter":"None","CabOrientation":"None","ElectricsFuse":"None","FuelCutoff":"None","Pantograph":"None","Starter":"None","StarterFuse":"None","TMOfflineIndicator":"None","TractionMotorFuse":"None"},"Powertrain":"S","Steam":{"AirPump":"Display","Blowdown":"Display","Blower":"Display","BoilerWater":"Display","ChestPressure":"Display","CylinderCocks":"Display","Damper":"Display","Dynamo":"Display","FireboxCoal":"Display","Firedoor":"None","FireTemperature":"Display","FuelDump":"None","Injector":"Display","LightFirebox":"Display","Lubricator":"Display","Shovel":"None","SteamMeter":"Display"}}'

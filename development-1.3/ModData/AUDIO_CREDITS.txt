@@ -1,0 +1,36 @@
+WARDALE 5AT 1.0.1-beta AUDIO SOURCES
+
+Hooter
+Analysis/resynthesis from the CC0 Church Organ Emulation sample set published
+by Roberto / FreePats, using Aeolus by Fons Adriaensen.
+https://freepats.zenvoid.org/Organ/pipe-organ.html
+One common 450 Hz fundamental with harmonics and steam texture, plus an exact
+second harmonic introduced only near full pull. This is based
+on a lossless emulator capture, not a recording of a physical 5AT whistle.
+
+Exhaust
+Twelve distinct releases extracted from keithpeter's CC0 recording
+steam-train-leaving-moor-st-station.wav
+https://freesound.org/people/keithpeter/sounds/125211/
+Source used: the publicly available HQ MP3 preview. Individual releases are
+reshaped and combined with original steam-jet noise; high-speed beds are a
+continuous reconstruction of the recorded spectrum. Exported clips are 48 kHz
+mono PCM without a further lossy compression pass. PCM export does not make
+the field-recording source lossless. This is an interpretation, not a measured
+5AT or Lempor exhaust recording.
+
+Fan
+Existing first-party generated fan sample retained unchanged, with revised
+low-speed volume/pitch response and unchanged maximum gain.
+
+Burner
+New first-party generated mechanical contactor, priming pump, ignition sparks,
+flame-catch, turbulent oil-flame and shutdown sounds. Deterministic filtered
+noise, damped mechanical modes and motor synthesis; no borrowed recordings.
+These are sound-design interpretations, not measured locomotive equipment.
+
+CC0 source terms: https://creativecommons.org/publicdomain/zero/1.0/
+First-party contributions follow the mod's included Unlicense notice.
+Native Derail Valley wet-cylinder, ash and environmental audio remain game
+assets loaded from the user's game; they are not redistributed in this ZIP.
+

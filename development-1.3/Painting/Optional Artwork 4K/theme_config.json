@@ -1,0 +1,23 @@
+{
+  "Version": "2.0.1",
+  "Themes": [
+    {
+      "Name": "5AT Concept Royal Blue",
+      "HideFromStores": false,
+      "PreventRandomSpawning": true,
+      "CanPrice": 25000,
+      "LabelBaseColor": "#132A56",
+      "LabelAccentColorA": "#EF8F18",
+      "LabelAccentColorB": "#D5970F"
+    },
+    {
+      "Name": "5AT Concept White Line",
+      "HideFromStores": false,
+      "PreventRandomSpawning": true,
+      "CanPrice": 25000,
+      "LabelBaseColor": "#132A56",
+      "LabelAccentColorA": "#EFF0EA",
+      "LabelAccentColorB": "#D5970F"
+    }
+  ]
+}

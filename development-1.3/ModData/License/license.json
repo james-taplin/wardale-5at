@@ -1,0 +1,15 @@
+{
+  "LicenseType": 0,
+  "Identifier": "WARDALE5AT",
+  "Color": { "R": 0.12, "G": 0.22, "B": 0.47, "A": 1.0 },
+  "Price": 75000.0,
+  "InsuranceFeeQuotaIncrease": 0.0,
+  "BonusTimeDecreasePercentage": 0.0,
+  "RequiredGeneralLicenseId": "",
+  "RequiredJobLicenseId": "",
+  "Availability": 1,
+  "TranslationName": { "Items": [{ "Language": 0, "Value": "Wardale 5AT" }] },
+  "TranslationDescription": { "Items": [{ "Language": 0, "Value": "Permits operation of the Wardale 5AT oil-fired steam locomotive and its tender. Follow the operating guide for oil firing, feedwater and the enclosed cab. Complete engine and tender catalogue price: 200,000. Ownership purchases require the usual Manual Service licence and cleared locomotive fees." }] },
+  "TranslationItem": { "Items": [{ "Language": 0, "Value": "Wardale 5AT Licence" }] },
+  "TranslationInfoItem": { "Items": [{ "Language": 0, "Value": "Wardale 5AT Licence Information" }] }
+}

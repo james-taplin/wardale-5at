@@ -1,0 +1,2728 @@
+{
+  "nodes": 1829,
+  "meshes": {
+    "de7cf4ba325338c4a89ee011ad029862": {
+      "vertices": 226,
+      "triangles": 228
+    },
+    "b4994d55ece26dd4482a1742f340c199": {
+      "vertices": 260,
+      "triangles": 154
+    },
+    "0539da92aa2cbca4fa3eb0a894b66be4": {
+      "vertices": 688,
+      "triangles": 622
+    },
+    "5eaa606dc8de2be42bee0d7e6f3fb529": {
+      "vertices": 757,
+      "triangles": 596
+    },
+    "43cebe2e0bb3a244a868e5e43bba3841": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "c1bf005f58e0ec14a95e933d48593181": {
+      "vertices": 3576,
+      "triangles": 3172
+    },
+    "1105c88748403ef46b4c34d8ef9a7dc8": {
+      "vertices": 3576,
+      "triangles": 3172
+    },
+    "9036f9b46f4f49d41bb4c1199ac61bc5": {
+      "vertices": 5226,
+      "triangles": 4708
+    },
+    "0cae753ebc93af346a9376f2f41a5670": {
+      "vertices": 3576,
+      "triangles": 3172
+    },
+    "0da6f5328d9095344a918dc3423fefd8": {
+      "vertices": 3576,
+      "triangles": 3172
+    },
+    "80281aeedd6e3114b95982800a174587": {
+      "vertices": 5226,
+      "triangles": 4708
+    },
+    "6cf0a5391d1ccb14bb38a07ee56a1a18": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "41f8dd5851321fa4294fdfb04a2d4c56": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "3d5bb46cf65e90b45938d88b1d2e821e": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "4d97e8e19372d5248bf4d2448cb69a17": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "8d6822cae007b5747bd39d486b93ac64": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "82bb4c5578fd2a4418fbf327eda2f9ee": {
+      "vertices": 200,
+      "triangles": 36
+    },
+    "50fa6e7f8e242d5498069c8f4a9e4f62": {
+      "vertices": 134,
+      "triangles": 100
+    },
+    "fdc02315ad9121e4eb86c07fd1a5cf0c": {
+      "vertices": 80,
+      "triangles": 42
+    },
+    "df3e442801d25444a8a012a778e2f04f": {
+      "vertices": 296,
+      "triangles": 268
+    },
+    "a40761a4e13fed04b8e4ef08a958f42d": {
+      "vertices": 2128,
+      "triangles": 976
+    },
+    "47f246a69428209459c8a969c895b137": {
+      "vertices": 1264,
+      "triangles": 576
+    },
+    "65ac3169ca513f249a9211969eaeb922": {
+      "vertices": 3256,
+      "triangles": 1504
+    },
+    "1a064ef587d76d344a770174399ecccd": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "30e351799997e974e8d6c7ca33fe53c8": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "7548d37b155bd4a4facfd8dc9e16b017": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "a269e0ded1773f24b8fc524c0a963d32": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "471662c7a6e5f7a4ba09b72626614b82": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "0edad39139fc1df4582ecbefee76cd68": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "87ffcecee73d5b749a83a17ab5f35882": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "ac2368b39a0e3b040b7a5827b33ed9b1": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "bbcce4158c1cd4b468fe702afd627e7b": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "a8d47466af794884a9ad243432aabbe8": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "3e10233b714f732439f8fe24218563cc": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "bae3ae4c26c50224d852e3ac3446acb9": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "6bb5b41a09a36cb4d8b66da8df697a1f": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "cc47e0d23feec194eb9e1d0b46a06afc": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "0c36b112a09bb254d9c170d5569b4327": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "f9065ec272616b84987a8492caeb1949": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "573495fbc40a81244b9bc1d8f22030fe": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "b86d49e715b4e6548b6129d6b731ae57": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "9f296dc43284726419acd902f2ed30f4": {
+      "vertices": 680,
+      "triangles": 400
+    },
+    "55e4aa8f727ab1b4bb7df36af49ce71b": {
+      "vertices": 758,
+      "triangles": 368
+    },
+    "579aaa28faf652041be51838b4003232": {
+      "vertices": 310,
+      "triangles": 154
+    },
+    "57a9281244989e143962bd2ae05a5adc": {
+      "vertices": 2058,
+      "triangles": 972
+    },
+    "efa067460f1e1714a868ece002057c70": {
+      "vertices": 9069,
+      "triangles": 10098
+    },
+    "50c6562620426f546a55bff351f92cae": {
+      "vertices": 8008,
+      "triangles": 8188
+    },
+    "ad6d4ce02cfec04478744950c4840710": {
+      "vertices": 10066,
+      "triangles": 11788
+    },
+    "381cab753759fa84ab043cc6f97e0119": {
+      "vertices": 4337,
+      "triangles": 3398
+    },
+    "85a7a7cd0af14db4da1e47cac1875470": {
+      "vertices": 2942,
+      "triangles": 2208
+    },
+    "973a3710cfc3e9e47b4b649ba9668418": {
+      "vertices": 7259,
+      "triangles": 5464
+    },
+    "0ad2471179a67734bb1f5fa67fbef090": {
+      "vertices": 2147,
+      "triangles": 1286
+    },
+    "85bafb290af2d464686675f083d9c5ab": {
+      "vertices": 1920,
+      "triangles": 1156
+    },
+    "1db5f3bafada6414c9b94968ca005872": {
+      "vertices": 2796,
+      "triangles": 1704
+    },
+    "249243688620bbf4fb29bc3260030c48": {
+      "vertices": 16856,
+      "triangles": 12487
+    },
+    "3b3eb8732ed1f2d4eb1c9bdccabff37f": {
+      "vertices": 3204,
+      "triangles": 0
+    },
+    "022ff1ea47990244a8d5c718a11c27ca": {
+      "vertices": 3204,
+      "triangles": 0
+    },
+    "e4a1ea1502e701d4cb4e803e3b8dc148": {
+      "vertices": 3204,
+      "triangles": 34
+    },
+    "9a99ac8ad6d05c643a9a8e8d95b60ac1": {
+      "vertices": 8435,
+      "triangles": 5832
+    },
+    "1736da1d009408f47a9029cce2922664": {
+      "vertices": 1789,
+      "triangles": 0
+    },
+    "a23c9a01308bfce4c83c9ab57b21278e": {
+      "vertices": 1789,
+      "triangles": 0
+    },
+    "6ccc881cc78c6eb4c9bd1fe7cf4ae272": {
+      "vertices": 1789,
+      "triangles": 4
+    },
+    "2d80bff483e115042ac655aa8d5d46c8": {
+      "vertices": 21172,
+      "triangles": 14486
+    },
+    "cef00a6d03930464abe10d07363d7433": {
+      "vertices": 7400,
+      "triangles": 0
+    },
+    "a7ced6c2e1f55fa44a7c39aad1486ab9": {
+      "vertices": 7400,
+      "triangles": 0
+    },
+    "1d5df214ea53e7f4e8fada236bba9388": {
+      "vertices": 7400,
+      "triangles": 60
+    },
+    "57e016e234c91b742a12f0553b679188": {
+      "vertices": 58,
+      "triangles": 44
+    },
+    "7a9b2b68d5ae1ac4ab9c6a87d5b4ccdf": {
+      "vertices": 120,
+      "triangles": 0
+    },
+    "a766198a8e4f9d24081864ebfd09a5f1": {
+      "vertices": 120,
+      "triangles": 48
+    },
+    "3885b98c21b39214e832f2633bcd4a73": {
+      "vertices": 120,
+      "triangles": 0
+    },
+    "ff1d69d4e67a92348a73603e65759a1e": {
+      "vertices": 120,
+      "triangles": 48
+    },
+    "12f7ac03dc88fe5468efb85043520ad9": {
+      "vertices": 214,
+      "triangles": 160
+    },
+    "c68ffd83c6a72164f873d859f74f7528": {
+      "vertices": 214,
+      "triangles": 160
+    },
+    "a6d709118a661d949adbc940c29998fa": {
+      "vertices": 214,
+      "triangles": 160
+    },
+    "d375e422157a9f04c966ff8e00c6b66d": {
+      "vertices": 408,
+      "triangles": 324
+    },
+    "3efaba92b4ba2b541a86b81881edc4c4": {
+      "vertices": 1415,
+      "triangles": 894
+    },
+    "d8f3f8024f689b74cab1aa4395cee593": {
+      "vertices": 1131,
+      "triangles": 702
+    },
+    "13c4b655ee9c6aa40903a3248115ae5a": {
+      "vertices": 1956,
+      "triangles": 1436
+    },
+    "8b18f14c5be744d4c978f0c139c2d0e3": {
+      "vertices": 5190,
+      "triangles": 2641
+    },
+    "cf12d7dfe2b6e074ca0fa1a9acdc403f": {
+      "vertices": 6322,
+      "triangles": 2005
+    },
+    "753b58b983f10a245af5eb35641b8361": {
+      "vertices": 5190,
+      "triangles": 2641
+    },
+    "eccb13216ad4581468dcdace9f5c7b48": {
+      "vertices": 6322,
+      "triangles": 2005
+    },
+    "154c786e772b3594799d2eb2559afe56": {
+      "vertices": 5190,
+      "triangles": 2641
+    },
+    "0f5c4eb5b25cc8d43a7275657a3aa271": {
+      "vertices": 6322,
+      "triangles": 2005
+    },
+    "0f462393f93abae40b75b1013eefd44b": {
+      "vertices": 128,
+      "triangles": 88
+    },
+    "552043b1148b9c042a34adcea7e966d7": {
+      "vertices": 128,
+      "triangles": 88
+    },
+    "e9ed4b10f8853f7499b90a86b57986c7": {
+      "vertices": 128,
+      "triangles": 88
+    },
+    "b4e2fa3d81b67f04382d13bdef52f7cd": {
+      "vertices": 2841,
+      "triangles": 938
+    },
+    "5dc32649439e71542937782b3bf4d88c": {
+      "vertices": 2670,
+      "triangles": 206
+    },
+    "2973c34313ae2694c956977cd5023a43": {
+      "vertices": 1851,
+      "triangles": 570
+    },
+    "bd5e8f6a071e69b42b3286acecab87ad": {
+      "vertices": 1729,
+      "triangles": 105
+    },
+    "69344759e6d4cbe48a03858fcc587c74": {
+      "vertices": 5985,
+      "triangles": 2834
+    },
+    "e36273774d2d2dc469f1e730e6b2b07c": {
+      "vertices": 5798,
+      "triangles": 216
+    },
+    "24b256400a1cd964eafa395369870635": {
+      "vertices": 3315,
+      "triangles": 1068
+    },
+    "0b60f6f2d27b89f4da5ed5438a6ba1a5": {
+      "vertices": 3159,
+      "triangles": 252
+    },
+    "4ed1902031f7b944889485b4b8fc6a1f": {
+      "vertices": 2091,
+      "triangles": 585
+    },
+    "1948d3cc59e51fb48a48f4653a0fb39b": {
+      "vertices": 1971,
+      "triangles": 120
+    },
+    "57ce7d3bd11f8e449bb8b9a4a757441e": {
+      "vertices": 7243,
+      "triangles": 2981
+    },
+    "5abe6eed529676a46bf1a36acc1086a8": {
+      "vertices": 7047,
+      "triangles": 252
+    },
+    "8cf2bf19463963e478fa11ff7800e971": {
+      "vertices": 1653,
+      "triangles": 1964
+    },
+    "6892ecc53ab92674b8a66c46730830b5": {
+      "vertices": 1653,
+      "triangles": 1964
+    },
+    "0a669d0cfde5dda41b48672e9053ed37": {
+      "vertices": 1653,
+      "triangles": 1964
+    },
+    "28ddf1ebfbeee7f42b56e565d7b6dddb": {
+      "vertices": 682,
+      "triangles": 390
+    },
+    "b198aa8e3ba67dc4e8e3323fa2a3a0e1": {
+      "vertices": 331,
+      "triangles": 164
+    },
+    "03d162a1f5af89f48b6358224f3dd4ed": {
+      "vertices": 1258,
+      "triangles": 1028
+    },
+    "56ec447ae2acd2446b68a06c7957a64c": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "bc1f453f8497eb644b477bf52b09da35": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "c29f1b428a3e84141a1f74ba3348c26b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "1a8daa428317bab4eb55c68b03a1fa3a": {
+      "vertices": 1261,
+      "triangles": 638
+    },
+    "bea33692b583ef24f994467248b908b1": {
+      "vertices": 663,
+      "triangles": 268
+    },
+    "796161b808e83a44d9366237f7222a86": {
+      "vertices": 2228,
+      "triangles": 1682
+    },
+    "071f82c80407d47409248c0ccb494cf9": {
+      "vertices": 25632,
+      "triangles": 15689
+    },
+    "3f7e0750c667bb04e89af48482610f67": {
+      "vertices": 23553,
+      "triangles": 12611
+    },
+    "0a4ccc276c45bc64fbf9758d025e1d58": {
+      "vertices": 30832,
+      "triangles": 15728
+    },
+    "1c09b9c0c72f64f4781a9b25abc1fc01": {
+      "vertices": 1496,
+      "triangles": 212
+    },
+    "8837189a938da0743bc12551d0ba18a7": {
+      "vertices": 1496,
+      "triangles": 212
+    },
+    "6fb6f02383b47ee4890794966ace3293": {
+      "vertices": 1496,
+      "triangles": 212
+    },
+    "cb3bede6716d7974f8f3a369f52c673f": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "520dea24a37984744a7be176a5dfd608": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "2b6f26b50b0d7544898e11b8b8f4e505": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "564926d697a613d45b2cf14fad4f1b08": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "fca484b7bad1a3d4eb708d2b91f3c3bd": {
+      "vertices": 112,
+      "triangles": 108
+    },
+    "8ada1ad54fd941b4d97ddaf30165f149": {
+      "vertices": 504,
+      "triangles": 272
+    },
+    "9a11142b8441d8e4eb392a705e8822d2": {
+      "vertices": 504,
+      "triangles": 272
+    },
+    "0626d31fbaecdb24e9dd032fa9c9db9b": {
+      "vertices": 504,
+      "triangles": 272
+    },
+    "828eda4d975cf5e40b6123089d9c72b7": {
+      "vertices": 5916,
+      "triangles": 4512
+    },
+    "b8276dfe60b81924685730bc6fa0e884": {
+      "vertices": 5916,
+      "triangles": 4512
+    },
+    "51ad7304fde838d4ca8dda323733e8ea": {
+      "vertices": 5916,
+      "triangles": 4512
+    },
+    "06cb1cb6d6b0c7440a500758207042fc": {
+      "vertices": 484,
+      "triangles": 300
+    },
+    "260d65e7761ad7943aad2edd6d4f2853": {
+      "vertices": 214,
+      "triangles": 126
+    },
+    "d83bb807d3141df4bbd969e7e30cbf82": {
+      "vertices": 1024,
+      "triangles": 792
+    },
+    "011480cad1806c64c93fa1e5149deb43": {
+      "vertices": 477,
+      "triangles": 300
+    },
+    "3f69a18b179e36d499bd270141d05148": {
+      "vertices": 228,
+      "triangles": 126
+    },
+    "248f742e279e0724a89dbb3ce50644d5": {
+      "vertices": 1006,
+      "triangles": 792
+    },
+    "aa5a13bd00cf0274eb16f83f85df4868": {
+      "vertices": 1051,
+      "triangles": 744
+    },
+    "a9fe8824d4675834e844ba38474675e3": {
+      "vertices": 270,
+      "triangles": 192
+    },
+    "e9d2feff1c9fd7e41afd303c2f991373": {
+      "vertices": 1826,
+      "triangles": 1488
+    },
+    "a0886c6baa8304240931e3e0de63272d": {
+      "vertices": 1032,
+      "triangles": 744
+    },
+    "595699e3a155cb643b9a962ac413381c": {
+      "vertices": 276,
+      "triangles": 192
+    },
+    "b1dd5bd7345251748a0923ae548787eb": {
+      "vertices": 1820,
+      "triangles": 1488
+    },
+    "a3918fe9602b45443b688ef0fb270dd4": {
+      "vertices": 275,
+      "triangles": 196
+    },
+    "3e55be3b17461744faecab61645b4c17": {
+      "vertices": 124,
+      "triangles": 82
+    },
+    "a3de31a2c5bac354a95d3e98d59e45a1": {
+      "vertices": 574,
+      "triangles": 516
+    },
+    "40fb50e5703ea1449b70bcd131dc0b17": {
+      "vertices": 257,
+      "triangles": 196
+    },
+    "97cb5c1678f2dd446be395f7d73a8b10": {
+      "vertices": 128,
+      "triangles": 82
+    },
+    "b8d94d2b841c8cd48a310d7473561c83": {
+      "vertices": 588,
+      "triangles": 516
+    },
+    "27875f72afef82e4e87c3c28e91dd91d": {
+      "vertices": 666,
+      "triangles": 462
+    },
+    "efef5bf3689138948bc26146e3bd8c26": {
+      "vertices": 300,
+      "triangles": 194
+    },
+    "50000c9c77227d44996a428f32701283": {
+      "vertices": 1594,
+      "triangles": 1220
+    },
+    "1fc9509d46e42a247a77003639172636": {
+      "vertices": 663,
+      "triangles": 462
+    },
+    "875f23c17f897d648b8a2cf00d1b9294": {
+      "vertices": 310,
+      "triangles": 194
+    },
+    "4347b9c6d8ba5c44b95cf40d30a36fa3": {
+      "vertices": 1586,
+      "triangles": 1220
+    },
+    "5a8d0347805946a4cb94933c52e5b5f5": {
+      "vertices": 260,
+      "triangles": 170
+    },
+    "17da38ffdd1e14d449d20608ab79461f": {
+      "vertices": 526,
+      "triangles": 452
+    },
+    "2349290656e895e4f8d4f9013622a1f8": {
+      "vertices": 260,
+      "triangles": 170
+    },
+    "1b1c243fd5a4e3b4b8de82d5e0415357": {
+      "vertices": 531,
+      "triangles": 452
+    },
+    "f0548b97531aed947b56c497dfa7217d": {
+      "vertices": 463,
+      "triangles": 270
+    },
+    "b8853b8bfb8bb1c4ca0323130f17f38a": {
+      "vertices": 200,
+      "triangles": 112
+    },
+    "b210aceeb5f24ca48995e23bb4621cf4": {
+      "vertices": 983,
+      "triangles": 712
+    },
+    "07beb127523c47b43973af953a84a4d0": {
+      "vertices": 450,
+      "triangles": 270
+    },
+    "df4c3017ba7de1243ae0e6713e51ff52": {
+      "vertices": 198,
+      "triangles": 112
+    },
+    "f48796ec4e778284f840eb9704825591": {
+      "vertices": 949,
+      "triangles": 712
+    },
+    "8670ef1ea01e2d744b3ffbeb037fb5af": {
+      "vertices": 253,
+      "triangles": 170
+    },
+    "9506ef3b39a1e844091541902c5f51d7": {
+      "vertices": 540,
+      "triangles": 452
+    },
+    "025581d6d28111d4eaaa4473dcb1ed39": {
+      "vertices": 243,
+      "triangles": 170
+    },
+    "8ca71883ac6405f42aed315169774fb7": {
+      "vertices": 536,
+      "triangles": 452
+    },
+    "8f772b242102bb043a575ad416847353": {
+      "vertices": 5789,
+      "triangles": 5264
+    },
+    "fed44a0faa3835548b7d0b6dc606753a": {
+      "vertices": 5789,
+      "triangles": 5264
+    },
+    "8a4e3e5f5f6d51746b5b63cd4ad658b1": {
+      "vertices": 8222,
+      "triangles": 7568
+    },
+    "285ed0890ee3ea6468d7a90c43bbd309": {
+      "vertices": 5188,
+      "triangles": 4820
+    },
+    "5cb13e3826755334bb50d4a863d55680": {
+      "vertices": 5188,
+      "triangles": 4820
+    },
+    "3a6f0f0c4c9ff0f4cbfd1ad9ef3c7b96": {
+      "vertices": 7627,
+      "triangles": 7124
+    },
+    "f15d32236e11be44ebac89225044e104": {
+      "vertices": 5188,
+      "triangles": 4820
+    },
+    "b8430bf6e66d2e94da9123ed40aede0b": {
+      "vertices": 5188,
+      "triangles": 4820
+    },
+    "4aab97314d49c6948bcbc3060f0dc3ee": {
+      "vertices": 7627,
+      "triangles": 7124
+    },
+    "4da8b7e5e008d8947bcdd23352dfda80": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "ce57feab494d57d4584b316594ec9bd5": {
+      "vertices": 595,
+      "triangles": 408
+    },
+    "c292cf17cab41334ab703c7ab4014a22": {
+      "vertices": 238,
+      "triangles": 172
+    },
+    "ca8192fce66fbc74db8358f1ed3299ed": {
+      "vertices": 1268,
+      "triangles": 1076
+    },
+    "46902bdbc5381f84b91f6841b04a5249": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "7a4da4ae680206741844d3f6dc2683b8": {
+      "vertices": 586,
+      "triangles": 408
+    },
+    "b2e92fc94e11d2d4891d4b800caf1630": {
+      "vertices": 236,
+      "triangles": 172
+    },
+    "3d4d56284d6ef314386488d3084e3074": {
+      "vertices": 1268,
+      "triangles": 1076
+    },
+    "0343b5f68150d8448b1cbfbd4e273a5e": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "084b870503ff9544e91af37bfe0f0c95": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "c35b586eff140d042a79e559f05bf332": {
+      "vertices": 596,
+      "triangles": 408
+    },
+    "61ffea495a760b34fbe52e064b7c99a3": {
+      "vertices": 238,
+      "triangles": 172
+    },
+    "7feac5241727c95468b1006a922fdd0e": {
+      "vertices": 1268,
+      "triangles": 1076
+    },
+    "540d2078bf6772e49a819460b29f80ee": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "e8b8b4394dd1a44438c469eacfc8169b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "5157efeef9b9754408085b105c93043d": {
+      "vertices": 600,
+      "triangles": 408
+    },
+    "bc6b1ddca45c4b148bc36644266850ac": {
+      "vertices": 238,
+      "triangles": 172
+    },
+    "4e07cd34f8589624394857e6d6098ccd": {
+      "vertices": 1294,
+      "triangles": 1076
+    },
+    "e9c68afe255f03542a06ff4e1027032a": {
+      "vertices": 480,
+      "triangles": 324
+    },
+    "3972db4d29903284aa87f42d055cd64f": {
+      "vertices": 236,
+      "triangles": 136
+    },
+    "724e9b9debc117a4da003985c8c7c56d": {
+      "vertices": 1276,
+      "triangles": 856
+    },
+    "4c12d136d150b584287b73c8bc5277cb": {
+      "vertices": 474,
+      "triangles": 324
+    },
+    "7819378faaae22a4ea79b81ffb6098ba": {
+      "vertices": 242,
+      "triangles": 136
+    },
+    "298be39dc5ee5bc47949ffb196b64994": {
+      "vertices": 1277,
+      "triangles": 856
+    },
+    "ff6a425781d88154e98bd53777cfec96": {
+      "vertices": 234,
+      "triangles": 136
+    },
+    "a840135c76f7f554ebd2e4667096456f": {
+      "vertices": 234,
+      "triangles": 136
+    },
+    "91c7b1b9c5f231742bda46e13e91a7ff": {
+      "vertices": 234,
+      "triangles": 136
+    },
+    "9ecc5c29ed981eb408f1d48a0acda001": {
+      "vertices": 238,
+      "triangles": 136
+    },
+    "05e9b597c1270574392668873c2b127d": {
+      "vertices": 238,
+      "triangles": 136
+    },
+    "0e158d33f7742954fbfbb759e4e1e2ca": {
+      "vertices": 238,
+      "triangles": 136
+    },
+    "646e08312be0ea34594a58800a449d38": {
+      "vertices": 348,
+      "triangles": 218
+    },
+    "028be2895f722f949b274f7db44616c6": {
+      "vertices": 150,
+      "triangles": 92
+    },
+    "d99e46a3e1b3c2146b615867d8528a23": {
+      "vertices": 720,
+      "triangles": 576
+    },
+    "9c4405089f36e6b47a45ecd79914c178": {
+      "vertices": 677,
+      "triangles": 436
+    },
+    "eac1c0348c4fa9d478e788c977c247ac": {
+      "vertices": 300,
+      "triangles": 184
+    },
+    "91e08c01b07c55e488654b7930d7fd88": {
+      "vertices": 1416,
+      "triangles": 1152
+    },
+    "7507492778e128646a42b4061c94885e": {
+      "vertices": 270,
+      "triangles": 170
+    },
+    "cf4103b9b26b692428168bcd4dd3fd13": {
+      "vertices": 124,
+      "triangles": 72
+    },
+    "9841d2b0f070f4d48866b1cc32b1f960": {
+      "vertices": 551,
+      "triangles": 452
+    },
+    "fa7eae580bb306e43b389b39143469be": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "b6eb0d9fa3cb0ba45886c610f1c49088": {
+      "vertices": 4548,
+      "triangles": 2120
+    },
+    "0c581d9ea5f02a74eb8d540e2ea3f080": {
+      "vertices": 692,
+      "triangles": 64
+    },
+    "3adf98b4b8079834e9e5d138465f5b6a": {
+      "vertices": 698,
+      "triangles": 28
+    },
+    "c75ca684cfb957342827a580d3ba8159": {
+      "vertices": 668,
+      "triangles": 252
+    },
+    "275cb93c64affa04aa1ac26606349757": {
+      "vertices": 3364,
+      "triangles": 2120
+    },
+    "17e475319f1db38408546e946cd86836": {
+      "vertices": 692,
+      "triangles": 64
+    },
+    "169e938b6b5c8034b85383f001a99eb4": {
+      "vertices": 698,
+      "triangles": 28
+    },
+    "289e70ef1e6aaf24cbde2893b40dc240": {
+      "vertices": 668,
+      "triangles": 252
+    },
+    "653a5b26d6d995241858ccb50cf8239e": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "43199802af004df41a7954b2fed18406": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "66a3ae45cd91fcc4d98798e35a311944": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "909761e05574ceb4791361e185d24fe1": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "8bca626ea6254564c8742c79b875fabd": {
+      "vertices": 446,
+      "triangles": 416
+    },
+    "a09d0c5281606904fad57456ec446464": {
+      "vertices": 446,
+      "triangles": 416
+    },
+    "ba810ab7deff14e42a5c66e074c765e7": {
+      "vertices": 444,
+      "triangles": 416
+    },
+    "443cbf72d28793f4a93dd0ccd7b8deeb": {
+      "vertices": 1216,
+      "triangles": 608
+    },
+    "181b41bcc2dd04c4fafb6800a5115c99": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "594872bcedbdac24485bcbd2e02fb3bd": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "b4b9f79ec0cf21e4db925040b8446db8": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "5c8dbc3530f75e940a7faae49616af50": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "67526d5789794dc4cb83a2871be414ba": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "3e4acc8576ddbe3439fca94e84691293": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "f7fb4fff9e8100e47b5c1138a36e595b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "b7ece9aaa99077e479c053168e3ff41a": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "4417b8c926f68a3468aa694c9f61f740": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "e1fece80f6db50644b868f5dccc6a150": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "b63d83f19c7110d419b4b54ab14d73d5": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "2e2276fa2e7058d4298c19eefe52bf5d": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "7344bc4d5907f364283253923dc0369f": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "d457daf3875820e469af31db08089b97": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "5f373e132bca7474eb9092ddbff20c4f": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "2d53210ef2fd38a44af950d0b9385afe": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "6cadc4bee2b898d418ecbeecc8eee1fa": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "42a7358cb3fd6ea4c86c6606cc35787f": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "11bd4ab4d291dd54e8e5909c2045e6cb": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "0b8e7c2a97507e640ba50fcb434d98fa": {
+      "vertices": 92,
+      "triangles": 80
+    },
+    "51522b53ff41bad46beadd260a71b5c5": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "43a599604e7cdf54598fe6708b4ada4e": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "4f226cf8998fa314399b28d4573ceec3": {
+      "vertices": 94,
+      "triangles": 80
+    },
+    "cee45f447b4faf24484cc7ca92accc96": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "8f4056128d9b1f544aa8e3b87f264ee8": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "6f1d29dbb90b1e347892fbab1d9cd7ce": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "c95cadeef2ad36040a8f9a339b55b145": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "adf95b74cb9fdec45878f287867730c9": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "536c7af671d09954cbb4e1dbdaec5de3": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "ba2bd133122a907488bb8f0dec2917ce": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "3e99eda9c1dd1df42af563b15736658b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "e5eec5b32379e624fa8537bf42d416f6": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "e8ff45f93ed630c469d688d20c2dc06f": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "b3733c4bc302dd54994c429019273770": {
+      "vertices": 4,
+      "triangles": 2
+    },
+    "7609d33244d0d2249b4c22a7584d3fad": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "f0d0ab0de8a5e1046bd8b55e546beba6": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "add360a1a9845d84fa4d9eaf631eeba1": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "bc62425d4215aed4cba4c9111a1d9d72": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "3c3d7af668234364292a2eda9b876cb5": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "1e6470c0bd41fc24e8dc0f4921dd024d": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "9075cf3700021cc42b06dbfc5e57a348": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "8989b18618cbd2e49b0cc66f76c003af": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "9a5f62fc729c706429c1751f2f239ddc": {
+      "vertices": 513,
+      "triangles": 960
+    },
+    "2d72bf0d94cb63d47bc3a4c8994f1189": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "26fc04b632a688942bb582ab61f5e2cf": {
+      "vertices": 129,
+      "triangles": 224
+    },
+    "6f6b1de8bb89d7d49bc50a60611878c5": {
+      "vertices": 88,
+      "triangles": 80
+    },
+    "5b37f0f188fbd6d4f8144311ae7fe639": {
+      "vertices": 96,
+      "triangles": 52
+    },
+    "98239f1e9a3046e4ba7f1cd4425d4d73": {
+      "vertices": 96,
+      "triangles": 52
+    },
+    "4e6ec99cf0344af45af9a6250054fafa": {
+      "vertices": 5096,
+      "triangles": 2288
+    },
+    "be5fac61340b58f46be5806392817aaa": {
+      "vertices": 2760,
+      "triangles": 1272
+    },
+    "f061901c5358c984ab9a2123bc012a53": {
+      "vertices": 6788,
+      "triangles": 3080
+    },
+    "ff04ed1a8ce61024fbab77cc241d60f9": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "21cd344a9fa2c4544adc9d1acbce58e9": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "ae9ac59fb2a63824ca99fbecf44dbda2": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "b29ac881d586dee4d9943fda68a47b4d": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "5f2a0c55ebafd7c4786a6f1ad153c330": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "2a22322991f229146afc6ca472c99233": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "8a32b2c82f6494143b5bf4e804d13c44": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "eee7eca1fb2ce2440bf3f7b8e18a80f3": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "ec21fd62bff71634da54bc47ee672aab": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "e63dd7ea08a899548b90c55027a9f9c8": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "204b60c8a80ac264697353577fb0264f": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "65a760f5d90271f4fb8e51a1a575dc57": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "2c9dc5c24ed4abc48b1c3408580e5dee": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "731b999d7c2743546972c3382a497931": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "6f397565db91006488687c29b831d089": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "e0f8a7c2ef431ae4c9b533a93bbfc640": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "c641f7c1083bef7479219b6ba31b701f": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "cf757092bcff55142adba80e9af94a22": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "338d9e5e6c187154989c6ad006169fe8": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "89ffcc3d623207544b93e92ea1a3ec66": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "3a82143953024f04481c5d723015a9f3": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "09d5ae87ea2fde04fa8eb91d45af47ce": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "d92fad5d83b8355449e7b09ff4748a75": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "acdb08619f7697e44969e1281e9e7cde": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "08e049171a127b14dac1d7ba3784e9e8": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "899b1dbeb9310a74491d283e80199a9e": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "ca54b5757b58ea24493d7ae851577bd2": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "83bd97a42c1d82c4fb7260a308ddc417": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "2449b8628eb8b1a47aa7011cc2e08d48": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "c03a720e3b7e5cb48ba71cddde2db6c9": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "a7e6892181b20ad4985afbfe9136f093": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "538f75c110f87574ea58002720c5ed61": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "725e1ca033b748441aeac8919b7a677d": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "38a2ca0fe93c26c43a96f58f33fc93f2": {
+      "vertices": 176,
+      "triangles": 88
+    },
+    "3650a35c882d0d144985db75471534b1": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "b7cda568a52a0a54b81e61094ce803e0": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "b783338d33903a449841f7d27a21933c": {
+      "vertices": 662,
+      "triangles": 400
+    },
+    "ab376da971c3a6143a168ff5468996fc": {
+      "vertices": 414,
+      "triangles": 296
+    },
+    "cfa0a83ff2f28b94aad59add9edaaf4c": {
+      "vertices": 558,
+      "triangles": 440
+    },
+    "6b95ae7eadb7439429d984eac8efdf8e": {
+      "vertices": 2879,
+      "triangles": 2634
+    },
+    "a814aedf67c6b8f488fd6ccd00f3644e": {
+      "vertices": 6830,
+      "triangles": 8300
+    },
+    "88242940e93a59244bd0829644ef3909": {
+      "vertices": 408,
+      "triangles": 294
+    },
+    "42743abd27adb7049b001a97c0d7cb31": {
+      "vertices": 552,
+      "triangles": 438
+    },
+    "9d1d458408ff5cb439acc035b3a90992": {
+      "vertices": 396,
+      "triangles": 278
+    },
+    "74f98220fb23b2e49b0407804dccccd0": {
+      "vertices": 540,
+      "triangles": 422
+    },
+    "e6ceb82e4fd19524ba8fb14cf2873363": {
+      "vertices": 612,
+      "triangles": 568
+    },
+    "8b604bd0d93fdd24597b1e5343d2a7ab": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "f7d2f8ca1f5ea894fbc0068b182a75ae": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "3ca7af877d769f04d9d817a488310990": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "f17467bb502e74e44813e01fc6f01784": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "83b4807123278d34eaba0e75d87052e9": {
+      "vertices": 431,
+      "triangles": 376
+    },
+    "4b5c090ad306f4d4ab496ee5f8598881": {
+      "vertices": 342,
+      "triangles": 376
+    },
+    "54dbdfc2d6f74a64c9b9a2882da55918": {
+      "vertices": 6675,
+      "triangles": 8268
+    },
+    "e4915ccb110df134e984b08ed03c145c": {
+      "vertices": 6715,
+      "triangles": 8268
+    },
+    "22f66f00bbca51042b0a5a38382893d1": {
+      "vertices": 5098,
+      "triangles": 6336
+    },
+    "2d50f137f3a4ecd4394fbc6320a638df": {
+      "vertices": 5084,
+      "triangles": 6336
+    },
+    "ff08941c0cf40844db24602d5a578136": {
+      "vertices": 5084,
+      "triangles": 6336
+    },
+    "f6d553eb0bb4a3f4c83f9c5fdc5af779": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "6e5f30e3a6a55044aaa6ed4c25fe46e8": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "267292d8755b7634688fa04b2a6f979e": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "3817d0902e422644683a6e41160b183d": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "7c62fa6584e0e2044bd2b05811d908ba": {
+      "vertices": 2967,
+      "triangles": 2682
+    },
+    "af53f88f7d6228c4bb97e9567eb49c76": {
+      "vertices": 7811,
+      "triangles": 8268
+    },
+    "a3cbf27e9ee16ca43b0305faf316a112": {
+      "vertices": 7764,
+      "triangles": 8268
+    },
+    "5dfddd37a8eebff458f8713811881187": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "0b26381856a901f4e9be687e912f2c6f": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "5ede3a3f78861d747bd4f3be567c1577": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "a44989ebacf9c4749a4e34e2aa3565ad": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "b92285ba0c7bd7645bd4b0a951e63592": {
+      "vertices": 808,
+      "triangles": 760
+    },
+    "05ac89f27355d034f86d35ee2618a886": {
+      "vertices": 792,
+      "triangles": 760
+    },
+    "802dfb9a4af5cf341ad791b4b712f268": {
+      "vertices": 828,
+      "triangles": 960
+    },
+    "6c151ddfa17fac4439461836129166a8": {
+      "vertices": 320,
+      "triangles": 128
+    },
+    "d69776f9c30cb0540a69d9badaa6c6bd": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "66f79b94c2ddd4542913e7661c4bb0c7": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "122e6b34580310542b0f2952191baefb": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "7015bc8acd8dc9e418414bd399308034": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "13b9ad97e2e11c44fa1f6c9da0e049c5": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "9e94d3d93c780b54fb8f109bb60974fa": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "af160e474ae987b4a8d7d9d7a9111efc": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "de674f0837e36da459fbd9a14cd0e9d1": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "1999cb66393292a478ff5cf0fe274c38": {
+      "vertices": 16,
+      "triangles": 8
+    },
+    "b1e900011236a614aac1981ed1a9cd03": {
+      "vertices": 364,
+      "triangles": 384
+    },
+    "2325806bb55257b4e94c80b167817da5": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "098afd9485298de448c1a5b943134fb6": {
+      "vertices": 30,
+      "triangles": 16
+    },
+    "31ef122e334fabb45a35bf13245607dc": {
+      "vertices": 202,
+      "triangles": 192
+    },
+    "2c7ab74a84381d24f8a1f25b64c818cc": {
+      "vertices": 495,
+      "triangles": 480
+    },
+    "8da6279e00b363147b7928f3dde256f2": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "139dd2c1ce95025459d9ee8359179f15": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "363df2728aece9049935b1e23d8120d2": {
+      "vertices": 4,
+      "triangles": 2
+    },
+    "b6792dd1a56ec8e4f92349487fec9bf7": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "f802d623c091a3a42bacdbbe5c49935c": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "f68f4f75a7e16124cb1ee8792e1efa97": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "0182e76f5f517514ea8759d150440a2c": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "f6128f564cb43e241b31dc586e9d577a": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "bd01283328bcca94f99b32483d839e33": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "f66bf2018cb74924795ed7313cc8c1d5": {
+      "vertices": 926,
+      "triangles": 768
+    },
+    "6e98e5317b692c046833c3f2fed37e42": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "108fb98a5e33be747881da6ca26270d4": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "ef281ad558b6f1141bcf9e78cd144813": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "fd7ab8e0d5a90af4bae53fb57a45b09b": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "fb5bc047040941142bf999e568a43966": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "760cd67b9b8255c409fa93da038d1755": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "7d53205ebc7a3f640a5db3ff541eaf4c": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "1d462c6d5e346f443ab9f1a0087622ad": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "e6ef5b0d2dbb7bd40a67ab1db23bd265": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "7e2baa82d5f35b346a001d7a008370af": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "19c7aec49fb929444a5adcc9979d5ceb": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "a4b9a9b68051ae442b82db43f27c08e5": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "0b7ffedcb4c717a49bed736dbe8f220e": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "d118bd9a1db5f2541b149628cad948e3": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "c8f73a2391ac99f44abdd21b01f80800": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "1323c85b61d1abc4ea37988111a7a918": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "f4361d858b4c6c849840c8858993bc6e": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "eafb5068296f8544583c924b9722ed8b": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "60cb600d71611614ab87549c5a479be5": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "60cecd1e201d10843ac4d8603f8b2de5": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "4414cbf4360247e48bdc032d0c9d72d5": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "f1fb8220fb0558448b4a07b3cb71b43c": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "46ddcb943b97a8945a14f251f3e5d036": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "11d864325c838b64ab426060b32b1c6b": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "9fb35f0d3ac9e9249913c832a7edc4f1": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "a317c935d6e836743a71033922ffb3d1": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "a1817bded9e95fa4fb0dd7eb63b9d3bb": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "2e76ac2b94cba7c4ca7d5f2200c16c37": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "6d55595eafcfd1c4d8ebac1d20a83a40": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "76488b47bc505754b8e9d624c6461447": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "da20162fb40ddaa4d834d009ea7aa880": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "17b2e936f2d146043a12bb8dd08c2c70": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "89e52f507aa707941b798734c932c52d": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "07c53c6fc08efff4ebcc9fe9378f7869": {
+      "vertices": 240,
+      "triangles": 288
+    },
+    "a13be0d57bba65d46867c57b5aee77ff": {
+      "vertices": 240,
+      "triangles": 12
+    },
+    "6a0974549343d934b936329605a0efc6": {
+      "vertices": 336,
+      "triangles": 76
+    },
+    "e2f1ca734d6aeaa49ba6036b98071e96": {
+      "vertices": 408,
+      "triangles": 136
+    },
+    "7ebc7e280ea47154e816020b23fa6fae": {
+      "vertices": 156,
+      "triangles": 51
+    },
+    "f7e3c776966957f4da2c6cf4effea9d9": {
+      "vertices": 237,
+      "triangles": 54
+    },
+    "bb6e97bd2a65ce142a553a7592e6d879": {
+      "vertices": 414,
+      "triangles": 138
+    },
+    "4999b51c677b94b488f426ffcfbd6f2f": {
+      "vertices": 228,
+      "triangles": 75
+    },
+    "b315fa9090b35ea46a3e5c50126d3190": {
+      "vertices": 5766,
+      "triangles": 1854
+    },
+    "1c76255f49e0ff3489ff6bd834860c27": {
+      "vertices": 390,
+      "triangles": 129
+    },
+    "360f18bbe6217c044a548d2e4933fca5": {
+      "vertices": 84,
+      "triangles": 28
+    },
+    "22ab4b9d718cb7447928f8ab97334474": {
+      "vertices": 42,
+      "triangles": 14
+    },
+    "8f468ed89f60e3141b25aaa14d16019a": {
+      "vertices": 519,
+      "triangles": 93
+    },
+    "8e1155bc492d4794ca56b6f95b1ba74f": {
+      "vertices": 45,
+      "triangles": 15
+    },
+    "2231e1277b1f382429720f7d2c216b01": {
+      "vertices": 378,
+      "triangles": 126
+    },
+    "1e2b8b7fff6855742bab0d4066c9783c": {
+      "vertices": 84,
+      "triangles": 28
+    },
+    "24d1499e9f780e046b0535562dea2abf": {
+      "vertices": 48,
+      "triangles": 16
+    },
+    "3d134280989d00548816c933bdeb918b": {
+      "vertices": 519,
+      "triangles": 93
+    },
+    "47bc30b1b29259a4393994d594606bae": {
+      "vertices": 39,
+      "triangles": 13
+    },
+    "24d9080296b7eeb41aae5f084720560d": {
+      "vertices": 171,
+      "triangles": 57
+    },
+    "7cdfb9305e2c328448869b2647f90ec7": {
+      "vertices": 96,
+      "triangles": 24
+    },
+    "63972b8859396d5458097edd271efce9": {
+      "vertices": 120,
+      "triangles": 12
+    },
+    "4f9eefa26f81661489b89edf199de8f5": {
+      "vertices": 120,
+      "triangles": 12
+    },
+    "aeb33c30b934a0b4395e3eb24a6a0665": {
+      "vertices": 4798,
+      "triangles": 24
+    },
+    "500ca293583fb4642a5a60b3f9dffd87": {
+      "vertices": 4798,
+      "triangles": 24
+    },
+    "609eab85e7959d1488be51b3f0eb093d": {
+      "vertices": 4798,
+      "triangles": 24
+    },
+    "5c09954996f0ae640ab9645c14b8cc7f": {
+      "vertices": 32196,
+      "triangles": 10612
+    },
+    "90a8aa9017dabf14380cc3b9a5b5ace5": {
+      "vertices": 20868,
+      "triangles": 6836
+    },
+    "6abf30780dc63494bb40d949e4d7d684": {
+      "vertices": 12624,
+      "triangles": 4088
+    },
+    "0fa65dfd91d092940bbdc555ba752d87": {
+      "vertices": 5639,
+      "triangles": 8192
+    },
+    "e7461467cdf5fa74389d208c2e0d9711": {
+      "vertices": 1307,
+      "triangles": 2048
+    },
+    "9c4d826c3ebdba34c979acc35b99b600": {
+      "vertices": 340,
+      "triangles": 512
+    },
+    "16477c5b4e93c974db2029f2054cde08": {
+      "vertices": 60252,
+      "triangles": 10182
+    },
+    "6a6f2ebf2c9308e459f63dde13e64e0e": {
+      "vertices": 2560,
+      "triangles": 4096
+    },
+    "b78c847a7a1370c42a2372686c1e1682": {
+      "vertices": 25776,
+      "triangles": 4388
+    },
+    "1f195ed51d27b9147a49461f966a3ac4": {
+      "vertices": 1280,
+      "triangles": 1920
+    },
+    "a3c2bb8d2812f4d439fdea9dd648f933": {
+      "vertices": 12564,
+      "triangles": 2156
+    },
+    "983cca5f28acc9c48892b826f6982ece": {
+      "vertices": 576,
+      "triangles": 768
+    },
+    "7b8ab1947ddea7f4c8f592a50d9a7794": {
+      "vertices": 2812,
+      "triangles": 3968
+    },
+    "f65ed4a7f3e02834aac142f1dc9668b8": {
+      "vertices": 1466,
+      "triangles": 2040
+    },
+    "471cf90c7e01194459a165f00c7aab1f": {
+      "vertices": 917,
+      "triangles": 1208
+    },
+    "093e347523cb7594daf6424a402f465b": {
+      "vertices": 558,
+      "triangles": 440
+    },
+    "d587f89c656d53742999f83ecf0576a9": {
+      "vertices": 414,
+      "triangles": 296
+    },
+    "3e4180d7574bfef488cad40e0976e8c4": {
+      "vertices": 6830,
+      "triangles": 8300
+    },
+    "7851fbb5a3d929441b2d4877dda96485": {
+      "vertices": 2879,
+      "triangles": 2634
+    },
+    "d42d40b8a31fced41a4fcd519972809d": {
+      "vertices": 552,
+      "triangles": 438
+    },
+    "65c89df54a320b24385ef5be142b2118": {
+      "vertices": 408,
+      "triangles": 294
+    },
+    "4fd72e5313379fd49bdcded86d8091d9": {
+      "vertices": 540,
+      "triangles": 422
+    },
+    "f595ea6d5fba280479f8a01bf1226a68": {
+      "vertices": 396,
+      "triangles": 278
+    },
+    "f350a7394ce86d447ad9b17e86c8da43": {
+      "vertices": 612,
+      "triangles": 568
+    },
+    "4add5072ff8baca44926d3a330959bec": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "95a2522b0ea4fac4b93a1ae80acebc20": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "6d3b229ab2e6e334c8a8ec95f382d0f9": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "95935eb2331bdea45a8c37bd613e29c5": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "e2f51bf3e072917479edc103d51ebbcd": {
+      "vertices": 431,
+      "triangles": 376
+    },
+    "cb105ea1dd8b2714989fca0cd6b03c20": {
+      "vertices": 431,
+      "triangles": 376
+    },
+    "7a6433dec71f443409a5c178ee5cc6ac": {
+      "vertices": 6675,
+      "triangles": 8268
+    },
+    "8478b36cd825ffc449ed17f55958e8d1": {
+      "vertices": 6715,
+      "triangles": 8268
+    },
+    "9dda9e1916623204ebf301a73c8304c9": {
+      "vertices": 5098,
+      "triangles": 6336
+    },
+    "aeb854fdddd20c448a868e959ffaec7f": {
+      "vertices": 5084,
+      "triangles": 6336
+    },
+    "9d65fda58c770a14bbc708e423099683": {
+      "vertices": 5084,
+      "triangles": 6336
+    },
+    "619710e6781061f45933f51ba0a64c58": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "48116236ffdbe78459e38c34b0da832d": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "74f033dee7f6f054fa2c54be74e3fb2c": {
+      "vertices": 542,
+      "triangles": 422
+    },
+    "2162c19dcf2638a40b16f4af8403d1ec": {
+      "vertices": 398,
+      "triangles": 278
+    },
+    "24e6cb0c2dcfc64499ba9bbdf6a47448": {
+      "vertices": 7811,
+      "triangles": 8268
+    },
+    "044eaa4f9c2f3584da9e54d9da4a495a": {
+      "vertices": 2967,
+      "triangles": 2682
+    },
+    "dd5290dc487d3da499d4b16c81f95ec6": {
+      "vertices": 7764,
+      "triangles": 8268
+    },
+    "df4103e09e521b8439c488c904f6a9c6": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "cadac162595ed4c4a8f054b0e6ae6749": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "9720e722ce3d0e643805ab7c1d111b45": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "e4b3961d431562b4ea938e5012de14be": {
+      "vertices": 599,
+      "triangles": 568
+    },
+    "f47b68c7609cf1a448dcc8b0aaf31292": {
+      "vertices": 808,
+      "triangles": 760
+    },
+    "3b544c397647c944284edf6ae4c1b608": {
+      "vertices": 792,
+      "triangles": 760
+    },
+    "869da68c911ce1545a15ed3c67147165": {
+      "vertices": 828,
+      "triangles": 960
+    },
+    "74dd4f0c48a8b7b4eb17ea1bda65f2c7": {
+      "vertices": 320,
+      "triangles": 128
+    },
+    "32e63ed4237f3434eb5aad18a771df75": {
+      "vertices": 580,
+      "triangles": 568
+    },
+    "bf9a4fff048d24d498dbbe1dd2357028": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "cc684481b485b3a44ad89af8632e1b6a": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "6bb4a642f7bb4e048b119e22dc58ecd6": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "6bd9260ba1f70e0438456ca7796966fb": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "cc0c869a9f8a1a648aa52ec2fc94fbd9": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "b5b3503c237814940bac67c347b863e8": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "3f89dd23569a5e1469b9d27e7c6e5102": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "e79b6937d78cf39478d6fa798f11d2fc": {
+      "vertices": 72,
+      "triangles": 40
+    },
+    "c005bc2353773c546aa514283fc08343": {
+      "vertices": 364,
+      "triangles": 384
+    },
+    "4de285447e3a56b4093291435d611058": {
+      "vertices": 50,
+      "triangles": 48
+    },
+    "8b7384d5a72dc814c851fc15187850d5": {
+      "vertices": 30,
+      "triangles": 16
+    },
+    "6f2c25ce01e814d46b593416718168b7": {
+      "vertices": 202,
+      "triangles": 192
+    },
+    "49c2600f3a37d6643bae7c5c1a6e36c1": {
+      "vertices": 495,
+      "triangles": 480
+    },
+    "93de03f624ef79b4a9aa67cb62287803": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "76d1fd74669a3e94982b575b81c08e31": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "93082f3eccab88447ac8293cca9a720e": {
+      "vertices": 514,
+      "triangles": 480
+    },
+    "dff8ee1d1330b7d4993edc2e708974b6": {
+      "vertices": 926,
+      "triangles": 768
+    },
+    "6da33a6d9a083ea4d9c976cb4392c31a": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "3d333b42c4236b848a48775a73997866": {
+      "vertices": 4527,
+      "triangles": 3752
+    },
+    "ef0ecddd51b3bb54fb5aa06727a97116": {
+      "vertices": 6291,
+      "triangles": 4984
+    },
+    "4912eff410e33c14e8618ed808b6beea": {
+      "vertices": 1042,
+      "triangles": 728
+    },
+    "58ec3415c10984a4daef43ca64b21f1a": {
+      "vertices": 52,
+      "triangles": 48
+    },
+    "bc8fd0dc60f887d4cac2d6ef473acd0c": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "0c749be91fe22964ca7ff5562aa1b476": {
+      "vertices": 1042,
+      "triangles": 728
+    },
+    "8186e3d0e0c7aff4594087aa59030418": {
+      "vertices": 1042,
+      "triangles": 728
+    },
+    "f48288b1503d59549a9aa9f967b9ca7c": {
+      "vertices": 818,
+      "triangles": 450
+    },
+    "1cf0126fa7d00424094529e836ca6e8d": {
+      "vertices": 818,
+      "triangles": 450
+    },
+    "288f64a9c65894541bd21a19c1baddfe": {
+      "vertices": 818,
+      "triangles": 450
+    },
+    "501cec47c99888543ad1aaba31e44c84": {
+      "vertices": 288,
+      "triangles": 144
+    },
+    "2a1f7715d03205c46ba19e3d8d56e59a": {
+      "vertices": 24,
+      "triangles": 22
+    },
+    "db7d225182262924ab6c79da0ce63e7b": {
+      "vertices": 794,
+      "triangles": 544
+    },
+    "02c9238cd493aaa49a02de87566eb356": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "a20051fe1ebe1724e962d40175095b99": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "a714c487a4c7a4c47ae4caa94dbf2616": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "b2bd2ef41eb3e3841b6c192d882f7243": {
+      "vertices": 794,
+      "triangles": 544
+    },
+    "3900393e32f86844c98b1797d34516f0": {
+      "vertices": 794,
+      "triangles": 544
+    },
+    "da69049388efde24184dee7760bb11e5": {
+      "vertices": 784,
+      "triangles": 544
+    },
+    "bc727a45f8ad062438b56e34ab3657c1": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "f3334a579472f1d41b1ee9477ecd0353": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "6abe7e7450c8d9a49b4599437b3f63ea": {
+      "vertices": 64,
+      "triangles": 60
+    },
+    "e2ecdac48dee7684cbdf56a86864cd0a": {
+      "vertices": 784,
+      "triangles": 544
+    },
+    "7f783946e85fcd144889e6202cbcbffc": {
+      "vertices": 784,
+      "triangles": 544
+    },
+    "0006132a0c5c19849947b328aa45cec3": {
+      "vertices": 618,
+      "triangles": 404
+    },
+    "48ffbbc5a770ddb46978669e0c64214e": {
+      "vertices": 614,
+      "triangles": 404
+    },
+    "002fc547c5412574c883b72f6ab3133e": {
+      "vertices": 614,
+      "triangles": 404
+    },
+    "1c7a44ae9b3e4d046ace0bf917dc543f": {
+      "vertices": 468,
+      "triangles": 264
+    },
+    "0d57c725c08b10940a757c07145f40f3": {
+      "vertices": 468,
+      "triangles": 264
+    },
+    "bbf6c40a3194bfb4c8250a0adda37304": {
+      "vertices": 468,
+      "triangles": 264
+    },
+    "8e4860f0571595141932033d160a0392": {
+      "vertices": 466,
+      "triangles": 264
+    },
+    "c67e01f685d70a64bb71efe256cbda82": {
+      "vertices": 466,
+      "triangles": 264
+    },
+    "7fde19377bbd4134e97a26a9996b9f15": {
+      "vertices": 466,
+      "triangles": 264
+    },
+    "75d5a4558a7bb644ab7185bcf5ef466a": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "bef50a39241edfc46b269afab8fea7ac": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "a075b6ad388a75c438f1b6273a6cc8ba": {
+      "vertices": 3957,
+      "triangles": 3604
+    },
+    "5b9dcb982fee00842a199dfef2a67616": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "e1dcd0dcd78354845af5c5116b27d932": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "6d3e8fefbbe13034ea45e6bc4ee5c970": {
+      "vertices": 3957,
+      "triangles": 3604
+    },
+    "907fd5129e336834581def576a984359": {
+      "vertices": 13443,
+      "triangles": 12546
+    },
+    "8326d6acecc291240b94c781ebced275": {
+      "vertices": 2142,
+      "triangles": 1250
+    },
+    "1decbd40a7a12e645b39e7a4838707f4": {
+      "vertices": 23552,
+      "triangles": 22160
+    },
+    "ad4b9e139a8d8d0448c19fb4d960aab1": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "600c338658c28c547bb8a3e41ba30e1b": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "9474cb8b5f077f34c95ad679ee3037b3": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "8201feaae8dd52c48a9306a0d4869250": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "bb8047b8ed9c889448801660b00353d8": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "5858af2f530e30042bbded6d6d311ec8": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "aafccb042e9e1c64e8d7e8296c6bff7d": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "d5b1cbd98b7dc764e872dcc3fc92796f": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "2cc1b084525cb294f9959526572281cb": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "4ce726d61a7af5746b7d62774b2a402b": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "bda482b584e2dc4488762b49a2fc9c88": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "8bb6c574fdd55bd4caef0428a41dfebc": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "24b1b6b01c940c248bbb024cf548f1d1": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "b5638ac5c6e78704081f49ec9f23faa0": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "3f7acae56f0b7d640b24c8e741fcbcea": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "98646dba330b2934a97e39537609f59f": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "fe38926749a4c7b49920563f527ab928": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "39b92e910b7b3624e8dabe608f02d6e3": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "aa90869de06c1da4a993889d182646fb": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "6508fe1bdaeb06b45983260efab8364f": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "41d70c4ec80233c448c6825f626e206a": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "bb212c5807b06484d9130fb5c454b34a": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "9e006b184e189674da354d2c3bf04633": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "a85fb2687ae8b7242b28867a862feceb": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "82e4abfaeea5a2949809df3a5e675500": {
+      "vertices": 680,
+      "triangles": 400
+    },
+    "53c227a86eff61a468fcc8b0816bb971": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "07badbd573ab5b8468a5e01d3c0b5a2f": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "e1cc73ec1001aa84f93cbd98806d5e2b": {
+      "vertices": 3957,
+      "triangles": 3604
+    },
+    "b520bb004f19e89438f5c192950c2eb2": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "78ba986033d0ebd4cb7e1188500baed8": {
+      "vertices": 2094,
+      "triangles": 1876
+    },
+    "eed448e0b874c004f9245d406ea986cb": {
+      "vertices": 3957,
+      "triangles": 3604
+    },
+    "4c7ee9ca9424bd2448790336e2291bfb": {
+      "vertices": 13442,
+      "triangles": 12546
+    },
+    "565cf39317b1bea40b959e304e4e785d": {
+      "vertices": 2142,
+      "triangles": 1250
+    },
+    "5cd8dd2515ba7644c9370198caa46efa": {
+      "vertices": 23552,
+      "triangles": 22160
+    },
+    "afd97ce3834297d4caa65f9f3171c162": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "f2aaefd88c15e5a4080de497a2da56dc": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "f404883e0eed5814ab0da973c63b32b2": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "3deaefddacda1d74193902754c40d341": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "a1231cab2a46e3849a96ca4919727b3f": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "124ba5b8bb33e7f4a9bcfa6802fdd757": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "a08b248fb433440428020982e087dcc5": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "92b80078d18e3c94e9fa50191b41e4e2": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "0d4f6c5419991614c9f8bce4b7dbe9bc": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "e3b11052581308d4faed94c05d7067cf": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "cba7e62d842dd534881cb2adc359d131": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "5c12977498138bd40b7f1f2cd3f1e3e2": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "34965ebd988dc244bad0e1965ff4410a": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "6a972ba7bfc01274480451803371c636": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "b782178355f877841883ad33f4abe7e8": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "592e30521de926746be1e2c6c3d73e8c": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "8222278dbf1f28e429a7b0b79988c034": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "cfe2bf91259713b469fda89cd6a53ca6": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "b21d8bd0ea2b3ba4c81db0bdb903035b": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "f8e6c886ab39d2f40ac520f301c613c5": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "e4b0929c606674347ac7d89da8cdcb75": {
+      "vertices": 148,
+      "triangles": 64
+    },
+    "2f2bdcee513bb5c4a888c68761025926": {
+      "vertices": 136,
+      "triangles": 68
+    },
+    "047b45dcc838cb64ea6c8092c30be119": {
+      "vertices": 672,
+      "triangles": 328
+    },
+    "03828267e2fb3f34e9e2b01edc78034b": {
+      "vertices": 172,
+      "triangles": 76
+    },
+    "0c923eff9fab59b4c927057e8916efa9": {
+      "vertices": 680,
+      "triangles": 400
+    },
+    "e440dc6d7758b6e4dbf1ec6e4da57756": {
+      "vertices": 192,
+      "triangles": 192
+    },
+    "3682b7773d251994691faaeb2acce9a3": {
+      "vertices": 192,
+      "triangles": 192
+    },
+    "2c473cf10819b014992986fcbb826dfb": {
+      "vertices": 96,
+      "triangles": 96
+    },
+    "b9104115fb1889140947fea9dc965ddb": {
+      "vertices": 96,
+      "triangles": 96
+    },
+    "4ef33874efc2f23489040f10e3ab7b25": {
+      "vertices": 96,
+      "triangles": 96
+    },
+    "ef546ea459346b746804c2acc0cbcd9f": {
+      "vertices": 96,
+      "triangles": 96
+    },
+    "9958b44f37eb5724b9c8932907a75e15": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "84dd6fe89814aac4baa78e7e017963d5": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "352589425338a9b47a4ac8dcb3e39aaa": {
+      "vertices": 48,
+      "triangles": 24
+    },
+    "6ae1ded8dbe0e5140bada93e5bac398d": {
+      "vertices": 12961,
+      "triangles": 7752
+    },
+    "020101e4e35e62e48a198c74617df58a": {
+      "vertices": 10170,
+      "triangles": 12
+    },
+    "3a7ab4c3dc9584d46a267a6173ad39be": {
+      "vertices": 12481,
+      "triangles": 7336
+    },
+    "3b3e8ef945afb9b4fa50f4788ba4c223": {
+      "vertices": 9948,
+      "triangles": 12
+    },
+    "60d7069faddeb954f99e681044f06f2c": {
+      "vertices": 14877,
+      "triangles": 10932
+    },
+    "253a2913e1dd7cf4f8641b1156e4f75e": {
+      "vertices": 11946,
+      "triangles": 12
+    },
+    "7e7d69f47b1ecdd449a1721bc56df61d": {
+      "vertices": 148,
+      "triangles": 78
+    },
+    "87709215f6323a343a427c17cb180888": {
+      "vertices": 68,
+      "triangles": 32
+    },
+    "2fa2f4742115fb84c9fa7ccaad43c05d": {
+      "vertices": 274,
+      "triangles": 208
+    },
+    "0b25c9b1df5b512419ed281bd9130bd1": {
+      "vertices": 700,
+      "triangles": 386
+    },
+    "0a77708a6f35c2c49a83e2dea93ad17a": {
+      "vertices": 387,
+      "triangles": 162
+    },
+    "5a3495b6b61749240bbdefbc9de2e1cf": {
+      "vertices": 1246,
+      "triangles": 1016
+    },
+    "a503e3fbcc7855a4aa464d96702cfef6": {
+      "vertices": 1746,
+      "triangles": 1250
+    },
+    "03b2abe6f1c441a4b876af9b16ff3238": {
+      "vertices": 368,
+      "triangles": 4
+    },
+    "8886b7b72d9c9cf4795a8e2f76d3af26": {
+      "vertices": 1537,
+      "triangles": 1128
+    },
+    "5a325c74b663ee0439ca9070d4488629": {
+      "vertices": 172,
+      "triangles": 2
+    },
+    "024c9e6fca6c9e74fad498c42111e72a": {
+      "vertices": 2200,
+      "triangles": 1596
+    },
+    "084beab0edc73a246b8de13c07392d8c": {
+      "vertices": 792,
+      "triangles": 12
+    },
+    "adfe2f81a5e8dca4ba5d47373739537b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "cfc9cda2e1b85f043be7ba2f28694057": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "c2b20cc6b4a04854c8a8fc5586476641": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "cadac07c6afb24d4cac9b630fa08717f": {
+      "vertices": 96,
+      "triangles": 80
+    },
+    "aabd2bf317d9d804b8b5897229be773a": {
+      "vertices": 2166,
+      "triangles": 693
+    },
+    "db035f34255ab854d8fc168e1b8bacb0": {
+      "vertices": 2172,
+      "triangles": 696
+    },
+    "ac0eafb78c389844bb6f34da9de49967": {
+      "vertices": 2910,
+      "triangles": 926
+    },
+    "05829d709b054c14182f2ac62bc75056": {
+      "vertices": 108,
+      "triangles": 36
+    },
+    "cf9be8906cf21a347b854cfaf2ee1281": {
+      "vertices": 12,
+      "triangles": 4
+    },
+    "80bd7707b93770b4c81f1ff56920a16c": {
+      "vertices": 12,
+      "triangles": 4
+    },
+    "c80cc5cc6cf9578448fcf7ad03e6cc8a": {
+      "vertices": 24,
+      "triangles": 8
+    },
+    "b8981d3eec929df478b39cb5003ebb39": {
+      "vertices": 72,
+      "triangles": 24
+    },
+    "1644a844c85ecc44fbf3471d2c3f3c5c": {
+      "vertices": 114,
+      "triangles": 38
+    },
+    "135bf27ac1d2e0542840a263fc436880": {
+      "vertices": 138,
+      "triangles": 46
+    },
+    "2bcffbb84c9a6b546a90981d22c5f67f": {
+      "vertices": 30,
+      "triangles": 10
+    },
+    "457be5f233bfb0243a7143d83b7be921": {
+      "vertices": 5,
+      "triangles": 3
+    },
+    "93be1626fe1dae34e8229b244afd898b": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "a7c32803e9fe28a4ea87d73ed500fe43": {
+      "vertices": 40,
+      "triangles": 20
+    },
+    "866d0541c5d9b0b499fe304b73293b7b": {
+      "vertices": 20,
+      "triangles": 10
+    },
+    "3191213690f585f45815c8bd0ccd42fe": {
+      "vertices": 98,
+      "triangles": 96
+    },
+    "b2fe43235656d4f4eb136f47527c2ca9": {
+      "vertices": 4,
+      "triangles": 2
+    },
+    "4b827c06342815e43b9f80d99ffe8f12": {
+      "vertices": 3072,
+      "triangles": 1536
+    },
+    "8bf02bafa22bab04eb8441662eae5fc0": {
+      "vertices": 1612,
+      "triangles": 1400
+    },
+    "1513e4e0d4ad3ef4e8793be6f0e72794": {
+      "vertices": 828,
+      "triangles": 680
+    },
+    "e4543baaab342fa4192b09066fce053f": {
+      "vertices": 508,
+      "triangles": 408
+    },
+    "42cadee1d75f9ce4b812b299fe6a4e5a": {
+      "vertices": 3890,
+      "triangles": 4216
+    },
+    "d20e10c50083cc94f928b7b181339795": {
+      "vertices": 1648,
+      "triangles": 1582
+    },
+    "0f572903f46572a4c9b6b79c69dbaea2": {
+      "vertices": 2015,
+      "triangles": 2072
+    },
+    "eb55cbd0a8257ec4eaa6b10f6ab191f9": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "13405f151fc1e3e4994e927743673685": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "8e1edfd7f976079448517ad712575017": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "2fb956a59d094b141a209828d21fa791": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "f589ae6a9cb82304e91f8e95df6523e5": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "165d4e7b44887374daea7070e0da1834": {
+      "vertices": 198,
+      "triangles": 128
+    },
+    "22ac59a349784834abaaad59e799254c": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "0b9dff68eae3ecd4c8f934aa98f6b350": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "c6866c219aba39243babbb5bac647668": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "2f84c8293ff8bc74995b9e6132ffb86d": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "0d25c57e9cc23ff4dbcbd2b77f117a58": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "81280307860545243a751e714322d92c": {
+      "vertices": 668,
+      "triangles": 240
+    },
+    "186f9844569e21642915c612f0d54199": {
+      "vertices": 144,
+      "triangles": 80
+    },
+    "32a0058de8967a7479e73950842de5b9": {
+      "vertices": 144,
+      "triangles": 80
+    },
+    "23d63e953e11b914fa249ab13d0b2ffa": {
+      "vertices": 144,
+      "triangles": 80
+    },
+    "5b110c3bc9f2ef3408b67180c1bb4715": {
+      "vertices": 144,
+      "triangles": 80
+    },
+    "6363f8f0655e8944a8b47f71ab52e25f": {
+      "vertices": 144,
+      "triangles": 80
+    },
+    "cd2f0b2d898cbf847a98da07ae6a50e2": {
+      "vertices": 144,
+      "triangles": 80
+    }
+  },
+  "material_count": 56,
+  "axes": "metres X right Y forward Z up",
+  "native_source": "Wardale 5AT 1.2"
+}

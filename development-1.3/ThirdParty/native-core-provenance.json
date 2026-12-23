@@ -1,0 +1,14 @@
+{
+  "source_editor": "Unity 2019.4.40f1 Editor/Data/CGIncludes",
+  "files": {
+    "UnityStandardInput.cginc": "e141e94e23a667fc85956662e228a6f744586715fef89c2bdf52f9e64980a974",
+    "UnityStandardCore.cginc": "a601e0673c3f8d909fb07daf024ca28909f4cabfe0826d2c3a0500f84a1dc38d"
+  },
+  "changes": [
+    "Always carry UVchannel2 xyz, retained original UV0/UV1",
+    "One independent interpolator in base and deferred only",
+    "Multiply existing Occlusion by private linear green factor in GI paths",
+    "Forward additive direct lighting and native HDR emission unmodified"
+  ],
+  "baseline_off_gate": "Required before acceptance"
+}

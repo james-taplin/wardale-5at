@@ -1,0 +1,17 @@
+{
+  "Id": "5AT_Artwork_Concept_Liveries_4K",
+  "DisplayName": "5AT Artwork Concept Liveries 4K",
+  "Version": "1.0",
+  "Author": "JimTaplin",
+  "ManagerVersion": "0.27.3",
+  "Requirements": [
+    "SkinManagerMod",
+    "DVCustomCarLoader",
+    "PROTO5AT-1.1"
+  ],
+  "LoadAfter": [
+    "SkinManagerMod",
+    "DVCustomCarLoader",
+    "PROTO5AT"
+  ]
+}

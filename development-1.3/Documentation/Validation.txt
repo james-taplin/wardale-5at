@@ -1,0 +1,52 @@
+WARDALE 5AT 1.2 SOURCE DISTRIBUTION
+Prepared 30 October 2026
+
+The source copy was built in Unity 2019.4.40f1 from its saved editable assets,
+with the portable runtime build script and installed CCL 3.1.11 references.
+The runtime DLL is byte-identical to release 1.2.
+
+The original 1.2 geometry baseline bundle used for comparison has SHA256
+ce05a5e7861fa44bda92aede2d23fc7268f8d301d8ab180be2c724b5af2b5bd8
+
+Native Unity comparison found zero position, normal or UV error across all
+978 MeshFilter instances in the first standalone source rebuild. Native
+sampling of the reverser animation at 201 times found zero position or
+rotation difference. All 55 audio source originals match native sample counts,
+channels and rates. Complete texture payloads/mips and runtime readability
+flags were compared against the released assets.
+
+The source graph retains all 2332 GameObjects, 1220 CCL behaviours, controls,
+colliders, simulation connections, two animation controllers, ten animation
+clips and both vehicle identities. Saving/export refreshes supported CCL
+renderer caches; the main MaterialSet cache now includes four additional
+existing renderer entries found by its normal validation. Internal asset IDs,
+some mesh filename spellings, animation compiler tables and shaders can differ
+on rebuild. The result is not claimed to be a byte-identical release bundle.
+
+Blender's current-model file contains 1829 normal-state scene objects and
+680 mesh datablocks, with native hierarchy, three LODs and UV attributes.
+The additional destruction/configuration data remains in Unity prefabs.
+Blender material previews do not reproduce the full DV shader/rendering path.
+
+The rebuilt bundle also passed the installed CCL custom-serialization import
+with a known malformed negative control. The Blender file reopened with all
+eight image resources packed; selected-mesh exchange preserved the independent
+three-coordinate AO UV channel.
+
+These are static source/build/import checks. The rebuilt source copy was not
+installed or driven in-game. Continuous motion, radio repaint persistence,
+weather, VR hardware, audio listening and performance acceptance still require
+normal game testing after modification. Existing source notices and the 1.2
+neutral-AO limitation on new tender details are retained.
+
+1.2 VR HANDBRAKE CORRECTION
+The four normal/destroyed handbrake control specs use CCL WheelProxy, matching
+the corrected Nexus 1.2 bundle. The native continuous wheel removes the old
+21-position lever detents and return spring. Original 340-degree travel, grip
+objects, feeder components and vehicle brake forces are retained. Native code
+checks cover the control/value contract; headset ergonomics require VR testing.
+
+Current corrected Nexus1.2 bundle SHA256
+f4eb576f9e27c3561028eb83181115a5eaf780412eb51c8b87c66afff980795e
+166 native handbrake contract checks and CCL custom import passed
+Updated source prefabs reopen and validate in Unity2019.4.40f1
