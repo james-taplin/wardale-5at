@@ -52,7 +52,7 @@ Shader "5AT/Matte Underframe Geometry AO"
             float rust=smoothstep(0.63,0.80,grain)*smoothstep(0.28,0.66,coarse)*_RustAmount;
             o.Albedo=lerp(_Color.rgb*(0.94+0.12*grain),_RustColor.rgb,rust);
             half3 data=tex2D(_GeometryAOMap,IN.geometryAO.xy).rgb;
-            half value=IN.geometryAO.z<1.5?data.g:(IN.geometryAO.z<2.5?data.r:data.b);
+            half value=IN.geometryAO.z<1.5?data.g:(IN.geometryAO.z<2.5?data.r:(IN.geometryAO.z<3.5?data.b:saturate(IN.geometryAO.x)));
             o.Occlusion=lerp(1,value,_GeometryAOStrength*step(.5,IN.geometryAO.z));
             o.Metallic=_Metallic;o.Smoothness=_Glossiness;o.Alpha=1;
         }

@@ -1,10 +1,11 @@
 #ifndef UNITY_STANDARD_CORE_INCLUDED
 #define UNITY_STANDARD_CORE_INCLUDED
 sampler2D _GeometryAOMap; half _GeometryAOStrength;
+// coord.z picks where the shading comes from: 0 none, 1-3 a channel of the baked map, 4 the vertex itself (coord.x).
 half GeometryOcclusion(float3 coord)
 {
     half3 data=tex2D(_GeometryAOMap,coord.xy).rgb;
-    half value=coord.z<1.5?data.g:(coord.z<2.5?data.r:data.b);
+    half value=coord.z<1.5?data.g:(coord.z<2.5?data.r:(coord.z<3.5?data.b:saturate(coord.x)));
     return lerp(1,value,_GeometryAOStrength*step(.5,coord.z));
 }
 

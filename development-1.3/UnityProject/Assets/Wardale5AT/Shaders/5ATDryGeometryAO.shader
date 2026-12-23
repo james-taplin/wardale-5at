@@ -51,7 +51,7 @@ Shader "5AT/Dry Interior Geometry AO"
             fixed4 c=tex2D(_MainTex,IN.uv_MainTex)*_Color;
             fixed4 m=tex2D(_MetallicGlossMap,IN.uv_MainTex);
             half3 data=tex2D(_GeometryAOMap,IN.geometryAO.xy).rgb;
-            half value=IN.geometryAO.z<1.5?data.g:(IN.geometryAO.z<2.5?data.r:data.b);
+            half value=IN.geometryAO.z<1.5?data.g:(IN.geometryAO.z<2.5?data.r:(IN.geometryAO.z<3.5?data.b:saturate(IN.geometryAO.x)));
             o.Occlusion=lerp(1,value,_GeometryAOStrength*step(.5,IN.geometryAO.z));
             o.Albedo=c.rgb; o.Alpha=1;
             o.Metallic=m.r;

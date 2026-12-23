@@ -69,7 +69,7 @@ public static class W13Look
     }
     public static void Render()
     {
-        int code=0;try{EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");
+        int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");
             string paint=Env("W13_PAINT");if(paint!=null)Wear(stage,Pack,paint);
             foreach(var hide in (Env("W13_HIDE","")).Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries))foreach(var t in stage.GetComponentsInChildren<Transform>(true))if(System.Text.RegularExpressions.Regex.IsMatch(PathOf(t),hide))t.gameObject.SetActive(false);
             Shoot(Env("W13_OUT"),Env("W13_VIEWS"));Debug.Log("W13LOOK rendered");
