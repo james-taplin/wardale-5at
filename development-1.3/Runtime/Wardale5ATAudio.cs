@@ -18,7 +18,7 @@ namespace Wardale5AT
         public const float IndividualGain = 0.8f;
 
         private static readonly string[] PressureNames = { "low", "medium", "high" };
-        private static readonly int[] LoopRates = { 12, 24, 36 };
+        private static readonly int[] LoopRates = { 10, 14, 20, 29 };
 
         public static bool Install(UnityModManager.ModEntry entry)
         {
@@ -138,7 +138,7 @@ namespace Wardale5AT
             var original = reader.regularChuffConfig;
             var regular = new ChuffClipsSimReader.IndividualChuffAudioSourceConfig {
                 parent = original.parent,
-                chuffFrequencyToMasterVolume = LinearCurve(0, 0, .01f, 0, .10f, 1, 8, 1, 12, 0),
+                chuffFrequencyToMasterVolume = LinearCurve(0, 0, .01f, 0, .10f, 1, 7, 1, 9, 0),
                 pitch = original.pitch,
                 spatialCurve = new AnimationCurve(original.spatialCurve.keys) {
                     preWrapMode = original.spatialCurve.preWrapMode,
@@ -186,9 +186,10 @@ namespace Wardale5AT
         {
             switch (index)
             {
-                case 0: return LinearCurve(8, 0, 12, 1, 16, 1, 24, 0);
-                case 1: return LinearCurve(16, 0, 24, 1, 28, 1, 36, 0);
-                default: return LinearCurve(28, 0, 36, 1, 50, 1);
+                case 0: return LinearCurve(7, 0, 9, 1, 11.5f, 1, 12.8f, 0);
+                case 1: return LinearCurve(11.5f, 0, 12.8f, 1, 16.2f, 1, 18, 0);
+                case 2: return LinearCurve(16.2f, 0, 18, 1, 23.5f, 1, 26, 0);
+                default: return LinearCurve(23.5f, 0, 26, 1, 50, 1);
             }
         }
 
