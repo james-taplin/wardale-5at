@@ -65,3 +65,4 @@ ccl_bundle*
 # the car-making kit that comes with Custom Car Loader (MIT licence) is needed to open the project
 !**/UnityProject/Assets/CarCreator/Bin/
 !**/UnityProject/Assets/CarCreator/Bin/*.dll
+/audio_work/**/*.html
