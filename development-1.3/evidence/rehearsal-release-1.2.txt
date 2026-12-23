@@ -1,0 +1,123 @@
+Custom Car Loader 1.0.0.0, game code from B:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data/Managed
+
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+Wardale 5AT 1.0-pre5, PROTO5AT + PROTO5AT_tender, made with CCL 3.1.9
+pass  pack, vehicles, liveries, display and page (11): all settings of 11 parts survive loading
+pass  the file opens
+pass  CCL finds the 3 paints
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT body: all settings of 406 parts survive loading
+pass  PROTO5AT cab: all settings of 204 parts survive loading
+pass  PROTO5AT outside controls: all settings of 51 parts survive loading
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+FAIL  PROTO5AT: CCL step ColliderProcessor   [rehearsal] [Warning] [walkable] should be disabled in the prefab!
+        [rehearsal] [Warning] [items] should be disabled in the prefab!
+        [rehearsal] [Warning] [camera dampening] should be disabled in the prefab!
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+FAIL  PROTO5AT: CCL step GrabberProcessor   [rehearsal] [Error] FieldInfo is null in 'PROTO5AT_interactables/Control handbrake' (field name: notch), skipping.
+        [rehearsal] [Error] FieldInfo is null in 'PROTO5AT_exploded_interactables/Control handbrake' (field name: notch), skipping.
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: 688 parts become the game's own, all 699 links between them kept
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT sounds: all settings of 69 parts survive loading
+pass  PROTO5AT sounds: 36 parts become the game's own, all 22 links between them kept
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT_tender: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 186 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 35 parts survive loading
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+FAIL  PROTO5AT_tender: CCL step ColliderProcessor   [rehearsal] [Warning] [walkable] should be disabled in the prefab!
+        [rehearsal] [Warning] [items] should be disabled in the prefab!
+        [rehearsal] [Warning] [camera dampening] should be disabled in the prefab!
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+FAIL  PROTO5AT_tender: CCL step GrabberProcessor   [rehearsal] [Error] FieldInfo is null in 'PROTO5AT_tender_interactables/Control tender_handbrake' (field name: notch), skipping.
+        [rehearsal] [Error] FieldInfo is null in 'PROTO5AT_tender_exploded_interactables/Control tender_handbrake' (field name: notch), skipping.
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: 157 parts become the game's own, all 189 links between them kept
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  CCL's own check of 97 parts at load
+      fields CCL has to refill from text: AnalogSetValueJoystickInputProxy.action, BaseControlsOverriderProxy.neutralStateSetters, ButtonProxy.handPosesOverride, ButtonSetValueFromAxisInputProxy.useAction, CatalogPage.DiagramExtras, CatalogPage.EaseOfOperation, CatalogPage.Hauling, CatalogPage.LoadFlat, CatalogPage.LoadIncline, CatalogPage.LoadInclineWet, CatalogPage.Maintenance, CatalogPage.Nickname, CatalogPage.PageName, CatalogPage.Shunting, CatalogPage.TechList, ConfigurableFunctionDefinitionProxy.outReadOut, ConfigurableFunctionDefinitionProxy.readers, ConfigurableMultiplierDefinitionProxy.aReader, ConfigurableMultiplierDefinitionProxy.bReader, ConfigurableMultiplierDefinitionProxy.mulReadOut, ConfigurablePortDefinitionProxy.port, ConfigurablePortsDefinitionProxy.Ports, ConstantMultiplierOffsetDefinition.Input, ConstantMultiplierOffsetDefinition.Output, CustomCarType.brakes, CustomCarType.damage, CustomCarType.NameTranslations, CustomCarVariant.DemonstratorPartName, CustomCarVariant.DemonstratorPartNameShort, CustomCarVariant.LocoSpawnGroups, CustomCarVariant.NameTranslations, CylinderCockParticlePortReaderProxy.cylinderSetups, ExplosionModelHandlerProxy.gameObjectSwaps, ExplosionModelHandlerProxy.materialSwaps, FuseControllerDefinitionProxy.controllingPort, HeadlightProxy.beamData, IndependentFusesDefinitionProxy.fuses, LampLogicDefinitionProxy.inputReader, LeverProxy.handPosesOverride, ManualOilingPointsDefinitionProxy.oilingPoints, MaterialGrabber.Replacements, MaterialGrabberRenderer.Replacements, MaterialSet.Replacements, MouseScrollKeyboardInputProxy.scrollAction, MultipleFuseLogicDefinition.OutputFuse, MultiplePortDecoderEncoderDefinitionProxy.inputPorts, MultiplePortDecoderEncoderDefinitionProxy.outputPort, MultiplePortDecoderEncoderDefinitionProxy.values, MultiplePortSumDefinitionProxy.inputs, MultiplePortSumDefinitionProxy.output, PaintSubstitutions.Substitutions, ParticlesPortReadersControllerProxy.particleColorPortReaders, ParticlesPortReadersControllerProxy.particlePortReaders, PhysicsForceKeyboardInputProxy.applyAction, PoweredWheelRotationViaAnimationProxy.animatorSetups, PowerFunctionDefinitionProxy.input, PowerFunctionDefinitionProxy.output, PullerProxy.handPosesOverride, Screw.handPosesOverride, SimConnectionsDefinitionProxy.connections, SimConnectionsDefinitionProxy.portReferenceConnections, SoundGrabber.Replacements, ToggleSwitchProxy.handPosesOverride, ToggleSwitchUseKeyboardInputProxy.useAction, ToggleValueKeyboardInputProxy.useAction, TrainCarCustomizationProxy.Ports, VanillaHUDLayout.CustomHUDSettings, WheelProxy.handPosesOverride, WheelslipSparksControllerProxy.wheelSparks
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  nothing complains about the 5AT's own library
+      PROTO5AT parts that stay CCL's own: CopyVanillaAudioSystem x16, CoupledAttachmentTag x2, ExtraBrakeRenderers x1, GenerateSightGlass x4, Ladder x4, ServiceCollider x1
+      PROTO5AT_tender parts that stay CCL's own: CoupledAttachmentTag x1, ExtraBrakeRenderers x1, Ladder x3, ServiceCollider x1
+pass  the game's simulation controller is there
+      not used by this loco: controlsBlocker, gearShiftingController, coalPile, remoteController
+      controls this loco does not have: headlightsRear, starter, cabLight, indCabLight, wipers, car
+      PROTO5AT: IndicatorPortReadersController 2
+      PROTO5AT: AnimatorPortReadersController 2
+      PROTO5AT: PositionSyncProviderController 6
+      PROTO5AT: EnvironmentDamageController 1
+      PROTO5AT: CoupledAttachmentController 2
+      PROTO5AT_interior: InteractablesKeyboardControl 43
+      PROTO5AT_interior: InteractablePortFeedersController 23
+      PROTO5AT_interior: InteractableFuseFeedersController 1
+      PROTO5AT_interior: IndicatorPortReadersController 23
+      PROTO5AT_interactables: DoorsAndWindowsController 6
+      PROTO5AT_interactables: InteractablesKeyboardControl 3
+      PROTO5AT_interactables: InteractablePortFeedersController 6
+      PROTO5AT_interactables: IndicatorPortReadersController 7
+      PROTO5AT_interactables: PositionSyncConsumerController 6
+      PROTO5AT_interactables: OilingPointsPortController 6
+      PROTO5AT_interactables: HandbrakeFeedersController 1
+      PROTO5AT_tender: IndicatorPortReadersController 1
+      PROTO5AT_tender: CoupledAttachmentController 1
+      PROTO5AT_tender_interactables: InteractablesKeyboardControl 3
+      PROTO5AT_tender_interactables: InteractablePortFeedersController 1
+      PROTO5AT_tender_interactables: HandbrakeFeedersController 1
+pass  PROTO5AT: 149 simulation parts in order
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (298 ports, 9 fuses)
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  a new loco stands cold and switched off
+pass  cold start: purge, ignition and a proved starter flame   4.3 s, 3 lit
+pass  steam to 3 bar on the starter   106.3 s, battery 98.7%
+pass  the main burner lights, and stays lit when the starter is switched off   0 lit main
+pass  working pressure   365.9 s from cold; battery 98.6% after the start, 100.0% now with the dynamo running
+pass  the safety valves hold   21.2 bar
+pass  nothing complains during a start
+pass  injector fills the boiler and stops   74.6% to 77.0% in 30 s
+pass  save and reload with a hot main flame   pressure 21.2 -> 21.1, water 76.9% -> 76.7%, 0 lit main
+FAIL  save and reload with a hot main flame, tender joining half a second later   pressure 21.2 -> 21.2, water 76.9% -> 76.9%, 0 out
+pass  MAIN, the only switched breaker, cuts every electrical load   693 W with everything on
+FAIL  a proved main flame does not need the battery   4 out
+pass  a shut damper puts the fire out   4 out
+pass  it stays out, and a fresh start lights it again   3 lit main
+pass  the tender fuel master shuts everything off   4 out
+pass  nothing complains about breakers, fuel and air
+pass  low water shuts the burner down   60.0% water, 4 out
+FAIL  the batteries last a long shift of lights and two hours of fans   engine and tender hold 1111 Wh: lights at both ends 129 min (515 W), fans on full 43 min (1563 W), MAIN on and nothing else 69.8 h (15 W)
+FAIL  a mod drawing 6 kW, as Solar Gadgets does at its default setting, cannot flatten it in a shift with the dynamo running   flat in 0.9 h
+pass  the dynamo carries lights and fans and still charges   +3796 W over
+pass  350 tonnes on the level: 10 km/h at 13.3 s, 30 km/h at 34.9 s, 60 km/h at 74.1 s, 90 km/h at 126.9 s, 120 km/h at 208.5 s   then 149.1 km/h, 11.3 bar, exhaust 3.9, 28.1 beats/s, water 60.6%, 0 lit main
+pass  nothing complains on the road
+      hooter wide open at 11.3 bar: flow 1.00
+
+77 passed, 8 failed

@@ -3,6 +3,8 @@
 #   inventory <folder>                 list every object, material and texture of the saved prefabs
 #   render <folder> <view>...          pictures; a view is name|camera x,y,z|target x,y,z|field of view|width|height
 #   unity <method>                     run one editor method
+#   runtime <folder>                   compile the 5AT's own library against the installed game
+#   rehearse <mod folder> [name]       load a finished mod with the installed Custom Car Loader and drive it with the game's own simulation code
 # Unfinished work goes to $W13_WORK (default: w5at in the temporary folder). Nothing here touches the game's folders.
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; PROJECT="${W13_PROJECT:-$HERE/UnityProject}"; WORK="$(cygpath -m "${W13_WORK:-$TEMP/w5at}")"
 UNITY="${W13_UNITY:-/b/Games/Unity 2019.4.40f1/Editor/Unity.exe}"; BLENDER="${W13_BLENDER:-/b/SteamLibrary/steamapps/common/Blender/blender.exe}"; GAME="${W13_GAME:-/b/SteamLibrary/steamapps/common/Derail Valley}"
@@ -12,5 +14,13 @@ case "$step" in
 inventory) mkdir -p "$1"; W13_OUT="$(win "$(realpath "$1")")" unity_ W13Look.Inventory ;;
 render)    out="$1"; shift; mkdir -p "$out"; q="$PROJECT/ProjectSettings/QualitySettings.asset"; cp "$q" "$WORK/quality.keep"; trap 'cmp -s "$WORK/quality.keep" "$q" || cp "$WORK/quality.keep" "$q"' EXIT; W13_OUT="$(win "$(realpath "$out")")" W13_VIEWS="$(IFS=';'; echo "$*")" unity_ W13Look.Render ;;
 unity)     unity_ "$1" ;;
-*)         sed -n '2,7p' "${BASH_SOURCE[0]}"; exit 1 ;;
+runtime)
+    M="$(cygpath -m "$GAME/DerailValley_Data/Managed")"; NET="/c/Program Files/dotnet"; CSC="$(ls -d "$NET/sdk/"*/Roslyn/bincore/csc.dll | sort -V | tail -1)"; refs=(); for f in mscorlib System System.Core UnityModManager/UnityModManager UnityModManager/0Harmony UnityEngine UnityEngine.CoreModule UnityEngine.AudioModule Assembly-CSharp DV.LayeredAudio DV.NAudio DV.Simulation DV.ThingTypes DV.Utils Newtonsoft.Json netstandard; do refs+=("-r:$M/$f.dll"); done; for f in CCL.Importer CCL.Types; do refs+=("-r:$(cygpath -m "$GAME/Mods/DVCustomCarLoader/$f.dll")"); done
+    mkdir -p "$1"; src=(); for f in "$HERE"/Runtime/*.cs; do src+=("$(cygpath -m "$f")"); done; "$NET/dotnet.exe" "$(cygpath -m "$CSC")" -nologo -nostdlib -noconfig -target:library -optimize+ -deterministic+ -langversion:9 "-out:$(cygpath -m "$1")/Wardale5ATPaints.dll" "${refs[@]}" "${src[@]}" ;;
+rehearse)
+    # A small project of its own, because the authoring project holds older CCL files and the installed loader refuses those.
+    name="${2:-rehearsal}"; R="$WORK/$name"; mkdir -p "$R/Assets/Bin" "$R/Assets/Editor" "$R/Packages"; cp -r "$PROJECT/ProjectSettings" "$R/"; grep -q LocoResourceReceiver "$R/ProjectSettings/TagManager.asset" || sed -i 's/^  tags:.*/  tags:\n  - LocoResourceReceiver/' "$R/ProjectSettings/TagManager.asset"; cp "$GAME/Mods/DVCustomCarLoader/CCL.Types.dll" "$GAME/Mods/DVLangHelper/DVLangHelper.Data.dll" "$R/Assets/Bin/"; cp "$HERE/checks/W13Rehearsal.cs" "$HERE/checks/W13Drive.cs" "$R/Assets/Editor/"
+    grep -v "collab-proxy\|\.ide\.\|test-framework\|\.xr\..*standalone" "$PROJECT/Packages/manifest.json" > "$R/Packages/manifest.json"
+    export W13_MOD="$(win "$(realpath "$1")")" W13_REPORT="$(win "$WORK/$name.txt")"; PROJECT="$R"; unity_ W13Rehearsal.Run; code=$?; cat "$WORK/$name.txt" | cut -c1-${W13_WIDE:-900}; exit $code ;;
+*)         sed -n '2,9p' "${BASH_SOURCE[0]}"; exit 1 ;;
 esac
