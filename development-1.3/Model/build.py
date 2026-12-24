@@ -2,7 +2,7 @@
 blender -b -P build.py -- EXCHANGE OUT [only these nodes]
 Jobs that share OUT each write their own parts list; tools/w13.sh gear runs several at once."""
 import sys, os, json, time, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from exchange import *; import forge, gear, frame, boiler, cab; from forge import Paint, shade, shade_part, tree
+from exchange import *; import forge, gear, frame, boiler, cab, rails; from forge import Paint, shade, shade_part, tree
 A = sys.argv[sys.argv.index('--') + 1:]; m = Model(A[0]); out = A[1]; only = A[2:]; os.makedirs(out, exist_ok=True); edits, count, start = [], {}, time.time()
 for q in (0, 1, 2):
     forge.Q = q
@@ -32,8 +32,8 @@ def veiled(P, boxes):
 fresh = []
 boiler.prepare(m, m.placed(next(i for i in m.find('PROTO5AT_template/Model/5AT/engine/boiler/', 0) if m.nodes[i]['render'])))
 def nodes(group, q): return [i for i, p in enumerate(m.path) if p == group.replace('*', str(q)) and m.nodes[i]['mesh']] if '*' in group else [i for i in m.find(group + '/', q) if m.nodes[i]['render']]
-cab.prepare(m); around = [tree(m.placed(i), m.mesh(i).tris) for g in cab.AROUND for i in nodes(g, 0)]
-for book in (frame, boiler, cab):
+cab.prepare(m); rails.prepare(m); around = [tree(m.placed(i), m.mesh(i).tris) for g in cab.AROUND for i in nodes(g, 0)]
+for book in (frame, boiler, cab, rails):
     if only and not any(book.__name__ + ':' in o for o in only) and not (book is frame and any(o.startswith('chassis') for o in only)): continue
     for q in (0, 1, 2):
         forge.Q = q; fixed, new = book.edits()

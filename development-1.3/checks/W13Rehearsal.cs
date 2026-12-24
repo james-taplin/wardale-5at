@@ -44,7 +44,7 @@ public static partial class W13Rehearsal
         catch (Exception e) { Stop(e); }
     }
     static void Caught(string message, string stack, LogType type) { if (type == LogType.Error || type == LogType.Exception || type == LogType.Assert) errors.Add(message + (type == LogType.Exception ? " " + stack.Split('\n')[0] : "")); }
-    static void Later() { if (++wait < 3) return; EditorApplication.update -= Later; foreach (var step in new Action[] { Helper, Inspect, Extras, Paints, Drive }) try { step(); } catch (Exception e) { bad++; Say("STOPPED in " + step.Method.Name + ": " + e); } Stop(null); }
+    static void Later() { if (++wait < 3) return; EditorApplication.update -= Later; string only = Environment.GetEnvironmentVariable("W13_ONLY") ?? ""; foreach (var step in new Action[] { Helper, Inspect, Extras, Paints, Drive, Care }) if (only == "" || step == Inspect || only.Split(',').Contains(step.Method.Name)) try { step(); } catch (Exception e) { bad++; Say("STOPPED in " + step.Method.Name + ": " + e); } Stop(null); }
     static void Stop(Exception e)
     {
         if (e != null) { bad++; Say("STOPPED: " + e); } Say("\n" + good + " passed, " + bad + " failed"); File.WriteAllText(Environment.GetEnvironmentVariable("W13_REPORT"), log.ToString()); Application.logMessageReceived -= Caught; Debug.Log("W13REHEARSAL " + good + " passed, " + bad + " failed");

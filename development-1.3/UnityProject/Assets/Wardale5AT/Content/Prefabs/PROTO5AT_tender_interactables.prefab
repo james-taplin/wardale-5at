@@ -366,6 +366,7 @@ GameObject:
   - component: {fileID: 4048201686591793059}
   - component: {fileID: 5262798898635209267}
   - component: {fileID: 3845789964969199983}
+  - component: {fileID: 5195717451019138231}
   m_Layer: 0
   m_Name: Openable battery_door_RF
   m_TagString: Untagged
@@ -464,6 +465,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &5195717451019138231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536033849832328762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 100657549317634674}
+  - {fileID: 4797275729201739021}
+  - {fileID: 9080861069051425180}
+  overrideDistance: 0
 --- !u!1 &1605885351889192283
 GameObject:
   m_ObjectHideFlags: 0
@@ -951,6 +970,7 @@ GameObject:
   - component: {fileID: 1403183777537997809}
   - component: {fileID: 9064057114497858398}
   - component: {fileID: 5673424386631849726}
+  - component: {fileID: 2361620819957512924}
   m_Layer: 0
   m_Name: Openable water_lid_R
   m_TagString: Untagged
@@ -1048,6 +1068,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &2361620819957512924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3263098244186699150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3207377202167571792}
+  - {fileID: 1678683967497202805}
+  - {fileID: 9071293094885611181}
+  overrideDistance: 0
 --- !u!1 &3417695450329299176
 GameObject:
   m_ObjectHideFlags: 0
@@ -1719,6 +1757,7 @@ GameObject:
   - component: {fileID: 8143870749860660061}
   - component: {fileID: 1097214293076292809}
   - component: {fileID: 4765441292148766185}
+  - component: {fileID: 7112736504667422247}
   m_Layer: 0
   m_Name: Control oil_master
   m_TagString: Untagged
@@ -1804,6 +1843,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"LeverNotch_12_DeepMetal"}]'
+--- !u!114 &7112736504667422247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4830626874705134123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 8418674573627267489}
+  overrideDistance: 0
 --- !u!1 &4991940831008913855
 GameObject:
   m_ObjectHideFlags: 0
@@ -1815,6 +1870,7 @@ GameObject:
   - component: {fileID: 8068278551654895219}
   - component: {fileID: 3351295262418658599}
   - component: {fileID: 2916311150100773472}
+  - component: {fileID: 7709151203863737810}
   m_Layer: 0
   m_Name: Openable oil_door_L
   m_TagString: Untagged
@@ -1913,6 +1969,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &7709151203863737810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4991940831008913855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 1018921556851082623}
+  - {fileID: 8153121097687636580}
+  - {fileID: 9200302955544938074}
+  overrideDistance: 0
 --- !u!1 &5110794587497651822
 GameObject:
   m_ObjectHideFlags: 0
@@ -2003,6 +2077,7 @@ GameObject:
   - component: {fileID: 2250324661821202456}
   - component: {fileID: 5567268327567125834}
   - component: {fileID: 5803693194758017439}
+  - component: {fileID: 876582729108446439}
   m_Layer: 0
   m_Name: Openable water_lid_F
   m_TagString: Untagged
@@ -2100,6 +2175,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &876582729108446439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5273344554093576222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3506648945850666656}
+  - {fileID: 4640044708281688418}
+  - {fileID: 1390340940719729633}
+  overrideDistance: 0
 --- !u!1 &5522751523679807444
 GameObject:
   m_ObjectHideFlags: 0
@@ -2115,6 +2208,7 @@ GameObject:
   - component: {fileID: 7101564460827250391}
   - component: {fileID: 5000752354066577373}
   - component: {fileID: 6182871041169135404}
+  - component: {fileID: 2415247249026507982}
   m_Layer: 0
   m_Name: Control tender_handbrake
   m_TagString: Untagged
@@ -2267,6 +2361,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_10_MetalSqueak"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_06_MetalHeavy"}]'
+--- !u!114 &2415247249026507982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5522751523679807444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 766797590728786847}
+  - {fileID: 7502267002118305540}
+  overrideDistance: 0
 --- !u!1 &5784570825533219836
 GameObject:
   m_ObjectHideFlags: 0
@@ -2639,6 +2750,7 @@ GameObject:
   - component: {fileID: 3277818885748414234}
   - component: {fileID: 1678807002298066103}
   - component: {fileID: 3342820413858686629}
+  - component: {fileID: 6088737205415840066}
   m_Layer: 0
   m_Name: Openable battery_door_LF
   m_TagString: Untagged
@@ -2737,6 +2849,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &6088737205415840066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6424282345299289971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7735560686154330706}
+  - {fileID: 3297019039541965057}
+  - {fileID: 8035197265191847928}
+  overrideDistance: 0
 --- !u!1 &6459182825556234152
 GameObject:
   m_ObjectHideFlags: 0
@@ -3594,6 +3724,7 @@ GameObject:
   - component: {fileID: 2978598769499357832}
   - component: {fileID: 8506934682228724681}
   - component: {fileID: 909853331706251606}
+  - component: {fileID: 131563395867880534}
   m_Layer: 0
   m_Name: Openable oil_door_R
   m_TagString: Untagged
@@ -3692,6 +3823,24 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_08_MetalLightDirt"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &131563395867880534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8180476755467285880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7078747429173252146}
+  - {fileID: 3345664673875219752}
+  - {fileID: 698143373357918312}
+  overrideDistance: 0
 --- !u!1 &8625547000258567701
 GameObject:
   m_ObjectHideFlags: 0

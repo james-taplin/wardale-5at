@@ -886,6 +886,7 @@ GameObject:
   - component: {fileID: 3507003752046323104}
   - component: {fileID: 761468821825545991}
   - component: {fileID: 267993435526294702}
+  - component: {fileID: 4002391923591870028}
   m_Layer: 0
   m_Name: Control warning_buzzer
   m_TagString: Untagged
@@ -1004,6 +1005,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &4002391923591870028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 587323355905790671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7535552144835949812}
+  overrideDistance: 0
 --- !u!1 &618209939850938391
 GameObject:
   m_ObjectHideFlags: 0
@@ -2298,6 +2315,7 @@ GameObject:
   - component: {fileID: 4814598611722193365}
   - component: {fileID: 340490679066998784}
   - component: {fileID: 3608758265836569075}
+  - component: {fileID: 1636931567782771700}
   m_Layer: 0
   m_Name: Control oil_burner
   m_TagString: Untagged
@@ -2433,6 +2451,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"Drag","IsArray":false,"ReplacementName":"LeverDrag_06_MetalLightSqueak"},{"ArrayIndex":0,"FieldName":"LimitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &1636931567782771700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1332692207956239879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 6924890175972514083}
+  - {fileID: 3241931932007728460}
+  overrideDistance: 0
 --- !u!1 &1367410345206708884
 GameObject:
   m_ObjectHideFlags: 0
@@ -3339,6 +3374,7 @@ GameObject:
   - component: {fileID: 3820556436066531083}
   - component: {fileID: 6024564852518451755}
   - component: {fileID: 5120079372977054026}
+  - component: {fileID: 5676435564186929003}
   m_Layer: 0
   m_Name: Control damper
   m_TagString: Untagged
@@ -3503,6 +3539,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_04_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &5676435564186929003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1915691498332527633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 2692499944147253259}
+  - {fileID: 3769286567460489610}
+  overrideDistance: 0
 --- !u!1 &1932717109449463322
 GameObject:
   m_ObjectHideFlags: 0
@@ -3670,6 +3723,7 @@ GameObject:
   - component: {fileID: 423665489380221492}
   - component: {fileID: 3212375970385940195}
   - component: {fileID: 6591986266989421004}
+  - component: {fileID: 3498673078125658515}
   m_Layer: 0
   m_Name: Control brake_release
   m_TagString: Untagged
@@ -3774,6 +3828,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"press","IsArray":false,"ReplacementName":"ButtonClick_02_Push"}]'
+--- !u!114 &3498673078125658515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2049216016462022848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3115499916069375490}
+  overrideDistance: 0
 --- !u!1 &2092122936518139585
 GameObject:
   m_ObjectHideFlags: 0
@@ -3850,6 +3920,7 @@ GameObject:
   - component: {fileID: 5600549624780134253}
   - component: {fileID: 7613233372376932465}
   - component: {fileID: 7251124015188837849}
+  - component: {fileID: 2284748206356183962}
   m_Layer: 0
   m_Name: Control sander
   m_TagString: Untagged
@@ -3968,6 +4039,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &2284748206356183962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2150898541646642452}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3541671602005376859}
+  - {fileID: 6391268049538741249}
+  overrideDistance: 0
 --- !u!1 &2197755322026107757
 GameObject:
   m_ObjectHideFlags: 0
@@ -4061,6 +4149,7 @@ GameObject:
   - component: {fileID: 8745712256663715310}
   - component: {fileID: 3230641437078559850}
   - component: {fileID: 3778652589680932079}
+  - component: {fileID: 3442012009473112760}
   m_Layer: 0
   m_Name: Control headlight_front
   m_TagString: Untagged
@@ -4209,6 +4298,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"Switch_03_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &3442012009473112760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2208659640621251062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 504437529778485800}
+  overrideDistance: 0
 --- !u!1 &2216738358736371520
 GameObject:
   m_ObjectHideFlags: 0
@@ -4297,6 +4402,7 @@ GameObject:
   - component: {fileID: 6070179425667823020}
   - component: {fileID: 8101204765341760583}
   - component: {fileID: 6521442819020518040}
+  - component: {fileID: 3568430813558352641}
   m_Layer: 0
   m_Name: Control battery_breaker
   m_TagString: Untagged
@@ -4382,6 +4488,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_10_Solid"}]'
+--- !u!114 &3568430813558352641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2279581808280981362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 6183142572079702620}
+  overrideDistance: 0
 --- !u!1 &2352787725369454498
 GameObject:
   m_ObjectHideFlags: 0
@@ -5595,6 +5717,7 @@ GameObject:
   - component: {fileID: 4137457833260024042}
   - component: {fileID: 8558147950928477196}
   - component: {fileID: 450421396175650733}
+  - component: {fileID: 2050840028724080907}
   m_Layer: 0
   m_Name: Control lubricator
   m_TagString: Untagged
@@ -5696,6 +5819,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"LeverNotch_12_DeepMetal"}]'
+--- !u!114 &2050840028724080907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3134530593878026819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3446548961055009094}
+  overrideDistance: 0
 --- !u!1 &3290465711275760318
 GameObject:
   m_ObjectHideFlags: 0
@@ -5971,6 +6110,7 @@ GameObject:
   - component: {fileID: 7061688536725399267}
   - component: {fileID: 2950229614682273468}
   - component: {fileID: 9176197748421592586}
+  - component: {fileID: 4485582039001272295}
   m_Layer: 0
   m_Name: Control reverser
   m_TagString: Untagged
@@ -6119,6 +6259,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"Drag","IsArray":false,"ReplacementName":"LeverDrag_10_MetalSqueak"},{"ArrayIndex":0,"FieldName":"LimitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &4485582039001272295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3383558796017407527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 2540214632164184992}
+  - {fileID: 6212162564591258482}
+  overrideDistance: 0
 --- !u!1 &3538505780133564790
 GameObject:
   m_ObjectHideFlags: 0
@@ -6876,6 +7033,7 @@ GameObject:
   - component: {fileID: 6233364369486449648}
   - component: {fileID: 2487016852101451010}
   - component: {fileID: 3416322310056519580}
+  - component: {fileID: 7129433368947747633}
   m_Layer: 0
   m_Name: Control ignition_spray
   m_TagString: Untagged
@@ -6964,6 +7122,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"press","IsArray":false,"ReplacementName":"ButtonClick_02_Push"}]'
+--- !u!114 &7129433368947747633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3911129135523768948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3708917096865943846}
+  overrideDistance: 0
 --- !u!1 &3957337153681023062
 GameObject:
   m_ObjectHideFlags: 0
@@ -7056,6 +7230,7 @@ GameObject:
   - component: {fileID: 1711478168219810616}
   - component: {fileID: 6217881177703482964}
   - component: {fileID: 5795148008143776614}
+  - component: {fileID: 2680749459782872759}
   m_Layer: 0
   m_Name: Control dynamo
   m_TagString: Untagged
@@ -7157,6 +7332,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"LeverNotch_12_DeepMetal"}]'
+--- !u!114 &2680749459782872759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4084980598071343030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 752073293228979598}
+  overrideDistance: 0
 --- !u!1 &4117684931400092207
 GameObject:
   m_ObjectHideFlags: 0
@@ -7282,6 +7473,7 @@ GameObject:
   - component: {fileID: 2548114211989889940}
   - component: {fileID: 3761165770043163144}
   - component: {fileID: 7390725613668035084}
+  - component: {fileID: 3034548620700362697}
   m_Layer: 0
   m_Name: Control blower
   m_TagString: Untagged
@@ -7433,6 +7625,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"Drag","IsArray":false,"ReplacementName":"LeverDrag_06_MetalLightSqueak"},{"ArrayIndex":0,"FieldName":"LimitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &3034548620700362697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4285214393649352833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7251046179921588415}
+  overrideDistance: 0
 --- !u!1 &4400849053818827116
 GameObject:
   m_ObjectHideFlags: 0
@@ -7659,6 +7867,7 @@ GameObject:
   - component: {fileID: 708774929942059463}
   - component: {fileID: 4645917678261278224}
   - component: {fileID: 6705754151532600728}
+  - component: {fileID: 4188996459502831381}
   m_Layer: 0
   m_Name: Control blowdown
   m_TagString: Untagged
@@ -7823,6 +8032,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_04_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &4188996459502831381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4577566286934790005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 2712187242850984759}
+  - {fileID: 4914410372879416841}
+  overrideDistance: 0
 --- !u!1 &4584503216832157089
 GameObject:
   m_ObjectHideFlags: 0
@@ -8118,6 +8344,7 @@ GameObject:
   - component: {fileID: 3683408616276971320}
   - component: {fileID: 5847670485941514036}
   - component: {fileID: 6741148124324327046}
+  - component: {fileID: 2168109137319430501}
   m_Layer: 0
   m_Name: Control compressor
   m_TagString: Untagged
@@ -8219,6 +8446,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"LeverNotch_12_DeepMetal"}]'
+--- !u!114 &2168109137319430501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4696013331379137042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3455564383210616947}
+  overrideDistance: 0
 --- !u!1 &4797569972496896107
 GameObject:
   m_ObjectHideFlags: 0
@@ -10114,6 +10357,7 @@ GameObject:
   - component: {fileID: 88195644007129129}
   - component: {fileID: 480665517995086381}
   - component: {fileID: 2610196883355663866}
+  - component: {fileID: 728220658003367018}
   m_Layer: 0
   m_Name: Control cylinder_cocks
   m_TagString: Untagged
@@ -10232,6 +10476,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &728220658003367018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5778599979078863286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 2078755789010757764}
+  - {fileID: 7212690965939312759}
+  overrideDistance: 0
 --- !u!1 &5783382548845601503
 GameObject:
   m_ObjectHideFlags: 0
@@ -10761,6 +11022,7 @@ GameObject:
   - component: {fileID: 8724716625484105172}
   - component: {fileID: 2460872396026138257}
   - component: {fileID: 3468238454907603402}
+  - component: {fileID: 8411200531631644647}
   m_Layer: 0
   m_Name: Control regulator
   m_TagString: Untagged
@@ -10922,6 +11184,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_04_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &8411200531631644647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6021995271645797994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 5755598243144062134}
+  - {fileID: 8629852439426945453}
+  overrideDistance: 0
 --- !u!1 &6022616013079969701
 GameObject:
   m_ObjectHideFlags: 0
@@ -11066,6 +11345,7 @@ GameObject:
   - component: {fileID: 5796442965616359613}
   - component: {fileID: 4533180386865080771}
   - component: {fileID: 2135985062575280641}
+  - component: {fileID: 5940179239408916464}
   m_Layer: 0
   m_Name: Control cab_light
   m_TagString: Untagged
@@ -11167,6 +11447,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &5940179239408916464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6059880747941988484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7432380339211258429}
+  overrideDistance: 0
 --- !u!1 &6074004316268126122
 GameObject:
   m_ObjectHideFlags: 0
@@ -11706,6 +12002,7 @@ GameObject:
   - component: {fileID: 1823899353587254407}
   - component: {fileID: 1095410661521872249}
   - component: {fileID: 347175722264281179}
+  - component: {fileID: 6505272828532000691}
   m_Layer: 0
   m_Name: Control independent_brake
   m_TagString: Untagged
@@ -11855,6 +12152,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_04_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &6505272828532000691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6438005704962651711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 1708002598124774937}
+  - {fileID: 9143778671315016855}
+  overrideDistance: 0
 --- !u!1 &6438957359486717204
 GameObject:
   m_ObjectHideFlags: 0
@@ -12025,6 +12339,7 @@ GameObject:
   - component: {fileID: 4691245422302576742}
   - component: {fileID: 2321500279636025038}
   - component: {fileID: 5590241876697086074}
+  - component: {fileID: 4147505689820451891}
   m_Layer: 0
   m_Name: Control feed_pump
   m_TagString: Untagged
@@ -12176,6 +12491,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"Drag","IsArray":false,"ReplacementName":"LeverDrag_06_MetalLightSqueak"},{"ArrayIndex":0,"FieldName":"LimitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &4147505689820451891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6571991335407440445}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 983501362733283959}
+  overrideDistance: 0
 --- !u!1 &6575137057903698057
 GameObject:
   m_ObjectHideFlags: 0
@@ -12295,6 +12626,7 @@ GameObject:
   - component: {fileID: 6507652703989642153}
   - component: {fileID: 5826793603711044605}
   - component: {fileID: 1495534444860582253}
+  - component: {fileID: 1538572374926061536}
   m_Layer: 0
   m_Name: Control wipers
   m_TagString: Untagged
@@ -12459,6 +12791,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"Switch_03_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &1538572374926061536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6708374302502632916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 301695814604412017}
+  overrideDistance: 0
 --- !u!1 &6714376647303157459
 GameObject:
   m_ObjectHideFlags: 0
@@ -12551,6 +12899,7 @@ GameObject:
   - component: {fileID: 7829863131146515155}
   - component: {fileID: 5203409866457456964}
   - component: {fileID: 4639305276338897316}
+  - component: {fileID: 5483900311313196904}
   m_Layer: 0
   m_Name: Control whistle
   m_TagString: Untagged
@@ -12678,6 +13027,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_06_MetalLightSqueak"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_08_MetalLight"}]'
+--- !u!114 &5483900311313196904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6758826008280496482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3482316710710108990}
+  - {fileID: 3238856978209280260}
+  overrideDistance: 0
 --- !u!1 &6796061064610394514
 GameObject:
   m_ObjectHideFlags: 0
@@ -13615,6 +13981,7 @@ GameObject:
   - component: {fileID: 1684132247733862416}
   - component: {fileID: 4971789514486192129}
   - component: {fileID: 3075202226429108452}
+  - component: {fileID: 7864147076493454973}
   m_Layer: 0
   m_Name: Control train_brake
   m_TagString: Untagged
@@ -13764,6 +14131,23 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"notch","IsArray":false,"ReplacementName":"LeverNotch_04_Tick"},{"ArrayIndex":0,"FieldName":"drag","IsArray":false,"ReplacementName":"LeverDrag_07_MetalHeavyLubricated"},{"ArrayIndex":0,"FieldName":"limitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &7864147076493454973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7352045158392163592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 3191404498168282831}
+  - {fileID: 6065104383134321903}
+  overrideDistance: 0
 --- !u!1 &7401310151609088129
 GameObject:
   m_ObjectHideFlags: 0
@@ -15298,6 +15682,7 @@ GameObject:
   - component: {fileID: 6207529548470120195}
   - component: {fileID: 3087724608727261162}
   - component: {fileID: 7614833565103431049}
+  - component: {fileID: 5970820355123171315}
   m_Layer: 0
   m_Name: Control CUBBY
   m_TagString: Untagged
@@ -15383,6 +15768,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &5970820355123171315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8433699472530226550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7629798776453694267}
+  overrideDistance: 0
 --- !u!1 &8505223092532788218
 GameObject:
   m_ObjectHideFlags: 0
@@ -16509,6 +16910,7 @@ GameObject:
   - component: {fileID: 4185955235855224257}
   - component: {fileID: 7940813522150894143}
   - component: {fileID: 8790299221202405418}
+  - component: {fileID: 4247146813041411811}
   m_Layer: 0
   m_Name: Control brake_cutout
   m_TagString: Untagged
@@ -16627,6 +17029,22 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"toggle","IsArray":false,"ReplacementName":"Switch_03_Tick"}]'
+--- !u!114 &4247146813041411811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9012431217506658107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 1482721904460262157}
+  overrideDistance: 0
 --- !u!1 &9067079327671196702
 GameObject:
   m_ObjectHideFlags: 0
@@ -16910,6 +17328,7 @@ GameObject:
   - component: {fileID: 8696821800136874629}
   - component: {fileID: 5752688455185043569}
   - component: {fileID: 3495403439002145359}
+  - component: {fileID: 2569899993103959202}
   m_Layer: 0
   m_Name: Control atomiser
   m_TagString: Untagged
@@ -17045,3 +17464,19 @@ MonoBehaviour:
     IsArray: 0
     ArrayIndex: 0
   _json: '[{"ArrayIndex":0,"FieldName":"Drag","IsArray":false,"ReplacementName":"LeverDrag_06_MetalLightSqueak"},{"ArrayIndex":0,"FieldName":"LimitHit","IsArray":false,"ReplacementName":"LeverLimit_04_MetalMedium"}]'
+--- !u!114 &2569899993103959202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9202923052194290860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1598084764, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObject: {fileID: 0}
+  renderers:
+  - {fileID: 7150644079923263446}
+  overrideDistance: 0
