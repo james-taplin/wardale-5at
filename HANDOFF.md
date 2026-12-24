@@ -1,5 +1,36 @@
 # Wardale 5AT — current handover
 
+## 24 December 2026 — 1.3 test version installed, work unfinished
+
+James asked for an immediate install partway through the audit. Source:
+`development-1.3` (1.2 release untouched). Built and copied to the game's
+`Mods/Wardale 5AT`; no 5AT was installed before. ccl_bundle SHA-256
+3c1ff62ae190c7c86f9a1b63df736be9ad4f1df594f980fa2a883e9a1cb61b14.
+Not pushed, not published, no release archive. Nothing tested in the game.
+
+Offline rehearsal of this build: 85 passed, 1 failed
+(`development-1.3/evidence/rehearsal-1.3-installed-2026-12-24.txt`). The failure:
+a 6 kW mod load, as Solar Gadgets bills, flattens the battery in 7.9 h even
+with the dynamo running.
+
+Done last: solid shapes of boiler, chimney and heaters now follow the new model
+(`W13Parts.Solid`, checked with `W13Walk.Run` and `checks/walk.py`); Skin
+Manager's embedded engine and tender paints replaced by the new sheets.
+
+Still to do:
+- Solar Gadgets battery failure above.
+- Ladders: triggers are .56-.70 m deep against .17 m on the Fell, which failed
+  that way. Unproven here; adapt the walking player in the Fell's Fell20Checks.cs.
+- Exploded interior lacks the CUBBY switch; brake detail list shows only the
+  front pair on the leading bogie's rear axle; check both.
+- No control has a highlight part in its prefab (`W13Audit.Run`); check whether
+  CCL adds it.
+- Rerun `model/sight.py` for the sander label. Other shape differences reported
+  by walk.py are not all judged.
+- Tests for paint cans, sand can, radio, licence, spawns, damage, save and
+  reload; `FAULT_LIST.md`; README, CHANGELOG and Startup Visual Guide, which
+  1.2 shipped and this build lacks; START HERE.md and audio credits.
+
 ## 13 December 2026 — Solar Gadgets 1.1.0 compatibility finding
 
 Static inspection of James's supplied SolarGadgets.Game.dll supersedes the

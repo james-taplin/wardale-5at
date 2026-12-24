@@ -52,5 +52,17 @@ public static class W13Parts
                 t.GetComponent<MeshFilter>().sharedMesh=mesh;t.position=root.transform.TransformPoint(new Vector3(0,0,lit?.0015f:0));t.rotation=root.transform.rotation;var s=t.parent.lossyScale;t.localScale=new Vector3(1/s.x,1/s.y,1/s.z);n++;}
             if(n!=4)throw new Exception("Smokebox lens: expected 4 nodes, found "+n);PrefabUtility.SaveAsPrefabAsset(root,path);}finally{PrefabUtility.UnloadPrefabContents(root);}
     }
-    public static void Run(){int code=0;try{Import(Environment.GetEnvironmentVariable("W13_PARTS"));}catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);}
+    // What the player walks on and what dropped things rest on follow the new boiler: its own simplest detail level, plus the chimney and heaters, which had no solid shape before.
+    public static void Solid()
+    {
+        W13Sound.Edit("PROTO5AT_template",root=>{
+            MeshFilter Far(string guid){var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(AssetDatabase.GUIDToAssetPath(guid));return root.GetComponentsInChildren<MeshFilter>(true).First(m=>m.sharedMesh==mesh&&m.GetComponent<MeshRenderer>());}
+            var from=new Dictionary<string,MeshFilter>{{"mc_boiler",Far("50c6562620426f546a55bff351f92cae")},{"mc_chimney",Far("6892ecc53ab92674b8a66c46730830b5")},{"mc_heater_casings",Far("9c4d826c3ebdba34c979acc35b99b600")}};
+            foreach(string group in new[]{"[walkable]","[items]"}){var at=root.transform.Find("[colliders]/"+group);foreach(var f in from){
+                var t=at.Find(f.Key);if(!t){t=new GameObject(f.Key).transform;t.SetParent(at,false);t.gameObject.layer=at.gameObject.layer;t.gameObject.AddComponent<MeshCollider>();}
+                t.SetPositionAndRotation(f.Value.transform.position,f.Value.transform.rotation);var c=t.GetComponent<MeshCollider>();c.convex=false;c.sharedMesh=f.Value.sharedMesh;Debug.Log("W13 solid "+group+" "+f.Key+": "+f.Value.sharedMesh.name+", "+f.Value.sharedMesh.triangles.Length/3+" triangles");}}});
+        AssetDatabase.SaveAssets();
+    }
+    public static void RunSolid(){int code=0;try{Solid();}catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);}
+    public static void Run(){int code=0;try{Import(Environment.GetEnvironmentVariable("W13_PARTS"));Solid();}catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);}
 }
