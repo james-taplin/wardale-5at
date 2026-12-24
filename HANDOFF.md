@@ -23,7 +23,8 @@ rails on top of the tender end in the air. All of it is dealt with in `developme
   47e296c3b32d94928c03d80efbfe10c177d1aadd4c96c0076898b3748d31b603.
 - **Checked outside the game, on that build:** loading, driving, paint, licence, damage and saving 117 of 117; ladders, cab, teleport and reach 83 of 83;
   pictures of the built file match the working files in all three finishes (`W13_MOD=<mod folder> tools/w13.sh render`).
-- **Installed:** NO. The game still has the earlier checkpoint build (ccl_bundle 3c1ff62a…). James was shown the pictures; ask before replacing it.
+- **Installed:** yes, 24 December 2026, at James's word, in the game's `Mods/Wardale 5AT`; every file matches the tested build. The build it replaced
+  (ccl_bundle 3c1ff62a…) is kept whole in `development-1.3/build-1.3-installed-before-20261224` (not in Git).
 - **Committed:** locally.
 - **Pushed, packaged for release, published:** no. **Played:** no.
 
