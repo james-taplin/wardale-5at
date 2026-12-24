@@ -1,0 +1,87 @@
+Flat battery, reload, links and random driving. Build 1.3 test 4, 24 December 2026. Made with tools/w13.sh rehearse; nothing was tested in the game.
+
+== 1.3 test 4: battery runs flat
+pass  battery runs flat, standing, fans on   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.2 bar, 0 km/h
+pass  battery runs flat, standing, fans off   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.0 bar, 0 km/h
+pass  battery runs flat, standing at 4 bar   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 8.4 bar, 0 km/h
+pass  battery runs flat, standing, a small fire   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 16.2 bar, 0 km/h
+pass  battery runs flat, standing, full oil   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.9 bar, 0 km/h
+pass  battery runs flat, starter still running   3 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 19.7 bar, 0 km/h
+pass  battery runs flat, pulling at 40 km/h   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 2.95, 19.2 bar, 70 km/h
+pass  battery runs flat, pulling at 100 km/h   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 3.98, 16.1 bar, 117 km/h
+pass  battery runs flat, pulling at 60 km/h with the starter still running   3 lit main before, 0 lit main two minutes after, MAIN tripped, air 3.28, 17.8 bar, 87 km/h
+pass  battery runs flat, coasting at 60 km/h, regulator shut   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 21.0 bar, 50 km/h
+pass  battery runs flat, damper nearly shut   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.06, 15.2 bar, 0 km/h
+pass  battery runs flat, atomiser a quarter open   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.4 bar, 0 km/h
+pass  battery runs flat, time steps of 5 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.2 bar, 0 km/h
+pass  battery runs flat, time steps of 100 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.3 bar, 0 km/h
+pass  battery runs flat, time steps of 200 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.3 bar, 0 km/h
+
+== 1.3 test 4: recharge, reload, links, package
+pass  every port and breaker named on the engine exists   216 names
+pass  no lost scripts on the engine
+pass  no lost meshes, materials or detail levels on the engine   0
+pass  every port and breaker named on the tender exists   32 names
+pass  no lost scripts on the tender
+pass  no lost meshes, materials or detail levels on the tender   0
+pass  the package does not require Skin Manager   "DVCustomCarLoader", "DVCustomLicenses"
+pass  the vehicle file holds exactly DVRT, DVRT New and Primer   DVRT, DVRT_New, Null
+pass  the picture folder holds nothing but the same three   DVRT_New_engine, DVRT_New_tender, DVRT_engine, DVRT_tender, Null_engine, Null_tender
+pass  nothing else is in the package
+pass  the readme does not offer skins that are being held back
+pass  with the battery flat the dynamo charges it again, MAIN goes back in and the fire stays lit   55.6 Wh in two minutes, MAIN in, fans turning, 0 lit main
+pass  save and reload in steam with a flat battery   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 0.0 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 0.0 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 0.5 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 3.0 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with MAIN out   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 0.0 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 0.0 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 0.5 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 3.0 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+
+== 1.3 test 4: what must still put it out
+pass  flat battery: closing the damper still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: the tender fuel master still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: closing the oil feed still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: closing the atomiser still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: an empty tender still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  the electric starter alone, without steam, does need the battery   4 out
+
+== random driving (the first four sets ran on the same library before log texts were changed)
+      random driving, seeds 100 to 103: 10 minutes, alight 53%, 4 reloads, 5 flat batteries, main flame stopped 4 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 200 to 203: 10 minutes, alight 61%, 5 reloads, 4 flat batteries, main flame stopped 3 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 300 to 303: 10 minutes, alight 46%, 4 reloads, 6 flat batteries, main flame stopped 4 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 400 to 403: 9 minutes, alight 42%, 7 reloads, 3 flat batteries, main flame stopped 4 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 500 to 503: 10 minutes, alight 80%, 5 reloads, 4 flat batteries, main flame stopped 3 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 600 to 603: 10 minutes, alight 74%, 3 reloads, 6 flat batteries, main flame stopped 3 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+      random driving, seeds 700 to 703: 9 minutes, alight 41%, 8 reloads, 3 flat batteries, main flame stopped 3 times for a reason
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+
+== 1.2: battery runs flat
+FAIL  battery runs flat, standing, fans on   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 15.5 bar, 0 km/h
+FAIL  battery runs flat, standing, fans off   0 lit main before, 4 out 0.1 s after, MAIN in, air 0.60, 15.4 bar, 0 km/h
+FAIL  battery runs flat, standing at 4 bar   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 4.5 bar, 0 km/h
+FAIL  battery runs flat, standing, a small fire   0 lit main before, 4 out 0.1 s after, MAIN in, air 2.06, 15.2 bar, 0 km/h
+FAIL  battery runs flat, standing, full oil   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 16.1 bar, 0 km/h
+FAIL  battery runs flat, starter still running   3 lit main before, 4 out 0.3 s after, MAIN in, air 6.88, 16.9 bar, 0 km/h
+FAIL  battery runs flat, pulling at 40 km/h   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 18.2 bar, 43 km/h
+FAIL  battery runs flat, pulling at 100 km/h   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 17.9 bar, 101 km/h
+FAIL  battery runs flat, pulling at 60 km/h with the starter still running   3 lit main before, 4 out 0.2 s after, MAIN in, air 3.44, 19.9 bar, 63 km/h
+FAIL  battery runs flat, coasting at 60 km/h, regulator shut   0 lit main before, 4 out 0.2 s after, MAIN in, air 6.88, 18.4 bar, 59 km/h
+FAIL  battery runs flat, damper nearly shut   0 lit main before, 4 out 0.2 s after, MAIN in, air 0.34, 15.2 bar, 0 km/h
+FAIL  battery runs flat, atomiser a quarter open   0 lit main before, 4 out 0.2 s after, MAIN in, air 3.44, 15.5 bar, 0 km/h
+FAIL  battery runs flat, time steps of 5 ms   0 lit main before, 4 out 0.0 s after, MAIN in, air 7.14, 15.5 bar, 0 km/h
+FAIL  battery runs flat, time steps of 100 ms   0 lit main before, 4 out 1.8 s after, MAIN in, air 5.63, 15.7 bar, 0 km/h
+FAIL  battery runs flat, time steps of 200 ms   0 lit main before, 4 out 4.0 s after, MAIN in, air 4.38, 15.8 bar, 0 km/h
+
+== 1.3 test 3 (installed 24 December), the two reload faults
+FAIL  save and reload in steam with a flat battery   0 out, 15.8 -> 15.8 bar, MAIN out, charge 0.000 MJ
+FAIL  save and reload in steam with MAIN out   0 out, 15.7 -> 15.7 bar, MAIN out, charge 11.981 MJ

@@ -9,8 +9,9 @@ Keep the included DLL and BuiltinPaints folder. The three base paints (DVRT, DVR
 and Primer) are included; remove the obsolete separate Builtin Paints companion
 if it is still installed.
 Fully restart the game after installation. Do not hot-reload the mod.
-The separate Kss brake mod and external 4K paints remain optional.
-Existing saves and skins carry over: the mod and vehicle names are the same.
+The three base paints work with the game's own paint cans, sand can and radio.
+The separate Kss brake mod remains optional. Existing saves carry over.
+Extra skins are being updated for this version and will follow in their own pack.
 
 QUICK START FROM COLD
 Keep the locomotive secured while raising steam. Check that boiler water
@@ -100,14 +101,14 @@ VERSION 1.3
 See CHANGELOG.txt. The rear tender cubby has a water gauge and labelled
 fuel/handbrake controls. Use the CUBBY switch beside the rear cab door for its
 downward-facing light; MAIN must be on.
-The separate Artwork Concept Liveries 4K pack contains two additional finishes
-and fits this version. New parts take their colour from the same sheets.
 Paint the locomotive and tender separately.
 
 BATTERIES
 Engine and tender together hold about 10 kWh: roughly 19 hours of lights at both
 ends, or 6 hours of fans at full, with nothing charging. The DYNAMO carries both
-and still charges.
+and still charges. If the batteries run flat MAIN trips. An established main fire
+carries on as long as it has oil, steam and draught. Open the DYNAMO, give it a
+moment and switch MAIN on again. Lighting a new fire needs the battery.
 
 AUDIO AND COMPATIBILITY
 The hooter sounds one 450 Hz note. At about full pull with 14 bar (200 psi) or more
@@ -118,6 +119,5 @@ at speed. Burner, fan and buzzer sounds are unchanged.
 See AUDIO_CREDITS.txt for where the sounds come from.
 
 Use this locomotive with the current required dependencies. The optional Kss
-brake mod and external skin packs are separate downloads. Realistic Firing
-compatibility is not included.
+brake mod is a separate download. Realistic Firing compatibility is not included.
 VR has not been tested with this version. Report issues with the version, reproduction steps and Player.log.

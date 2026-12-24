@@ -14,6 +14,7 @@ of it has been played: that is James's test.** The checks are listed at the end.
 | A2 | Open cab doors blocked teleporting | 310 of 1,692 aims landed on a door | Fixed |
 | A3 | The main flame died when the battery ran flat | Rehearsal: fire out within seconds | Fixed. A proved flame needs only steam, oil and air |
 | A4 | The fire could go out after a reload | Happened when the tender joined half a second late | Fixed |
+| A6 | A save made in steam with a flat battery, or MAIN off, came back with the fire out | Reload check: failed in 1.2 and in the build of 24 December 11:23 | Fixed in test 4 |
 | A5 | The battery was very small | 1,111 Wh: fans at full for 43 minutes, lights for 129 | Fixed. 10,000 Wh: 6 hours and 19 hours |
 
 ## B. Played wrongly
@@ -111,6 +112,7 @@ All run from `tools/w13.sh`, without starting the game. Results on the test buil
 |---|---|---|---|
 | Loading, driving, paint, licence, damage, saving (`rehearse`) | Fails on A3 to A5, B1, B3, B5, D3 and paint | 117 passed, 0 failed | `rehearsal-1.3-test-2026-12-24.txt`, `rehearsal-release-1.2.txt`, `licence-damage-save-release-1.2.txt` |
 | Ladders, cab, teleport, reach (`unity W13Access.Run`) | 54 passed, 29 failed | 83 passed, 0 failed | `access-1.3-test-2026-12-24.txt`, `access-release-1.2.txt` |
+| Flat battery, reload without power, links, package, random driving (`W13_ONLY=Helper,Flame` and so on) | Fire lost in 15 of 15 | Test 4: all passed, 28 random drives without a fault | `fire-battery-links-1.3-test4-2026-12-24.txt` |
 | Running gear clearance, 96 positions | 10 clashes | 4 left, all bearings and openings | `gear-clearance-*.txt` |
 
 A save made in steam by 1.2 loads in 1.3 and carries on under steam. The paint check stops part-way on 1.2, because one of

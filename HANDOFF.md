@@ -1,5 +1,21 @@
 # Wardale 5AT — current handover
 
+## 24 December 2026, evening — bug sweep: third 1.3 test version
+
+James asked for a bug sweep, whether the fire still goes out with a flat battery, and a package with only DVRT, DVRT New and Primer.
+
+- **Flat battery:** 1.2 lost the fire in all 15 situations tried; 1.3 keeps it in all 15, standing, pulling and coasting, with the battery really empty.
+- **Fault found and fixed** (`Runtime/Wardale5ATBurner.cs`): a save made in steam with a flat battery, or with MAIN off, came back with the
+  fire out when the tender joined at once. Present in the build of 11:23.
+- **Package:** three base paints, no need for Skin Manager. `BuiltinPaints` holds the same three as pictures and is read only if Skin Manager is
+  installed. **Keep it:** without it a loaded cab (39 of 39 surfaces) and doors (36 of 36) keep the old paint when repainted under Skin Manager.
+- **Extra skins are held back** by James until they are reworked and the skin pack is updated. The readme no longer offers them.
+- **New checks:** `W13Flame.cs` (Flame, FlameBack, FlameOut, Fuzz; seeds with `W13_SEED`) and `W13Links.cs`. Record:
+  `evidence/fire-battery-links-1.3-test4-2026-12-24.txt`.
+- **Build:** `development-1.3/build-1.3-test4` (not in Git): the same ccl_bundle as below (47e296c3…), new library
+  (SHA-256 f7fea327dbf58e9f7a5dbda4dacf0c56b4489884ffed88bb46db5c540ed04791), readme and changelog. All checks pass.
+- **Installed:** NO, the game has the build of 11:23. Ask James. **Committed:** locally. **Pushed, published:** no. **Played:** no.
+
 ## 24 December 2026, midday — body, material and paint pass after James's verdict: second 1.3 test version
 
 James looked at the first complete 1.3 test version and found parts of it worse than 1.2: lamp not joined to the boiler, double

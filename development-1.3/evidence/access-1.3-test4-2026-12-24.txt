@@ -1,0 +1,115 @@
+B:/GitHub repo/CCL_5AT/development-1.3/build-1.3-test4/Wardale 5AT
+-- climb
+pass  Cab left: climbs up to the deck   80 of 80, deck 1.40, area top 1.37, slowest 2.0 s
+pass  Cab left: backing down   9 of 9, fastest fall 3.7 m/s 
+pass  Cab left: backing down, looking at the steps   9 of 9, fastest fall 4.1 m/s 
+pass  Cab left: walking off forwards   9 of 9, fastest fall 9.6 m/s 
+pass  Cab left: walking off looking straight down   9 of 9, fastest fall 3.7 m/s 
+pass  Cab right: climbs up to the deck   80 of 80, deck 1.40, area top 1.37, slowest 2.0 s
+pass  Cab right: backing down   9 of 9, fastest fall 3.7 m/s 
+pass  Cab right: backing down, looking at the steps   9 of 9, fastest fall 4.1 m/s 
+pass  Cab right: walking off forwards   9 of 9, fastest fall 9.6 m/s 
+pass  Cab right: walking off looking straight down   9 of 9, fastest fall 3.7 m/s 
+pass  Front left running board: climbs up to the deck   90 of 90, deck 1.88, area top 1.81, slowest 2.5 s
+pass  Front left running board: backing down   9 of 9, fastest fall 3.7 m/s 
+pass  Front left running board: backing down, looking at the steps   9 of 9, fastest fall 3.9 m/s 
+pass  Front left running board: walking off forwards   9 of 9, fastest fall 10.8 m/s 
+pass  Front left running board: walking off looking straight down   9 of 9, fastest fall 3.7 m/s 
+pass  Front right running board: climbs up to the deck   90 of 90, deck 1.88, area top 1.81, slowest 2.5 s
+pass  Front right running board: backing down   9 of 9, fastest fall 3.7 m/s 
+pass  Front right running board: backing down, looking at the steps   9 of 9, fastest fall 3.9 m/s 
+pass  Front right running board: walking off forwards   9 of 9, fastest fall 10.8 m/s 
+pass  Front right running board: walking off looking straight down   9 of 9, fastest fall 3.7 m/s 
+pass  Rear left: climbs up to the deck   90 of 90, deck 3.02, area top 2.99, slowest 3.6 s
+pass  Rear left: backing down   9 of 9, fastest fall 3.9 m/s 
+pass  Rear left: backing down, looking at the steps   9 of 9, fastest fall 4.1 m/s 
+pass  Rear left: walking off forwards   9 of 9, fastest fall 13.7 m/s 
+pass  Rear left: walking off looking straight down   9 of 9, fastest fall 3.9 m/s 
+pass  Rear right: climbs up to the deck   90 of 90, deck 3.02, area top 2.99, slowest 3.7 s
+pass  Rear right: backing down   9 of 9, fastest fall 3.9 m/s 
+pass  Rear right: backing down, looking at the steps   9 of 9, fastest fall 4.0 m/s 
+pass  Rear right: walking off forwards   9 of 9, fastest fall 13.7 m/s 
+pass  Rear right: walking off looking straight down   9 of 9, fastest fall 3.9 m/s 
+pass  Vestibule to tank top: climbs up to the deck   90 of 90, deck 3.74, area top 3.70, slowest 2.5 s
+pass  Vestibule to tank top: backing down   9 of 9, fastest fall 1.2 m/s 
+pass  Vestibule to tank top: backing down, looking at the steps   9 of 9, fastest fall 1.2 m/s 
+pass  Vestibule to tank top: walking off forwards   9 of 9, fastest fall 14.9 m/s 
+pass  Vestibule to tank top: walking off looking straight down   9 of 9, fastest fall 1.2 m/s 
+-- cab
+pass  teleporting in: stands on the cab floor   aimed (0.00, 1.40, -3.55), feet at (0.00, 1.40, -3.55)
+pass  walls, floor and closed doors hold the player in   0 escapes in 240 walks 
+        room to stand: x -1.10..1.11, z -4.81..-2.98, 332 squares of 10 cm
+        ...........................  z -2.6
+        ...........................  z -2.7
+        ...........................  z -2.8
+        ...........................  z -2.9
+        .............######........  z -3.0
+        .............#####.........  z -3.1
+        ............#######........  z -3.2
+        ............#######........  z -3.3
+        ..##...#############...##..  z -3.4
+        ..#######################..  z -3.5
+        ..######..###############..  z -3.6
+        ..###.###################..  z -3.7
+        ..#######################..  z -3.8
+        ..##.#####.##############..  z -3.9
+        ..#######################..  z -4.0
+        ..#######################..  z -4.1
+        ..####.###.##.###########..  z -4.2
+        ..##.#######..##.########..  z -4.3
+        ..##..#########.#########..  z -4.4
+        ..###.###################..  z -4.5
+        ..########.###########.##..  z -4.6
+        ........#################..  z -4.7
+        ..........###############..  z -4.8
+        ...........................  z -4.9
+        ...........................  z -5.0
+pass  can stand at both sides of the cab
+pass  walks through the rear door onto the tender and back   18 of 18 
+-- teleport
+pass  one place to teleport to, under [cab]
+pass  pointing at the cab from outside selects it, doors closed   1692 of 1692
+pass  pointing at the cab from outside selects it, doors open   1692 of 1692
+-- reach
+pass  interior/Control atomiser: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control battery_breaker: can be pointed at   100% from (0.85, 2.77, -4.30)
+pass  interior/Control blowdown: can be pointed at   100% from (-0.85, 2.35, -3.50)
+pass  interior/Control blower: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control brake_cutout: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control brake_release: can be pointed at   84% from (0.45, 2.35, -4.30)
+pass  interior/Control cab_light: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control compressor: can be pointed at   84% from (-0.45, 2.77, -4.30)
+pass  interior/Control CUBBY: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control cylinder_cocks: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control damper: can be pointed at   100% from (-0.85, 2.77, -3.90)
+pass  interior/Control dynamo: can be pointed at   84% from (-0.45, 2.77, -4.30)
+pass  interior/Control feed_pump: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Control handbrake: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control headlight_front: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control ignition_spray: can be pointed at   100% from (-0.45, 2.77, -3.50)
+pass  interior/Control independent_brake: can be pointed at   100% from (-0.85, 2.35, -3.50)
+pass  interior/Control lubricator: can be pointed at   84% from (0.00, 2.77, -4.30)
+pass  interior/Control oil_burner: can be pointed at   100% from (0.00, 2.77, -3.50)
+pass  tender_interactables/Control oil_master: can be pointed at   100% from (0.00, 2.80, -5.70)
+pass  interior/Control regulator: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control reverser: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control sander: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Control tender_handbrake: can be pointed at   100% from (0.00, 2.80, -5.70)
+pass  interior/Control train_brake: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control warning_buzzer: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control whistle: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control wipers: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable battery_door_LF: can be pointed at   100% from (-2.10, 1.10, -9.40)
+pass  tender_interactables/Openable battery_door_RF: can be pointed at   100% from (2.10, 1.10, -9.40)
+pass  interactables/Openable door_L: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable door_R: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable electrical_cabinet_door: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable oil_door_L: can be pointed at   100% from (-2.10, 1.10, -4.40)
+pass  tender_interactables/Openable oil_door_R: can be pointed at   100% from (2.10, 1.10, -4.40)
+pass  interactables/Openable rear_door: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable roof_hatch: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable water_lid_F: can be pointed at   100% from (0.00, 4.60, -12.60)
+pass  tender_interactables/Openable water_lid_R: can be pointed at   100% from (0.00, 4.60, -12.60)
+pass  interactables/Slider: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Slider: can be pointed at   100% from (-0.85, 2.77, -3.50)
+83 passed, 0 failed

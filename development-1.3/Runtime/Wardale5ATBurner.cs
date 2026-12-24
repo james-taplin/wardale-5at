@@ -93,7 +93,7 @@ namespace Wardale5AT
                     var declared = old.InstantiateImplementation().GetAllPorts().Select(p => p.id).ToArray();
                     if (!declared.Contains(ComponentId + ".EXT_IN") ||
                         OutputNames.Any(n => !declared.Contains(ComponentId + "." + n)))
-                        throw new InvalidOperationException("5AT bundle lacks the 0.9.8 burner placeholder ports.");
+                        throw new InvalidOperationException("5AT bundle lacks the burner placeholder ports.");
                     var boiler = prefab.GetComponentsInChildren<BoilerDefinition>(true).Single(d => d.ID == "boiler");
                     var replacement = old.gameObject.AddComponent<BurnerDefinition>();
                     replacement.ID = ComponentId;
@@ -104,12 +104,12 @@ namespace Wardale5AT
                     installed++;
                 }
                 if (installed == 0) throw new InvalidOperationException("No 5AT locomotive variant was found.");
-                entry.Logger.Log("Registered 0.9.8 burner controller in " + installed + " native locomotive simulation prefab(s).");
+                entry.Logger.Log("Registered the burner controller in " + installed + " native locomotive simulation prefab(s).");
                 return true;
             }
             catch (Exception error)
             {
-                entry.Logger.Error("5AT burner registration failed; do not operate this candidate: " + error);
+                entry.Logger.Error("5AT burner registration failed; the locomotive cannot be fired: " + error);
                 return false;
             }
         }
@@ -360,7 +360,10 @@ namespace Wardale5AT
                 // the first boiler tick. The derived airflow follows its native
                 // exhaust source one tick later. Give those readouts at most
                 // two ticks to publish before evaluating a saved hot flame.
-                bool supplyReady = main.State && aux.State && Read("CHARGE_AMOUNT") > .000001f &&
+                // A saved main flame needs no electricity, so a flat battery or an
+                // open MAIN must not cut this wait short: it put the fire out.
+                bool electric = main.State && aux.State && Read("CHARGE_AMOUNT") > .000001f;
+                bool supplyReady = (electric || resumeMain || inferLegacyMain) &&
                     Read("FUEL_MASTER") >= .5f && Read("FUEL_AMOUNT") > .00001f && Read("BROKEN") < .5f;
                 if (supplyReady && (Read("PRESSURE") <= 0 || Read("TEMPERATURE") <= 0 || Read("COMBUSTION_AIR") <= 0))
                 {

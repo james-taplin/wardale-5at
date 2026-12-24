@@ -27,6 +27,7 @@ solid shapes follow the new boiler
 working
 main flame no longer goes out when the battery does
 fire survives save and reload when the tender joins late
+fire survives save and reload with a flat battery or main switched off
 batteries nine times larger
 wheels can be damaged and repaired on engine and tender and machinery on the engine
 engine and tender are no longer cleared away as unused

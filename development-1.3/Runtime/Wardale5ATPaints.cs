@@ -85,7 +85,7 @@ namespace Wardale5AT
                         reload.Invoke(null, new object[] { legacy, true });
                         ownsPaints = false;
                     }
-                    entry.Logger.Log("The legacy Builtin Paints companion supplies the 2K paints. It is redundant with 0.9.7; remove it on the next clean update.");
+                    entry.Logger.Log("The legacy Builtin Paints companion supplies the 2K paints. It is no longer needed; please remove it.");
                     return;
                 }
                 int count = (int)reload.Invoke(null, new object[] { entry, true });
