@@ -6,7 +6,7 @@
 - **ZIP:** `Wardale_5AT_1.3.0.zip`, SHA-256 816d016760b9a5d022ad7f2849df4033e174cf53ddc65e8e98aa0fc011732a0a, kept in `deliveries/5AT Nexus Release 1.3.0` (not in Git).
 - **Contents:** `build-1.3-test4` with only Info.json (1.3.0), README, CHANGELOG and AUDIO_CREDITS changed; same bundle and library.
   All checks repeated on the unpacked ZIP: 0 failed.
-- **Installed in the game:** still `build-1.3-test4`, which calls itself 1.3. **Played:** no log of a drive with it yet.
+- **Installed in the game:** 1.3.0 from the released ZIP, 24 December 2026, at James's word, for James to test. **Played:** not yet.
 - **Paused by James:** the extra skins. Proposed, not decided: one new strong AO bake of the whole locomotive first, then one pack of six
   (four Wardale/DVRT, two Concept), dropping the four SOL skins. New parts already have their own AO in the model; kept 1.2 parts use the old maps.
 
