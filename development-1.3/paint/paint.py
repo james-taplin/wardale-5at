@@ -77,12 +77,12 @@ else:
         coat((74, 50, 26), brass * (.30 + .6 * (1 - A)) * S(.3, .7, mid), .34, .8); coat((62, 52, 42), steel * (1 - A) * .5, .3, .6); coat((58, 52, 46), black * (1 - floor) * S(.45, .75, mid) * .36 * up, .12); sm = np.clip(sm * (.74 + .52 * fine), .03, .9); height = -.25 * chip + .06 * noise(55, 9)
     if FINISH == 'Null':
         tone = 137 + 14 * (wide - .5) + 8 * (fine - .5); prime = np.clip(wall + green + black * shell * (1 - floor) + black * (~shell), 0, 1) * (1 - z['seat']); coat(np.stack([tone, tone, tone * 1.03], 1).astype(np.float32) / 255, prime, .33, 0); fill = fbm(4.2, 81, 5); spot = S(.585, .600, fill); coat((183, 166, 148), prime * spot, .12, 0); coat((96, 92, 88), prime * .4 * (1 - A), .2); coat((150, 148, 146), prime * S(.35, .6, E) * S(.5, .62, mid) * .5, .5, .8); height = .16 * spot * prime + .05 * fine
-# ---- back to a sheet; unused pixels keep the old zones in the new colours, then edges are bled outwards
+# ---- back to a sheet; unused pixels keep the old zones in the new colours, then edges are bled outwards, never into a patch of another colour (small parts such as gauge rings sit on a single pixel)
 def sheet(v, fallback):
     a = np.array(fallback, np.float32); a[on] = v; have = on.copy()
     for _ in range(10):
         s = np.zeros_like(a); n = np.zeros(on.shape, np.float32)
-        for q in ((0, 1), (0, -1), (1, 0), (-1, 0)): h = np.roll(have, q, (0, 1)); s += np.roll(a, q, (0, 1)) * h[..., None]; n += h
+        for q in ((0, 1), (0, -1), (1, 0), (-1, 0)): h = np.roll(have, q, (0, 1)) & (np.abs(np.roll(old[..., :3], q, (0, 1)) - old[..., :3]).max(2) < .10); s += np.roll(a, q, (0, 1)) * h[..., None]; n += h
         f = ~have & (n > 0); a[f] = s[f] / n[f][:, None]; have |= f
     return a
 lut = old[..., :3].reshape(-1, 3); q = (O * 15.99).astype(int); key = q[:, 0] * 256 + q[:, 1] * 16 + q[:, 2]; cnt = np.bincount(key, minlength=4096).astype(np.float32); full = np.c_[rgb, me, sm]; mean = np.stack([np.bincount(key, full[:, i], 4096) for i in range(5)], 1) / np.maximum(cnt, 1)[:, None]

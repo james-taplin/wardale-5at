@@ -71,11 +71,16 @@ public static class W13Look
     {
         int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);string sheets=Env("W13_PAINTS");if(sheets!=null){W13Paint.Report();W13Paint.Apply(sheets);}EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));
             foreach(string paint in Env("W13_PAINT","").Split(',')){
-                if(stage)Object.DestroyImmediate(stage);stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");if(paint!="")Wear(stage,Pack,paint);
+                if(stage)Object.DestroyImmediate(stage);stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");if(paint.StartsWith("skin:"))Skin(stage,paint.Substring(5));else if(paint!="")Wear(stage,Pack,paint);
                 foreach(var hide in (Env("W13_HIDE","")).Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries))foreach(var t in stage.GetComponentsInChildren<Transform>(true))if(System.Text.RegularExpressions.Regex.IsMatch(PathOf(t),hide))t.gameObject.SetActive(false);
-                Shoot(Env("W13_PAINT","").Contains(",")?Path.Combine(Env("W13_OUT"),paint):Env("W13_OUT"),Env("W13_VIEWS"));}
+                Shoot(Env("W13_PAINT","").Contains(",")?Path.Combine(Env("W13_OUT"),Path.GetFileName(paint.Replace("skin:",""))):Env("W13_OUT"),Env("W13_VIEWS"));}
             Debug.Log("W13LOOK rendered");
         }catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);
+    }
+    /// A Skin Manager skin on its DVRT base: <folder>_engine and <folder>_tender hold sheets named like the ones they replace.
+    static void Skin(GameObject root,string folder)
+    {
+        Wear(root,Pack,"DVRT");var done=new Dictionary<Material,Material>();foreach(var r in root.GetComponentsInChildren<Renderer>(true)){var m=r.sharedMaterials;for(int i=0;i<m.Length;i++){if(!m[i]||!m[i].name.EndsWith("_surface"))continue;Material to;if(!done.TryGetValue(m[i],out to)){to=new Material(m[i]);foreach(var slot in new[]{"_MainTex","_MetallicGlossMap","_BumpMap"}){var t=m[i].GetTexture(slot);if(!t)continue;foreach(var half in new[]{"_engine/","_tender/"}){var f=folder+half+t.name+".png";if(File.Exists(f)){var n=new Texture2D(2,2,TextureFormat.RGBA32,true,slot!="_MainTex");n.LoadImage(File.ReadAllBytes(f));to.SetTexture(slot,n);Debug.Log("W13LOOK skin "+Path.GetFileName(folder)+" "+t.name);}}}done[m[i]]=to;}m[i]=to;}r.sharedMaterials=m;}
     }
     /// The same swap the game makes: only what stands on a paint list changes.
     public static int Wear(GameObject root,CCL.Types.CustomCarPack pack,string paint)
