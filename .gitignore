@@ -3,6 +3,7 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/LICENSE
 !/*.md
 !/README.txt
 !/CAB_TEXTURE_SESSION_BRIEF.txt
