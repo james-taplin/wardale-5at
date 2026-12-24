@@ -1,6 +1,22 @@
 # Wardale 5AT — current handover
 
-## 24 December 2026 — 1.3 test version installed, work unfinished
+## 24 December 2026, later — 1.3 test version complete, waiting for James
+
+Source: `development-1.3`. Faults, fixes and what is open: `development-1.3/FAULT_LIST.md`. Pictures: `development-1.3/evidence/after`.
+
+- **Built:** yes, 24 December 08:14. ccl_bundle SHA-256
+  b023a260da2c0609c5913df7ee1db7df0fe31463e0224117580ae625da255d9e. Kept in `development-1.3/build-1.3-test` (not in Git).
+- **Checked outside the game:** loading, driving, paint, licence, damage and saving 117 of 117; ladders, cab, teleport and reach 83 of 83.
+- **Installed:** NO. The game still has the earlier checkpoint build described in the next entry. Ask James before replacing it.
+- **Committed:** locally. **Pushed, packaged for release, published:** no.
+- **Played:** no. James does all testing in the game.
+
+Decisions by James: battery left alone, the Solar Gadgets drain is theirs to fix. Doors and controls that keep their old
+paint with Skin Manager are to be fixed in Dad's Toolbox, not here; brief in `development-1.3/BRIEF_TOOLBOX_REPAINT.md`.
+
+Next: James's yes to install, then his test. What he finds decides the rest. VR needs a headset.
+
+## 24 December 2026 — 1.3 checkpoint installed (superseded above; its to-do list is done or decided)
 
 James asked for an immediate install partway through the audit. Source:
 `development-1.3` (1.2 release untouched). Built and copied to the game's

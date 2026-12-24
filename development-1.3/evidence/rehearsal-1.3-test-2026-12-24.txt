@@ -1,0 +1,188 @@
+Build of 24 December 2026, 08:14. Each check once.
+117 passed, 0 failed
+
+== Loading and driving
+Custom Car Loader 1.0.0.0, game code from B:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data/Managed
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+Wardale 5AT 1.3, PROTO5AT + PROTO5AT_tender, made with CCL 3.1.9
+pass  pack, vehicles, liveries, display and page (11): all settings of 11 parts survive loading
+pass  the file opens
+pass  CCL finds the 3 paints
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT body: all settings of 419 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: 776 parts become the game's own, all 835 links between them kept
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT sounds: all settings of 76 parts survive loading
+pass  PROTO5AT sounds: 40 parts become the game's own, all 25 links between them kept
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT_tender: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 191 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  CCL's own check of 97 parts at load
+      fields CCL has to refill from text: AnalogSetValueJoystickInputProxy.action, BaseControlsOverriderProxy.neutralStateSetters, ButtonProxy.handPosesOverride, ButtonSetValueFromAxisInputProxy.useAction, CatalogPage.DiagramExtras, CatalogPage.EaseOfOperation, CatalogPage.Hauling, CatalogPage.LoadFlat, CatalogPage.LoadIncline, CatalogPage.LoadInclineWet, CatalogPage.Maintenance, CatalogPage.Nickname, CatalogPage.PageName, CatalogPage.Shunting, CatalogPage.TechList, ConfigurableFunctionDefinitionProxy.outReadOut, ConfigurableFunctionDefinitionProxy.readers, ConfigurableMultiplierDefinitionProxy.aReader, ConfigurableMultiplierDefinitionProxy.bReader, ConfigurableMultiplierDefinitionProxy.mulReadOut, ConfigurablePortDefinitionProxy.port, ConfigurablePortsDefinitionProxy.Ports, ConstantMultiplierOffsetDefinition.Input, ConstantMultiplierOffsetDefinition.Output, CustomCarType.brakes, CustomCarType.damage, CustomCarType.NameTranslations, CustomCarVariant.DemonstratorPartName, CustomCarVariant.DemonstratorPartNameShort, CustomCarVariant.LocoSpawnGroups, CustomCarVariant.NameTranslations, CylinderCockParticlePortReaderProxy.cylinderSetups, ExplosionModelHandlerProxy.gameObjectSwaps, ExplosionModelHandlerProxy.materialSwaps, FuseControllerDefinitionProxy.controllingPort, HeadlightProxy.beamData, IndependentFusesDefinitionProxy.fuses, LampLogicDefinitionProxy.inputReader, LeverProxy.handPosesOverride, ManualOilingPointsDefinitionProxy.oilingPoints, MaterialGrabber.Replacements, MaterialGrabberRenderer.Replacements, MaterialSet.Replacements, MouseScrollKeyboardInputProxy.scrollAction, MultipleFuseLogicDefinition.OutputFuse, MultiplePortDecoderEncoderDefinitionProxy.inputPorts, MultiplePortDecoderEncoderDefinitionProxy.outputPort, MultiplePortDecoderEncoderDefinitionProxy.values, MultiplePortSumDefinitionProxy.inputs, MultiplePortSumDefinitionProxy.output, PaintSubstitutions.Substitutions, ParticlesPortReadersControllerProxy.particleColorPortReaders, ParticlesPortReadersControllerProxy.particlePortReaders, PhysicsForceKeyboardInputProxy.applyAction, PoweredWheelRotationViaAnimationProxy.animatorSetups, PowerFunctionDefinitionProxy.input, PowerFunctionDefinitionProxy.output, PullerProxy.handPosesOverride, Screw.handPosesOverride, SimConnectionsDefinitionProxy.connections, SimConnectionsDefinitionProxy.portReferenceConnections, SoundGrabber.Replacements, ToggleSwitchProxy.handPosesOverride, ToggleSwitchUseKeyboardInputProxy.useAction, ToggleValueKeyboardInputProxy.useAction, TrainCarCustomizationProxy.Ports, VanillaHUDLayout.CustomHUDSettings, WheelProxy.handPosesOverride, WheelslipSparksControllerProxy.wheelSparks
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  nothing complains about the 5AT's own library
+      PROTO5AT parts that stay CCL's own: CopyVanillaAudioSystem x16, CoupledAttachmentTag x2, ExtraBrakeRenderers x1, GenerateSightGlass x4, Ladder x4, ServiceCollider x1
+      PROTO5AT_tender parts that stay CCL's own: CoupledAttachmentTag x1, ExtraBrakeRenderers x1, Ladder x3, ServiceCollider x1
+pass  the game's simulation controller is there
+      not used by this loco: controlsBlocker, gearShiftingController, coalPile, remoteController
+      controls this loco does not have: headlightsRear, starter, cabLight, indCabLight, wipers, car
+      PROTO5AT: IndicatorPortReadersController 2
+      PROTO5AT: AnimatorPortReadersController 2
+      PROTO5AT: PositionSyncProviderController 6
+      PROTO5AT: EnvironmentDamageController 1
+      PROTO5AT: CoupledAttachmentController 2
+      PROTO5AT_interior: InteractablesKeyboardControl 43
+      PROTO5AT_interior: InteractablePortFeedersController 23
+      PROTO5AT_interior: InteractableFuseFeedersController 1
+      PROTO5AT_interior: IndicatorPortReadersController 23
+      PROTO5AT_interactables: DoorsAndWindowsController 6
+      PROTO5AT_interactables: InteractablesKeyboardControl 3
+      PROTO5AT_interactables: InteractablePortFeedersController 6
+      PROTO5AT_interactables: IndicatorPortReadersController 7
+      PROTO5AT_interactables: PositionSyncConsumerController 6
+      PROTO5AT_interactables: OilingPointsPortController 6
+      PROTO5AT_interactables: HandbrakeFeedersController 1
+      PROTO5AT_tender: IndicatorPortReadersController 1
+      PROTO5AT_tender: CoupledAttachmentController 1
+      PROTO5AT_tender_interactables: InteractablesKeyboardControl 3
+      PROTO5AT_tender_interactables: InteractablePortFeedersController 1
+      PROTO5AT_tender_interactables: HandbrakeFeedersController 1
+pass  PROTO5AT: 154 simulation parts in order
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (304 ports, 9 fuses)
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  a new loco stands cold and switched off
+pass  cold start: purge, ignition and a proved starter flame   4.3 s, 3 lit
+pass  steam to 3 bar on the starter   106.3 s, battery 99.9%
+pass  the main burner lights, and stays lit when the starter is switched off   0 lit main
+pass  working pressure   365.9 s from cold; battery 99.9% after the start, 100.0% now with the dynamo running
+pass  the safety valves hold   21.2 bar
+pass  nothing complains during a start
+pass  injector fills the boiler and stops   74.6% to 77.0% in 30 s
+pass  save and reload with a hot main flame   pressure 21.2 -> 21.1, water 76.9% -> 76.7%, 0 lit main
+pass  save and reload with a hot main flame, tender joining half a second later   pressure 21.2 -> 21.1, water 76.9% -> 76.7%, 0 lit main
+pass  MAIN, the only switched breaker, cuts every electrical load   693 W with everything on
+pass  a proved main flame does not need the battery   0 lit main
+pass  a shut damper puts the fire out   4 out
+pass  it stays out, and a fresh start lights it again   3 lit main
+pass  the tender fuel master shuts everything off   4 out
+pass  nothing complains about breakers, fuel and air
+pass  low water shuts the burner down   60.0% water, 4 out
+pass  the batteries last a long shift of lights and two hours of fans   engine and tender hold 10000 Wh: lights at both ends 1163 min (515 W), fans on full 381 min (1563 W), MAIN on and nothing else 349.1 h (15 W)
+      for information, not a fault of the 5AT: Solar Gadgets 1.1.0 bills this battery four times over, about 6 kW at its default setting; with the dynamo running that leaves it flat in 7.9 h
+pass  the dynamo carries lights and fans and still charges   +35404 W over
+pass  350 tonnes on the level: 10 km/h at 13.3 s, 30 km/h at 35.0 s, 60 km/h at 74.2 s, 90 km/h at 127.0 s, 120 km/h at 208.6 s   then 149.1 km/h, 11.3 bar, exhaust 3.9, 28.1 beats/s, water 60.6%, 0 lit main
+pass  nothing complains on the road
+      exhaust pressure, bar absolute, at full regulator by km/h, then 10: 12.9, 30: 15.1, 60: 9.4, 90: 6.7, 120: 5.4, regulator 50%: 3.34, regulator 25%: 1.59, regulator 0%: 0.33, coasting: 0.33 at 27.5 beats/s
+pass  the hooter breaks into its overtone only at full pull with 14 bar or more on the gauge   full pull at 12.0 bar 0.80, most of a pull at 14.3 bar 0.80, full pull 1.00 (overtone from .89)
+
+== Paint
+pass  a new engine wears DVRT New   6 painted areas, 274 surfaces
+pass  engine painted Null all over   0 of 274 wrong
+pass  engine painted DVRT all over   0 of 274 wrong
+pass  engine painted DVRT_New all over   0 of 274 wrong
+pass  the game's radio and cans accept DVRT, DVRT New and Primer on the engine
+pass  no painted part of the engine is forgotten
+pass  a new tender wears DVRT New   2 painted areas, 50 surfaces
+pass  tender painted Null all over   0 of 50 wrong
+pass  tender painted DVRT all over   0 of 50 wrong
+pass  tender painted DVRT_New all over   0 of 50 wrong
+pass  the game's radio and cans accept DVRT, DVRT New and Primer on the tender
+pass  no painted part of the tender is forgotten
+pass  the game's own paint code has no complaints
+      for information, not a fault of the 5AT: Skin Manager 4.2.0.0 repainting while the cab and doors are loaded. Surfaces still in the old paint: Skin Manager alone / with the installed Dad's Toolbox / with the paint lists kept
+      DVRT_New swaps 5AT_engine_surface -> 5AT_engine_surface, 5AT_tender_surface -> 5AT_tender_surface, 5AT_cab_surface -> 5AT_cab_surface
+      DVRT swaps 5AT_engine_surface -> 5AT_engine_surface, 5AT_tender_surface -> 5AT_tender_surface, 5AT_cab_surface -> 5AT_cab_surface
+      Null swaps 5AT_engine_surface -> SOL_Sandblasted_engine, 5AT_tender_surface -> SOL_Sandblasted_tender, 5AT_cab_surface -> 5AT_cab_surface
+      engine DVRT_New -> Null: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine DVRT_New -> skin A: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      engine DVRT_New -> skin B: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      engine Null -> DVRT_New: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine Null -> skin A: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine Null -> skin B: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine skin A -> DVRT_New: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      engine skin A -> Null: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine skin A -> skin B: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      engine skin B -> DVRT_New: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      engine skin B -> Null: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 12 / 12 / 0 of 36
+      engine skin B -> skin A: body 0 / 0 / 0 of 199, cab 0 / 0 / 0 of 39, doors 0 / 0 / 0 of 36
+      material names Skin Manager does not know on this vehicle: 5AT_tender_surface, SOL_Sandblasted_engine, SOL_Sandblasted_tender
+      tender DVRT_New -> Null: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender DVRT_New -> skin A: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      tender DVRT_New -> skin B: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      tender Null -> DVRT_New: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender Null -> skin A: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender Null -> skin B: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender skin A -> DVRT_New: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      tender skin A -> Null: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender skin A -> skin B: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      tender skin B -> DVRT_New: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      tender skin B -> Null: body 0 / 0 / 0 of 29, doors 21 / 21 / 0 of 21
+      tender skin B -> skin A: body 0 / 0 / 0 of 29, doors 0 / 0 / 0 of 21
+      material names Skin Manager does not know on this vehicle: 5AT_engine_surface, 5AT_cab_surface, SOL_Sandblasted_engine, SOL_Sandblasted_tender
+pass  Skin Manager has no complaints
+pass  the six paints handed to Skin Manager look like the built-in ones
+
+== Licence, controls, damage, saving
+pass  the licence mod reads the licence the locomotive asks for   "WARDALE5AT", $75000; tender asks for ""
+pass  the licence has a picture   256 x 256
+pass  no other installed mod uses that licence name
+pass  the mod asks for CCL and Custom Licenses; Skin Manager is optional
+      prices: engine 30000, tender 30000
+pass  waits on tracks the game knows   CitySouth with PROTO5AT_tender; CityWest with PROTO5AT_tender
+pass  nothing complains about licence and spawns
+pass  all 41 controls light up when a hand comes near   0 do not
+pass  engine wheels and machinery can be damaged and repaired   body 8000, wheels 2000, machinery 2500
+pass  tender wheels can be damaged and repaired   body 8000, wheels 1000, machinery 0
+pass  engine damage reaches the game's damage part   steamEngine.GENERATED_MECHANICAL_DAMAGE, oilingPoints.MECHANICAL_DAMAGE; body: 
+      after oiling: lubricator 100.0%, lowest cup 100.0%
+pass  running without oil wears the machinery, running with oil hardly does   half a minute at 100 km/h: 101.40 with oil, 1062.3 without
+pass  nothing complains about damage
+pass  save and reload: pressure, water, fire, battery and breakers come back
+      controls after a reload: blower.EXT_IN 0.40 -> 0.00, reverser.CONTROL_EXT_IN 0.90 -> 0.50, throttle.EXT_IN 0.30 -> 0.00
+pass  two minutes after a reload it is still in steam   17.5 bar, 0 lit main
+pass  nothing complains about saving
+pass  a save made in steam with the older version carries on   17.5 bar, water 81.8%, battery 96.2%, 0 lit main
+pass  the older save loads without complaint

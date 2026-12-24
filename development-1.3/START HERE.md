@@ -1,6 +1,16 @@
-# Wardale 5AT 1.2 — editable source
+# Wardale 5AT 1.3 — work in progress
 
-This is the source distribution for JimTaplin's Wardale 5AT 1.2 locomotive and tender. It is for editing, not installation through Unity Mod Manager.
+This is the 1.2 source carried forward to 1.3. The 1.2 release itself is untouched in `../source-release-1.2`.
+
+- **What was wrong and what was done:** `FAULT_LIST.md`
+- **Where things stand:** the top entry of `../HANDOFF.md`
+- **Where the numbers come from:** `MEASUREMENTS.md`
+- **Build, test and draw:** `tools/w13.sh` (run it without arguments for a list). `Build.ps1` still works.
+- **New shapes** come from `Model/*.py` and are placed by `UnityProject/Assets/Editor/W13Parts.cs`. **Paint** comes from `paint/`, **sound** from
+  `audio/`, **catalogue pages** from `page/`. `Model/Wardale 5AT 1.2.blend` does not contain the 1.3 shapes.
+- `W13_ONLY=Helper,Paints` (or `Helper,Drive`, or `Helper,Extras,Care`) before `tools/w13.sh rehearse` runs one part of the test, so parts can run side by side.
+
+The rest of this page was written for 1.2 and still holds.
 
 ## Open the part you want to change
 

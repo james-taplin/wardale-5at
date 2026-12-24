@@ -1,0 +1,143 @@
+C:/Users/USER/AppData/Local/Temp/w5at/rel12/Wardale 5AT
+-- climb
+FAIL  Cab left: climbs up to the deck   60 of 80, deck 1.40, area top 1.47, slowest 2.1 s
+        side 0.00 turn 20 look -30 fps 60: highest 1.47, ended (-1.50, 1.47, -4.72) grabs 1 drops 0
+        side 0.00 turn 20 look 0 fps 60 run: highest 1.47, ended (-1.49, 1.47, -4.73) grabs 1 drops 0
+        side 0.15 turn 20 look -30 fps 60: highest 1.47, ended (-1.50, 1.47, -4.73) grabs 1 drops 0
+        side 0.15 turn 20 look 0 fps 60 run: highest 1.47, ended (-1.49, 1.47, -4.72) grabs 1 drops 0
+FAIL  Cab left: backing down   0 of 9, fastest fall 0.0 m/s stayed at (-1.45, 1.10, -4.40) on the ladder
+FAIL  Cab left: backing down, looking at the steps   0 of 9, fastest fall 0.0 m/s stayed at (-1.45, 1.09, -4.40) on the ladder
+pass  Cab left: walking off forwards   9 of 9, fastest fall 9.8 m/s 
+FAIL  Cab left: walking off looking straight down   0 of 9, fastest fall 0.0 m/s stayed at (-1.45, 1.10, -4.40) on the ladder
+FAIL  Cab right: climbs up to the deck   60 of 80, deck 1.40, area top 1.47, slowest 2.1 s
+        side -0.15 turn -20 look -30 fps 60: highest 1.47, ended (1.50, 1.47, -4.72) grabs 1 drops 0
+        side -0.15 turn -20 look 0 fps 60 run: highest 1.47, ended (1.49, 1.47, -4.73) grabs 1 drops 0
+        side 0.00 turn -20 look -30 fps 60: highest 1.47, ended (1.50, 1.47, -4.72) grabs 1 drops 0
+        side 0.00 turn -20 look 0 fps 60 run: highest 1.47, ended (1.49, 1.47, -4.72) grabs 1 drops 0
+FAIL  Cab right: backing down   0 of 9, fastest fall 0.0 m/s stayed at (1.42, 1.27, -4.49) on the ladder
+FAIL  Cab right: backing down, looking at the steps   0 of 9, fastest fall 0.0 m/s stayed at (1.42, 1.27, -4.49) on the ladder
+pass  Cab right: walking off forwards   9 of 9, fastest fall 9.8 m/s 
+FAIL  Cab right: walking off looking straight down   0 of 9, fastest fall 0.0 m/s stayed at (1.42, 1.27, -4.49) on the ladder
+FAIL  Front left running board: climbs up to the deck   50 of 90, deck 1.88, area top 1.99, slowest 2.6 s
+        side -0.15 turn -20 look -30 fps 60: highest 0.55, ended (2.96, -0.25, 8.36) grabs 1 drops 1
+        side 0.00 turn -20 look -30 fps 60: highest 1.46, ended (2.99, -0.25, 8.30) grabs 1 drops 1
+        side 0.00 turn 20 look -30 fps 60 run: highest 0.84, ended (-1.58, -0.25, 1.36) grabs 1 drops 1
+        side 0.15 turn 20 look -30 fps 60: highest 1.27, ended (-1.52, -0.25, 1.35) grabs 1 drops 1
+FAIL  Front left running board: backing down   3 of 9, fastest fall 2.9 m/s stayed at (-1.50, 1.65, 6.22) on the ladder
+FAIL  Front left running board: backing down, looking at the steps   3 of 9, fastest fall 3.9 m/s stayed at (-1.50, 1.65, 6.22) on the ladder
+pass  Front left running board: walking off forwards   9 of 9, fastest fall 11.2 m/s 
+FAIL  Front left running board: walking off looking straight down   3 of 9, fastest fall 3.0 m/s stayed at (-1.50, 1.64, 6.22) on the ladder
+FAIL  Front right running board: climbs up to the deck   50 of 90, deck 1.88, area top 1.99, slowest 2.6 s
+        side -0.15 turn -20 look -30 fps 60: highest 1.27, ended (1.52, -0.25, 1.35) grabs 1 drops 1
+        side -0.15 turn 20 look -30 fps 60 run: highest 0.73, ended (-6.89, -0.25, 9.79) grabs 1 drops 1
+        side 0.00 turn 20 look -30 fps 60: highest 1.47, ended (-2.98, -0.25, 8.29) grabs 1 drops 1
+        side 0.15 turn 20 look -30 fps 60: highest 0.57, ended (-2.95, -0.25, 8.35) grabs 1 drops 1
+FAIL  Front right running board: backing down   3 of 9, fastest fall 2.9 m/s stayed at (1.49, 1.67, 6.12) on the ladder
+FAIL  Front right running board: backing down, looking at the steps   3 of 9, fastest fall 3.9 m/s stayed at (1.50, 1.65, 6.12) on the ladder
+pass  Front right running board: walking off forwards   9 of 9, fastest fall 11.2 m/s 
+FAIL  Front right running board: walking off looking straight down   3 of 9, fastest fall 3.0 m/s stayed at (1.49, 1.66, 6.12) on the ladder
+FAIL  Rear left: climbs up to the deck   34 of 90, deck 3.00, area top 3.08, slowest 3.9 s
+        side -0.15 turn -20 look -30 fps 60: highest 1.00, ended (-1.48, -0.25, -9.86) grabs 1 drops 1
+        side -0.15 turn 20 look 0 fps 60: highest 2.17, ended (2.76, -0.25, -16.21) grabs 1 drops 1
+        side 0.00 turn -20 look 30 fps 60: highest 1.71, ended (-1.48, -0.25, -9.85) grabs 1 drops 1
+        side 0.15 turn -20 look 0 fps 30 run: highest 1.41, ended (-1.54, -0.25, -9.45) grabs 1 drops 1
+FAIL  Rear left: backing down   3 of 9, fastest fall 3.9 m/s stayed at (-1.59, 2.92, -14.08) on the ladder
+FAIL  Rear left: backing down, looking at the steps   3 of 9, fastest fall 3.9 m/s stayed at (-1.59, 2.91, -14.08) on the ladder
+pass  Rear left: walking off forwards   9 of 9, fastest fall 13.9 m/s 
+FAIL  Rear left: walking off looking straight down   3 of 9, fastest fall 3.9 m/s stayed at (-1.59, 2.92, -14.08) on the ladder
+FAIL  Rear right: climbs up to the deck   34 of 90, deck 3.02, area top 3.08, slowest 3.9 s
+        side -0.15 turn -20 look -30 fps 60: highest 1.24, ended (-2.76, -0.25, -16.21) grabs 1 drops 1
+        side -0.15 turn 20 look 0 fps 144 run: highest 1.33, ended (1.48, -0.25, -9.85) grabs 1 drops 1
+        side 0.00 turn 20 look 0 fps 30: highest 1.77, ended (1.51, -0.25, -9.61) grabs 1 drops 1
+        side 0.15 turn -20 look 0 fps 144: highest 2.18, ended (-2.71, -0.25, -16.27) grabs 1 drops 1
+FAIL  Rear right: backing down   3 of 9, fastest fall 3.9 m/s stayed at (1.60, 2.91, -14.18) on the ladder
+FAIL  Rear right: backing down, looking at the steps   3 of 9, fastest fall 3.9 m/s stayed at (1.60, 2.89, -14.18) on the ladder
+pass  Rear right: walking off forwards   9 of 9, fastest fall 13.9 m/s 
+FAIL  Rear right: walking off looking straight down   3 of 9, fastest fall 3.9 m/s stayed at (1.60, 2.90, -14.18) on the ladder
+FAIL  Vestibule to tank top: climbs up to the deck   85 of 90, deck 3.74, area top 3.80, slowest 2.6 s
+        side -0.15 turn 20 look -30 fps 60 run: highest 3.23, ended (-6.38, -0.25, -3.38) grabs 1 drops 1
+        side -0.15 turn 20 look 0 fps 30 run: highest 3.23, ended (-6.45, -0.25, -3.38) grabs 1 drops 1
+        side -0.15 turn 20 look 0 fps 60 run: highest 3.23, ended (-6.38, -0.25, -3.38) grabs 1 drops 1
+        side -0.15 turn 20 look 30 fps 60 run: highest 3.23, ended (-6.38, -0.25, -3.38) grabs 1 drops 1
+FAIL  Vestibule to tank top: backing down   0 of 9, fastest fall 0.0 m/s stayed at (-0.24, 3.40, -6.13) on the ladder
+FAIL  Vestibule to tank top: backing down, looking at the steps   0 of 9, fastest fall 0.0 m/s stayed at (-0.23, 3.39, -6.13) on the ladder
+pass  Vestibule to tank top: walking off forwards   9 of 9, fastest fall 14.9 m/s 
+FAIL  Vestibule to tank top: walking off looking straight down   0 of 9, fastest fall 0.0 m/s stayed at (-0.24, 3.40, -6.13) on the ladder
+-- cab
+pass  teleporting in: stands on the cab floor   aimed (0.00, 1.40, -3.55), feet at (0.00, 1.40, -3.55)
+pass  walls, floor and closed doors hold the player in   0 escapes in 240 walks 
+        room to stand: x -1.10..1.11, z -4.81..-3.00, 322 squares of 10 cm
+        ...........................  z -2.6
+        ...........................  z -2.7
+        ...........................  z -2.8
+        ...........................  z -2.9
+        .............######........  z -3.0
+        .............#####.........  z -3.1
+        ............#####.#........  z -3.2
+        ............#######........  z -3.3
+        ..##...##############.###..  z -3.4
+        ..#######################..  z -3.5
+        ..######..###############..  z -3.6
+        ..###.###################..  z -3.7
+        ..###.###################..  z -3.8
+        ..##.#####.##############..  z -3.9
+        ..##.####################..  z -4.0
+        ..#...#################.#..  z -4.1
+        ..##.#..###.##########.#...  z -4.2
+        ..##.##.#####.##.######.#..  z -4.3
+        ...#..#########.#########..  z -4.4
+        ..####.##################..  z -4.5
+        ..####################.##..  z -4.6
+        ........#################..  z -4.7
+        ..........##############...  z -4.8
+        ...........................  z -4.9
+        ...........................  z -5.0
+pass  can stand at both sides of the cab
+pass  walks through the rear door onto the tender and back   18 of 18 
+-- teleport
+pass  one place to teleport to, under [cab]
+pass  pointing at the cab from outside selects it, doors closed   1692 of 1692
+FAIL  pointing at the cab from outside selects it, doors open   1382 of 1692, otherwise Door walkable 310
+-- reach
+pass  interior/Control atomiser: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control battery_breaker: can be pointed at   100% from (0.85, 2.77, -4.30)
+pass  interior/Control blowdown: can be pointed at   100% from (-0.85, 2.35, -3.50)
+pass  interior/Control blower: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control brake_cutout: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control brake_release: can be pointed at   84% from (0.45, 2.35, -4.30)
+pass  interior/Control cab_light: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control compressor: can be pointed at   84% from (-0.45, 2.77, -4.30)
+pass  interior/Control CUBBY: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control cylinder_cocks: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control damper: can be pointed at   100% from (-0.85, 2.77, -3.90)
+pass  interior/Control dynamo: can be pointed at   84% from (-0.45, 2.77, -4.30)
+pass  interior/Control feed_pump: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Control handbrake: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control headlight_front: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control ignition_spray: can be pointed at   100% from (-0.45, 2.77, -3.50)
+pass  interior/Control independent_brake: can be pointed at   100% from (-0.85, 2.35, -3.50)
+pass  interior/Control lubricator: can be pointed at   84% from (0.00, 2.77, -4.30)
+pass  interior/Control oil_burner: can be pointed at   100% from (0.00, 2.77, -3.50)
+pass  tender_interactables/Control oil_master: can be pointed at   100% from (0.00, 2.80, -5.70)
+pass  interior/Control regulator: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control reverser: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control sander: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Control tender_handbrake: can be pointed at   100% from (0.00, 2.80, -5.70)
+pass  interior/Control train_brake: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control warning_buzzer: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control whistle: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interior/Control wipers: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable battery_door_LF: can be pointed at   100% from (-2.10, 1.10, -9.40)
+pass  tender_interactables/Openable battery_door_RF: can be pointed at   100% from (2.10, 1.10, -9.40)
+pass  interactables/Openable door_L: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable door_R: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable electrical_cabinet_door: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable oil_door_L: can be pointed at   100% from (-2.10, 1.10, -4.40)
+pass  tender_interactables/Openable oil_door_R: can be pointed at   100% from (2.10, 1.10, -4.40)
+pass  interactables/Openable rear_door: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Openable roof_hatch: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  tender_interactables/Openable water_lid_F: can be pointed at   100% from (0.00, 4.60, -12.60)
+pass  tender_interactables/Openable water_lid_R: can be pointed at   100% from (0.00, 4.60, -12.60)
+pass  interactables/Slider: can be pointed at   100% from (-0.85, 2.77, -3.50)
+pass  interactables/Slider: can be pointed at   100% from (-0.85, 2.77, -3.50)
+54 passed, 29 failed

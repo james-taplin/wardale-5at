@@ -1,0 +1,77 @@
+WARDALE 5AT 1.3 TEST VERSION
+
+changes from 1.2
+
+looks
+new boiler smokebox chimney dome and feed heaters drawn to the 5at elevation with bands plugs pipework and fittings
+new wheels rods valve gear slidebars and cylinders with correct motion and no parts passing through each other
+new cab detail with pipework burner front floor framing tools and seats
+seats further back and the driver side seat folded down
+dvrt dvrt new and primer repainted for engine tender and cab
+cab interior now follows the paint
+handrails at the cab doors and front steps
+
+sounds
+new deeper exhaust
+hooter breaks into its overtone at full pull with 14 bar or more
+
+getting about
+all seven ladders can be climbed up and down
+open doors no longer block teleporting to the cab
+controls light up when a hand comes near
+solid shapes follow the new boiler
+
+working
+main flame no longer goes out when the battery does
+fire survives save and reload when the tender joins late
+batteries nine times larger
+wheels can be damaged and repaired on engine and tender and machinery on the engine
+engine and tender are no longer cleared away as unused
+cubby lamp switch works in a damaged cab
+
+catalogue
+new engine and tender pages with load ratings scores years and icons
+licence has its own picture
+
+--- earlier changes ---
+
+WARDALE 5AT 1.2
+
+changes from 1.1
+
+handbrakes turn smoothly in vr without spring loaded ratcheting
+
+reworked tender bogie sideframes with flanged edges and lightening openings
+secondary springs visible through the relieved frame webs
+built up centre bolsters and detailed bearing flanges
+separate body mounted saddles above both bogie pivots
+existing loco chassis materials reused throughout
+native bogie articulation wheel positions brakes and physics retained
+all three lods and destroyed state registrations updated
+existing paints skins sounds and strong ao retained
+
+WARDALE 5AT 1.1
+
+changes from 1.0.1 beta
+
+reworked swept front end and rounded smokebox front
+paired elongated boiler casings with smoother boiler joins
+additional lower cutouts on both wind deflectors
+refined pipework handrails fittings and cab details
+refined handwheels and controls with existing operation retained
+rear door window restored with fitted seal
+tender cubby light and cab switch powered by main
+working tender water gauge and clearer cubby labels
+tender only battery charging ports
+native dm3 front and rear lenses with dark silver backings
+built in paints repaired for the revised model
+restored weathered dvrt front finish
+fresh strong geometry ao across cab body tender and running gear
+corrected water glass contacts and cab floor overlaps
+corrected explosion material registrations
+louder whistle around the cab and at distance
+hot relighting without fans when steam and actual draught are sufficient
+shutdown diagnostics for burner fault investigation
+
+both built in 2k paints and the integrated paint loader included
+new royal blue and white line 4k liveries available as a separate skin manager pack

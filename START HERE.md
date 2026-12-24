@@ -2,6 +2,8 @@
 
 Consolidated working home from 12 November 2026: `B:\GitHub repo\ccl_5AT`.
 
+Work on 1.3 is in `development-1.3`; read its `START HERE.md` and the top of `HANDOFF.md`.
+
 For the complete editable 1.2 vehicle, open
 `source-release-1.2/Wardale 5AT Source 1.2/START HERE.md`.
 Its `UnityProject` and `Model/Wardale 5AT 1.2.blend` contain the saved 1.2 state,
