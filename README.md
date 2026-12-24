@@ -2,7 +2,7 @@
 
 The complete source of the Wardale 5AT, an oil-fired 4-6-0 for Derail Valley, made by JimTaplin with [Custom Car Loader](https://github.com/derail-valley-modding/custom-car-loader). It is based on David Wardale's 5AT design, which was never built.
 
-**Just want to drive it?** Download the mod from [Nexus Mods](https://www.nexusmods.com/derailvalley/mods/1770). You do not need this repository.
+**Just want to drive it?** Download the mod from [Nexus Mods](https://www.nexusmods.com/derailvalley/mods/1770) or from [Releases](https://github.com/james-taplin/wardale-5at/releases). You do not need this repository.
 
 ![The locomotive in 1.3](development-1.3/evidence/after/whole_locomotive.jpg)
 
@@ -10,8 +10,8 @@ The complete source of the Wardale 5AT, an oil-fired 4-6-0 for Derail Valley, ma
 
 | Folder | Contents |
 |---|---|
-| [`development-1.3`](development-1.3) | Version 1.3, the current work. It is in testing and not released yet |
-| [`source-release-1.2/Wardale 5AT Source 1.2`](source-release-1.2/Wardale%205AT%20Source%201.2) | Source of the 1.2 release |
+| [`development-1.3`](development-1.3) | Source of version 1.3.0, the current release |
+| [`source-release-1.2/Wardale 5AT Source 1.2`](source-release-1.2/Wardale%205AT%20Source%201.2) | Source of the older 1.2 release |
 | `companions` | Two small separate mods: optional brakes and a diagnostic tool |
 | `unity_src`, `blender`, `tools`, `runtime`, `docs`, `audio_work` | Earlier scripts and notes, kept as history. Many point to folders on the author's own computer and will not run as they are |
 

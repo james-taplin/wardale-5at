@@ -1,4 +1,4 @@
-# Wardale 5AT 1.3 — work in progress
+# Wardale 5AT 1.3.0 source
 
 This is the 1.2 source carried forward to 1.3. The 1.2 release itself is untouched in `../source-release-1.2`.
 

@@ -1,6 +1,4 @@
-WARDALE 5AT 1.3 TEST VERSION
-
-This version has been checked outside the game only. It has not been played yet.
+WARDALE 5AT 1.3.0
 
 INSTALL
 Close Derail Valley and install this ZIP directly through Unity Mod Manager.
@@ -11,7 +9,8 @@ if it is still installed.
 Fully restart the game after installation. Do not hot-reload the mod.
 The three base paints work with the game's own paint cans, sand can and radio.
 The separate Kss brake mod remains optional. Existing saves carry over.
-Extra skins are being updated for this version and will follow in their own pack.
+Older 5AT skin packs still load, but are not yet fitted to the new parts. An updated
+pack will follow.
 
 QUICK START FROM COLD
 Keep the locomotive secured while raising steam. Check that boiler water
@@ -97,7 +96,7 @@ crane. Use the tender diesel-hose sockets for fuel. Use the charging sockets beh
 Hose attachment and bay detection are separate: check the station display too.
 The locomotive has a sand container served through the native station system.
 
-VERSION 1.3
+VERSION 1.3.0
 See CHANGELOG.txt. The rear tender cubby has a water gauge and labelled
 fuel/handbrake controls. Use the CUBBY switch beside the rear cab door for its
 downward-facing light; MAIN must be on.
@@ -120,4 +119,4 @@ See AUDIO_CREDITS.txt for where the sounds come from.
 
 Use this locomotive with the current required dependencies. The optional Kss
 brake mod is a separate download. Realistic Firing compatibility is not included.
-VR has not been tested with this version. Report issues with the version, reproduction steps and Player.log.
+This version was checked with simulated drives outside the game. VR has not been tested. Report issues with the version, reproduction steps and Player.log.

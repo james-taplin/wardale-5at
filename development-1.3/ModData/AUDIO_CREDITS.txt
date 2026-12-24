@@ -1,4 +1,4 @@
-WARDALE 5AT 1.3 AUDIO SOURCES
+WARDALE 5AT 1.3.0 AUDIO SOURCES
 
 Hooter
 First-party synthesis: a stopped bell of 450 Hz and its overblown third partial, with
