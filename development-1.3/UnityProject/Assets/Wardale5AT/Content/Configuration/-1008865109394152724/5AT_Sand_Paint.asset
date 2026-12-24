@@ -18,9 +18,13 @@ MonoBehaviour:
     Substitute: {fileID: 2100000, guid: 7f883c9404adf704aa2f18285db36569, type: 2}
   - Original: {fileID: 2100000, guid: 35fff7d3b5bbea340b0dcb4e535cabe5, type: 2}
     Substitute: {fileID: 2100000, guid: 70a1e9150e7ff884ca7448e33790bc88, type: 2}
+  - Original: {fileID: 2100000, guid: fbd152cb0f99b2f42a852b43e5521f02, type: 2}
+    Substitute: {fileID: 2100000, guid: 709716fe173989f4a8f652a0b91189d2, type: 2}
   _originals:
   - {fileID: 2100000, guid: dee046fdc9363e74389a388a742390b4, type: 2}
   - {fileID: 2100000, guid: 35fff7d3b5bbea340b0dcb4e535cabe5, type: 2}
+  - {fileID: 2100000, guid: fbd152cb0f99b2f42a852b43e5521f02, type: 2}
   _substitutes:
   - {fileID: 2100000, guid: 7f883c9404adf704aa2f18285db36569, type: 2}
   - {fileID: 2100000, guid: 70a1e9150e7ff884ca7448e33790bc88, type: 2}
+  - {fileID: 2100000, guid: 709716fe173989f4a8f652a0b91189d2, type: 2}

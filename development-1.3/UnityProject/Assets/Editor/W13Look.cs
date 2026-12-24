@@ -69,16 +69,18 @@ public static class W13Look
     }
     public static void Render()
     {
-        int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");
-            string paint=Env("W13_PAINT");if(paint!=null)Wear(stage,Pack,paint);
-            foreach(var hide in (Env("W13_HIDE","")).Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries))foreach(var t in stage.GetComponentsInChildren<Transform>(true))if(System.Text.RegularExpressions.Regex.IsMatch(PathOf(t),hide))t.gameObject.SetActive(false);
-            Shoot(Env("W13_OUT"),Env("W13_VIEWS"));Debug.Log("W13LOOK rendered");
+        int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);string sheets=Env("W13_PAINTS");if(sheets!=null){W13Paint.Report();W13Paint.Apply(sheets);}EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));
+            foreach(string paint in Env("W13_PAINT","").Split(',')){
+                if(stage)Object.DestroyImmediate(stage);stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");if(paint!="")Wear(stage,Pack,paint);
+                foreach(var hide in (Env("W13_HIDE","")).Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries))foreach(var t in stage.GetComponentsInChildren<Transform>(true))if(System.Text.RegularExpressions.Regex.IsMatch(PathOf(t),hide))t.gameObject.SetActive(false);
+                Shoot(Env("W13_PAINT","").Contains(",")?Path.Combine(Env("W13_OUT"),paint):Env("W13_OUT"),Env("W13_VIEWS"));}
+            Debug.Log("W13LOOK rendered");
         }catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);
     }
-    /// The same swap the game makes: every renderer slot holding an original gets its substitute.
+    /// The same swap the game makes: only what stands on a paint list changes.
     public static int Wear(GameObject root,CCL.Types.CustomCarPack pack,string paint)
     {
         var list=pack.PaintSubstitutions.Single(p=>p.Paint.ToString()==paint);var map=new Dictionary<Material,Material>();foreach(var s in list.Substitutions)map[s.Original]=s.Substitute;int n=0;
-        foreach(var r in root.GetComponentsInChildren<Renderer>(true)){var m=r.sharedMaterials;bool hit=false;for(int i=0;i<m.Length;i++)if(m[i]&&map.ContainsKey(m[i])){m[i]=map[m[i]];hit=true;n++;}if(hit)r.sharedMaterials=m;}return n;
+        foreach(var p in root.GetComponentsInChildren<CCL.Types.Proxies.Customization.TrainCarPaintProxy>(true))foreach(var s in p.Sets){s.AfterImport();Material to;if(!map.TryGetValue(s.OriginalMaterial,out to))continue;foreach(var q in s.Replacements)if(q.Renderer){var m=q.Renderer.sharedMaterials;m[q.MaterialIndex]=to;q.Renderer.sharedMaterials=m;n++;}}return n;
     }
 }
