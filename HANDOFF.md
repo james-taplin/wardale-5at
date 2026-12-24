@@ -1,6 +1,31 @@
 # Wardale 5AT — current handover
 
-## 24 December 2026, later — 1.3 test version complete, waiting for James
+## 24 December 2026, midday — body, material and paint pass after James's verdict
+
+James looked at the first complete 1.3 test version and found parts of it worse than 1.2: lamp not joined to the boiler, double
+railings, pipes that did not match, everything reddish; he wants the 1.2 wheels back. Later he added: the triangular cab windows are missing, and the
+rails on top of the tender end in the air. All of it is dealt with in `development-1.3`; table with causes in `FAULT_LIST.md`
+("What James found in the first 1.3 test version").
+
+- **Shapes:** 1.2 wheels are back. One handrail; the long steam pipe on the drawing is on purpose a short drop pipe from the dome, because side by side
+  the two look like a double railing. Lamp on a bolted flange. Slanted panes both sides. Four sandboxes a side, as drawn. Tender rails joined.
+- **Paint:** neutral black instead of rust, pipework in the loco's own paint, balance weights set off in all three finishes. `Model/place.py` hands out
+  paint patches after all shapes are made; `paint/bake.sh` lays the sheets out (an earlier mistake left three rows in four without shading);
+  `paint/zones/alike_*.png` (from `paint/agree.py`) groups the spots that look alike in all ten known skins, and new parts take paint only from the group they
+  stand on. `paint/ship.py` renews `ModData/BuiltinPaints`; before, that folder still held the reddish sheets. In the blue finish door, front and rear are golden yellow
+  again as in 1.2, with orange only for the lining.
+- **Clearance:** 96 positions, only the four bearing openings 1.2 has too (`evidence/gear-clearance-1.3.txt`).
+- **Compared with 1.2** from fifteen fixed spots plus close-ups, and with six installed skins on the new shapes.
+
+- **Built:** not yet from this state. Next: `W13Parts.Run`, sheets into the project (`W13Paint.cs`), one build, then the access, rehearsal and paint checks.
+- **Installed:** NO. The game still has the earlier checkpoint build (ccl_bundle 3c1ff62a…). Show James pictures first, then ask.
+- **Pushed, packaged for release, published:** no. **Played:** no.
+
+Do not repeat: judging paint by numbers or in poor light; raw copper, brass or bright steel outside; anything running beside the handrail; new wheels.
+The skins under `skins/Projects/5AT_Livery_Detail_4K_Work` are for an older sheet layout and look like patchwork on 1.2 as well; the ones in use are
+`5AT_SOL_UV2_4K_Proof/staged`, `5AT_Wardale_Liveries_UMM_Release_1.0.1` and `5AT_Artwork_Concept_Liveries_4K_Work/delivery`.
+
+## 24 December 2026, morning — first 1.3 test version (superseded above)
 
 Source: `development-1.3`. Faults, fixes and what is open: `development-1.3/FAULT_LIST.md`. Pictures: `development-1.3/evidence/after`.
 
@@ -14,7 +39,7 @@ Source: `development-1.3`. Faults, fixes and what is open: `development-1.3/FAUL
 Decisions by James: battery left alone, the Solar Gadgets drain is theirs to fix. Doors and controls that keep their old
 paint with Skin Manager are to be fixed in Dad's Toolbox, not here; brief in `development-1.3/BRIEF_TOOLBOX_REPAINT.md`.
 
-Next: James's yes to install, then his test. What he finds decides the rest. VR needs a headset.
+This build was never installed.
 
 ## 24 December 2026 — 1.3 checkpoint installed (superseded above; its to-do list is done or decided)
 

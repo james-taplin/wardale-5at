@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 5AT124 black plastic treads
-  m_Shader: {fileID: 4800000, guid: 7308930c8e414b941a92586c8daae8ec, type: 3}
+  m_Shader: {fileID: 4800000, guid: 188113afe94648849b4d2f16547996cb, type: 3}
   m_ShaderKeywords: 
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -64,19 +64,24 @@ Material:
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
+    - _DustAmount: 0.55
     - _GeometryAOStrength: 1
     - _GlossMapScale: 1
-    - _Glossiness: 0.18
+    - _Glossiness: 0.14
     - _GlossyReflections: 1
+    - _GrainScale: 180
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
+    - _RustAmount: 0.05
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 0.012, g: 0.014, b: 0.016, a: 1}
+    - _Color: {r: 0.11764706, g: 0.11764706, b: 0.11764706, a: 1}
+    - _DustColor: {r: 0.36078432, g: 0.3529412, b: 0.3254902, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _RustColor: {r: 0.2509804, g: 0.1764706, b: 0.13333334, a: 1}

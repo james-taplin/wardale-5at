@@ -3,6 +3,9 @@ Engine axes. The backhead is the plane z = -2.73; the driver stands on the left 
 from forge import *; import forge
 from frame import block, bolt, ringed, xy, yz
 AROUND = ['PROTO5AT_template/Model/5AT/engine/cab_shell']; T = {}
+PANE = rounded([(-2.655, 2.481), (-2.198, 2.481), (-2.522, 3.146), (-2.655, 3.146)], .050, 5)                             # (z, y): the slanted pane ahead of each side window, as high as that window, its front edge parallel to the cab front
+SEAL = .4938, .8837                                                                                                      # the black of the 1.2 window seals on the cab sheet
+OPENINGS = [('PROTO5AT_template/Model/5AT/engine/cab_shell', PANE, 1.270, 1.305)]
 def prepare(m):
     v, t = [], []; base = 0
     for i in m.find(AROUND[0] + '/', 0):
@@ -71,20 +74,45 @@ def floor():
 
 def framing():
     """Painted steel: roof hoops, waist rails, skirting, corner posts and rows of rivets. Skins colour it with the cab."""
-    p = Part()
+    p = Part(); side = lambda d: 1 if d >= 0 else -1                                                               # paint: the thin flanges unfold onto the wall or roof right beside them, so every skin's colours and lines run straight on over them
+    def hoop(z): return 'like', lambda q: (q[0], roof(q[0], z), z + side(q[2] - z) * (abs(q[2] - z) + roof(q[0], z) - q[1]))
+    def post(x, z): return 'like', lambda q: (x, q[1], z + side(q[2] - z) * (abs(q[2] - z) + abs(q[0] - x)))
+    def rail(x, y): return 'like', lambda q: (x, y + side(q[1] - y) * (abs(q[1] - y) + abs(q[0] - x)), q[2])
     for z in (-4.80, -4.22, -3.05, -2.52):
-        xs = np.linspace(-1.20, 1.20, seg(22, 8)); up = [np.array([x, roof(x, z), z]) for x in xs]; rows = [[q + [0, .004, -.022], q + [0, -.022, -.022], q + [0, -.022, -.018], q + [0, -.004, -.018], q + [0, -.004, .022], q + [0, .004, .022]] for q in up]; p.add(loft(rows, True, True), None, 30, only=1)
+        xs = np.linspace(-1.20, 1.20, seg(22, 8)); up = [np.array([x, roof(x, z), z]) for x in xs]; rows = [[q + [0, .004, -.022], q + [0, -.022, -.022], q + [0, -.022, -.018], q + [0, -.004, -.018], q + [0, -.004, .022], q + [0, .004, .022]] for q in up]; p.add(loft(rows, True, True), None, 30, hoop(z), only=1)
         for x in np.linspace(-1.10, 1.10, 12): p.add(rivet(.014, .005, 6), frame((x, roof(x, z) - .004, z + .006), (0, -1, 0)), 60)
     for s in (-1, 1):
         x = wall(s, 2.0, -3.4); X = lambda a, b: sorted((x - s * a, x - s * b))
-        p.add(block(*X(-.002, .010), 1.402, 1.470, -4.09, -1.98, .002), None, 25)                                  # skirting
-        for z in (-4.085, -2.62): p.add(block(*X(-.002, .012), 1.47, 3.50, z - .020, z + .020, .002), None, 25, only=1); [p.add(rivet(.014, .005, 6), frame((x - s * .012, y, z), (-s, 0, 0)), 60) for y in np.linspace(1.55, 3.42, 14)]
-        p.add(block(*X(-.002, .010), 2.385, 2.415, -4.065, -2.64, .002) if s > 0 else block(*X(-.002, .010), 2.405, 2.430, -3.59, -2.64, .002), None, 25); p.add(block(*X(-.002, .010), 3.205, 3.235, -4.065, -2.64, .002), None, 25)
+        p.add(block(*X(-.002, .010), 1.402, 1.470, -4.09, -1.98, .002), None, 25, rail(x, 1.436))                                  # skirting
+        for z in (-4.085, -2.702): p.add(block(*X(-.002, .012), 1.47, 3.50, z - .020, z + .020, .002), None, 25, post(x, z), only=1);          # the forward post stands between the two windows
+        [p.add(rivet(.014, .005, 6), frame((x - s * .012, y, z), (-s, 0, 0)), 60) for y in np.linspace(1.55, 3.42, 14)]
+        p.add(block(*X(-.002, .010), 2.385, 2.415, -4.065, -2.08, .002) if s > 0 else block(*X(-.002, .010), 2.405, 2.430, -3.59, -2.08, .002), None, 25, rail(x, 2.400 if s > 0 else 2.4175)); p.add(block(*X(-.002, .010), 3.205, 3.235, -4.065, -2.46, .002), None, 25, rail(x, 3.220))
         for z in np.linspace(-3.98 if s > 0 else -3.52, -2.72, 9 if s > 0 else 6): p.add(rivet(.012, .004, 6), frame((x - s * .010, 2.400 if s > 0 else 2.4175, z), (-s, 0, 0)), 60)
         for z in np.linspace(-3.98, -2.72, 9): p.add(rivet(.012, .004, 6), frame((x - s * .010, 3.220, z), (-s, 0, 0)), 60)
+    x, z = -1.150, -4.910; y = roof(x, z); p.add(tube([(x, 3.50, z), (x, y + .004, z)], .0145, 10), None, 40, ('uv', SEAL)); p.add(lathe([(.030, 0), (.030, .006), (.018, .010)], 12), frame((x, y - .002, z), (0, -1, 0)), 30, ('uv', SEAL))      # the cabinet's conduit reaches the roof
     for x in (-.52, .52): p.add(block(x - .016, x + .016, 1.41, 3.50, -4.978, -4.966, .002), None, 25); [p.add(rivet(.014, .005, 6), frame((x, y, -4.966), (0, 0, 1)), 60) for y in np.linspace(1.5, 3.42, 14)]
     for s in (-1, 1):                                                                                               # beading and rivets along the splashers
         pts = [np.array([s * .628, 1.36 + .625 * math.sin(a), 0]) for a in np.linspace(.35, 1.6, 9)]
+    return p
+
+
+DOOR_BARS = -4.870, -4.040                                                                                               # one bar on each side of each cab door, as drawn
+def panes():
+    """The drawing carries the side window's glass forward along the slope of the cab front; 1.2 had bare plate there. -> frame, glass"""
+    f, g = Part(), Part(); hole = rounded([(-2.655, 2.481), (-2.198, 2.481), (-2.522, 3.146), (-2.655, 3.146)], .050, 5)
+    for s in (-1, 1):
+        at = lambda x: np.array([[0, 0, s, s * x], [0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1.]])
+        f.always(plate(inset(hole, -.015), .0645, .003, holes=[inset(hole, .014)]), at(1.254), 30, ('uv', SEAL)); g.always(plate(inset(hole, .008), .006), at(1.285), 25)
+    return f, g
+
+
+def door_rails():
+    """Outside: a round rail in the place of each square bar of 1.2, held by a turned pillar at both ends."""
+    p = Part()
+    for s in (-1, 1):
+        for z in DOOR_BARS:
+            x = s * 1.352; p.always(tube([(x, 1.262, z), (x, 2.402, z)], .0145, seg(12, 6)), None, 40)
+            for y in (1.285, 2.379): p.always(lathe([(.027, -.002), (.027, .005), (.017, .010), (.0115, .020), (.0115, .034), (.018, .042)], seg(14, 6)), frame((s * 1.300, y, z), (s, 0, 0)), 35); p.always(ball(.0235, seg(14, 6)), frame((x, y, z), (0, 1, 0)), 60)
     return p
 
 
@@ -138,7 +166,8 @@ def tools():
 
 
 def edits():
+    frames, glass = panes()
     pc, pb, ps = backhead_pipes(); bi, bb, bs = burner(); fw, fs, fk = floor(); sl, ss, sw = seats(); ws, wk = wiring(); tw, ts, tb, tc, tl = tools(); J = lambda *a: Part().join(*a)
-    fixed = {'PROTO5AT_template/Model/5AT/engine/cab_shell': ([], {1: framing()})}
+    fixed = {'PROTO5AT_template/Model/5AT/engine/cab_shell': ([((1.295, 1.29, z - .025), (1.365, 2.46, z + .025)) for z in DOOR_BARS], {0: door_rails(), 1: framing().join(frames)}), 'PROTO5AT_template/5AT intact glass': ([], {2: glass})}
     new = {'Cab copper': ('copper', pc), 'Cab brass': ('brass', J(pb, bb, tb)), 'Cab steel': ('steel', J(ps, bs, fs, ss, ws, ts)), 'Cab iron': ('iron', J(bi, wk)), 'Cab wood': ('wood', J(fw, tw)), 'Cab leather': ('leather', sl), 'Cab card': ('cream', tc), 'Cab print': ('black', tl), 'Cab tread plate': ('tread', fk)}
     return fixed, new

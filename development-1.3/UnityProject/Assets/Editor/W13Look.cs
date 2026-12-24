@@ -58,18 +58,18 @@ public static class W13Look
         DynamicGI.UpdateEnvironment();
         var probe=new GameObject("probe").AddComponent<ReflectionProbe>();probe.mode=ReflectionProbeMode.Realtime;probe.refreshMode=ReflectionProbeRefreshMode.ViaScripting;probe.timeSlicingMode=ReflectionProbeTimeSlicingMode.NoTimeSlicing;probe.size=Vector3.one*400;probe.transform.position=new Vector3(0,8,0);probe.resolution=256;probe.cullingMask=0;probe.RenderProbe();
     }
-    /// W13_VIEWS: name|camera|target|field of view|width|height[|near]; separated by ';'
+    /// W13_VIEWS: name|camera|target|field of view (negative: a flat view, half its height in metres)|width|height[|near]; separated by ';'
     public static void Shoot(string dir,string views)
     {
         Directory.CreateDirectory(dir);var cam=new GameObject("cam").AddComponent<Camera>();cam.allowHDR=true;cam.allowMSAA=true;cam.farClipPlane=500;cam.clearFlags=CameraClearFlags.Skybox;cam.renderingPath=RenderingPath.Forward;
         foreach(var view in views.Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries)){
-            var a=view.Split('|');int w=int.Parse(a[4]),h=int.Parse(a[5]);cam.transform.position=V(a[1]);cam.transform.LookAt(V(a[2]));cam.fieldOfView=F(a[3]);cam.nearClipPlane=a.Length>6?F(a[6]):.05f;
+            var a=view.Split('|');int w=int.Parse(a[4]),h=int.Parse(a[5]);cam.transform.position=V(a[1]);cam.transform.LookAt(V(a[2]));cam.orthographic=F(a[3])<0;if(cam.orthographic)cam.orthographicSize=-F(a[3]);else cam.fieldOfView=F(a[3]);cam.nearClipPlane=a.Length>6?F(a[6]):.05f;
             var rt=new RenderTexture(w,h,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB){antiAliasing=8};cam.targetTexture=rt;cam.Render();cam.Render();RenderTexture.active=rt;var t=new Texture2D(w,h,TextureFormat.RGB24,false);t.ReadPixels(new Rect(0,0,w,h),0,0);t.Apply();File.WriteAllBytes(Path.Combine(dir,a[0]+".png"),t.EncodeToPNG());cam.targetTexture=null;RenderTexture.active=null;Object.DestroyImmediate(rt);Object.DestroyImmediate(t);
         }Object.DestroyImmediate(cam.gameObject);
     }
     public static void Render()
     {
-        int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);string sheets=Env("W13_PAINTS");if(sheets!=null){W13Paint.Report();W13Paint.Apply(sheets);}EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));
+        int code=0;try{string parts=Env("W13_PARTS");if(parts!=null)W13Parts.Import(parts);string sheets=Env("W13_PAINTS");if(sheets!=null){W13Paint.Report();W13Paint.Apply(sheets);}EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);Light(F(Env("W13_EXPOSURE","1")));if(Env("W13_NATIVE")!=null)W13Native.Place(Env("W13_NATIVE"));
             foreach(string paint in Env("W13_PAINT","").Split(',')){
                 if(stage)Object.DestroyImmediate(stage);stage=Assemble(Pack,Env("W13_WHAT","loco cab tender"),Env("W13_EXPLODED")=="1");if(paint.StartsWith("skin:"))Skin(stage,paint.Substring(5));else if(paint!="")Wear(stage,Pack,paint);
                 foreach(var hide in (Env("W13_HIDE","")).Split(new[]{';'},StringSplitOptions.RemoveEmptyEntries))foreach(var t in stage.GetComponentsInChildren<Transform>(true))if(System.Text.RegularExpressions.Regex.IsMatch(PathOf(t),hide))t.gameObject.SetActive(false);

@@ -1,8 +1,7 @@
-"""Wheels, rods and valve gear for 1.3. Rod parts are drawn in their own animated frame: (X outward from the middle of the engine, Y along the part, Z across it), left side; the right side is the mirror image.
+"""Rods and valve gear for 1.3. The wheels are those of 1.2, unchanged: James prefers their larger holes and clear balance weights. Rod parts are drawn in their own animated frame: (X outward from the middle of the engine, Y along the part, Z across it), left side; the right side is the mirror image.
 Sideways positions, outward from the centre line, chosen so that nothing passes through anything (checked by sweep.py):
   coupling rods .869-.940   connecting rod .957-1.043, now straight and in line with the piston rod   crosshead .930-1.084   lever 1.094-1.126 with jaws 1.076-1.144
-  union link 1.130-1.150   link 1.050-1.163, its trunnions to 1.197 (the reversing arm passes at 1.169)   lifting link 1.171-1.193   eccentric rod 1.204-1.246
-The wheel centres follow the paper (24.2): Bulleid Firth Brown type, a disc with formed pockets between the ribs."""
+  union link 1.130-1.150   link 1.050-1.163, its trunnions to 1.197 (the reversing arm passes at 1.169)   lifting link 1.171-1.193   eccentric rod 1.204-1.246"""
 from forge import *; import forge
 def flat(x0): return np.array([[0, 0, 1, x0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 1.]])                     # a plate in the Y-Z plane, thickness outward from x0
 def pin(y, z, x0): M = flat(x0); M[1, 3], M[2, 3] = y, z; return M
@@ -17,62 +16,7 @@ def cap(p, y, z, x, r, t, bolts=8, af=.017, n=None):
     disc(p, y, z, x, [(r, 0), (r, t * .6), (r * .96, t * .75), (r * .60, t * .75), (r * .56, t), (0, t)], n or seg(32)); ring_bolts(p, y, z, x + t * .75, r * .79, bolts, af, af * .5); p.add(nut(.022, .008), pin(y, z, x + t), 25, only=0)
 
 
-# ---------- wheels
-WHEEL = np.array([[0, 0, 1, 0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 1.]])                                   # wheel drawings: local x is up the wheel frame's Y, local y its Z, local z outward
-def at(x, y, z, M=WHEEL): q = np.eye(4); q[:3, 3] = x, y, z; return M @ q
-def turned(a, M=WHEEL): c, s = math.cos(a), math.sin(a); return M @ np.array([[c, -s, 0, 0], [s, c, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1.]])
-def wheel(p, tyre, xin, xface, rb, rim, pockets, skip, turn, crank, weight, boss, axle, face, depth=.052, rib=.034, hole=(.028, .048)):
-    """One coupled wheel on the left. tyre: its section (radius, X). rim: where the tyre begins. turn: angle of pocket 0. crank: (angle, throw, boss radius). weight: half angle of the balance weight opposite the crank."""
-    n = seg(84, 24); outer = tyre[-1][1]; p.always(lathe([(rim, tyre[0][1])] + tyre + [(rim + .012, outer), (rim + .012, outer - .005), (rim + .003, outer - .005), (rim, outer - .012)], n, loop=True), WHEEL, 32)
-    v, f = [], []; step = 2 * math.pi / pockets; r0, r1 = rb + .035, rim - .040
-    def put(line, x): i = len(v); v.extend((a, b, x) for a, b in line); return list(range(i, i + len(line)))
-    def join(a, b): f.extend((a[i - 1], a[i], b[i], b[i - 1]) for i in range(len(a)))
-    outs = circle(rim, n); fo, bo = put(outs, xface), put(outs, xin); join(bo, fo); front, back = [outs], [outs]; fi, bi = list(fo), list(bo)
-    for k in range(pockets):
-        a = turn + k * step; w = lambda r: step / 2 - math.asin(rib / r); m = seg(6, 2); polar = lambda r, t: (r * math.cos(t), r * math.sin(t))
-        raw = [polar(r1, a - w(r1) + 2 * w(r1) * i / m) for i in range(m + 1)] + [polar(r0, a + w(r0)), polar(r0, a - w(r0))]; line = rounded(raw, [.045] + [0] * (m - 1) + [.045, .026, .026], 4)
-        front.append(line); r = put(line, xface); fi += r; last = line
-        if k in skip: q = inset(line, .020); i = put(q, xface); join(r, i); f.extend(tuple(i[x] for x in t) for t in fill([q])); continue        # solid behind the crank web
-        for ins, dep in ((.005, .004), (.018, depth - .010), (.030, depth)) if forge.Q == 0 else ((.026, depth),): last = inset(line, ins); nxt = put(last, xface - dep); join(nxt, r); r = nxt
-        if forge.Q < 2:                                                                                         # an oval hole through the bottom of every pocket
-            rm = r0 + .60 * (r1 - r0); hl = [(rm * math.cos(a) + hole[1] * math.cos(t) * math.cos(a) - hole[0] * math.sin(t) * math.sin(a), rm * math.sin(a) + hole[1] * math.cos(t) * math.sin(a) + hole[0] * math.sin(t) * math.cos(a)) for t in np.arange(seg(20, 8)) * 2 * math.pi / seg(20, 8)]
-            h1, h0 = put(hl, xface - depth), put(hl, xin); join(h0, h1); ids = r + h1; f.extend(tuple(ids[x] for x in t) for t in fill([last, hl])); back.append(hl); bi += h0
-        else: f.extend(tuple(r[x] for x in t) for t in fill([last]))
-    f.extend(tuple(fi[x] for x in t) for t in fill(front)); f.extend(tuple(bi[x] for x in t) for t in fill(back)); p.always(orient(np.array(v), f), WHEEL, 40)
-    p.always(lathe([(rb + .030, xface - .004), (rb + .010, xface + .006), (rb, xface + .020), (rb, boss - .006), (rb - .006, boss), (0, boss)], seg(48, 12)), WHEEL, 32); p.always(lathe([(rb + .020, xin - .012), (rb + .020, xin + .01)], seg(40, 10)), WHEEL, 32)
-    p.always(lathe([(axle, boss - .002), (axle, face - .008), (axle - .008, face - .002), (axle * .62, face - .002), (axle * .58, face - .010), (axle * .22, face - .010), (axle * .20, face), (0, face)], seg(40, 10)), WHEEL, 32)
-    for i in range(8): t = math.pi * (i + .5) / 4; p.add(nut(.024, .008), at(axle * .80 * math.cos(t), axle * .80 * math.sin(t), face - .002), 25)
-    a, throw, r = crank; C = turned(a); p.always(plate(capsule(rb - .002, r, throw, seg(28, 8)), boss - xface - .004, .010), C @ at(0, 0, xface - .002, np.eye(4)), 30)
-    w = math.radians(weight); ro = rim - .012; g = seg(28, 8); p.always(plate(arc(0, 0, ro, 180 - weight, 180 + weight, g), .022, .006), C @ at(0, 0, xface - .003, np.eye(4)), 30)
-    for i in range(7): t = math.pi - w * .82 + w * 1.64 * i / 6; p.add(rivet(.030, .010), C @ at((ro - .035) * math.cos(t), (ro - .035) * math.sin(t), xface + .019, np.eye(4)), 60)
-    for i in range(5): p.add(rivet(.030, .010), C @ at(-ro * math.cos(w) - .030, ro * math.sin(w) * (-.72 + 1.44 * i / 4), xface + .019, np.eye(4)), 60)
-
-
-COUPLED = [(.9575, .680), (.9635, .685), (.970, .690), (.9655, .699), (.961, .708), (.950, .716), (.940, .724), (.938, .772), (.9365, .806), (.930, .820)]
-def coupled(name):
-    p = Part(); weight = 46 if name == 'driving' else 32
-    for side, a in ((1, math.pi / 2), (-1, 0.)):                                                               # the left crank points along Z of the wheel's frame, the right along Y
-        w = Part(); wheel(w, COUPLED, .700, .796, .235, .868, 12, (0,), a, (a, .400, .150), weight, .835, .150, .856); y, z = .4 * math.cos(a), .4 * math.sin(a)
-        if name == 'driving':
-            t = (-.23, .01) if side == 1 else (.01, .23); d = np.array(t) - (y, z); L = np.linalg.norm(d); e = d / L; M = np.array([[0, 0, 1, 1.047], [e[0], -e[1], 0, y], [e[1], e[0], 0, z], [0, 0, 0, 1.]])     # the return crank, clamped to the end of the main pin
-            disc(w, y, z, 0, [(.110, .830), (.110, .868), (.080, .870), (.080, 1.048)], seg(32), only=9); w.always(plate(capsule(.092, .062, L, neck=[(.06, .070), (.20, .046), (L - .05, .042)]), .050, .005), M, 30)
-            disc(w, y, z, 1.096, [(.066, 0), (.066, .008), (.060, .013), (.030, .013), (.026, .008), (0, .008)], seg(28)); ring_bolts(w, y, z, 1.109, .046, 4, .020, .009, turn=.5)
-            w.always(lathe([(.050, 0), (.050, .100), (.030, .104), (.030, .149), (.044, .150), (.044, .155), (0, .155)], seg(24)), pin(*t, 1.094), 30); w.add(nut(.048, .010), pin(*t, 1.247), 25)
-        else: disc(w, y, z, 0, [(.105, .830), (.105, .866), (.070, .868), (.070, .925)], seg(28), only=9)
-        w.solids = [(v * [side, 1, 1], f, s, c, g) for v, f, s, c, g in w.solids]; p.join(w)
-    p.always(lathe([(.105, -.712), (.105, -.30), (.098, -.26), (.098, .26), (.105, .30), (.105, .712)], seg(28)), WHEEL, 35); return p
-
-
-def carrying(R, rim, xface, rb, axle, end):
-    """Bogie and tender wheels: a plain dished disc, as wheels this small have, with a turned hub, a bolted axle end and two balance holes."""
-    p = Part(); tyre = [(r + R - .940, x if x < .8 else x - .005) for r, x in COUPLED]; outer = tyre[-1][1]; n = seg(68, 20); rm = (rb + rim) / 2
-    for s in (1, -1):
-        w = Part(); w.always(lathe([(rim, tyre[0][1])] + tyre + [(rim + .010, outer), (rim + .010, outer - .005), (rim + .003, outer - .005), (rim, outer - .012)], n, loop=True), WHEEL, 32)
-        w.always(lathe([(0, xface - .090), (rb + .02, xface - .090), (rb + .02, xface - .072), (rm, xface - .058), (rim, xface - .040), (rim, xface + .010), (rim - .015, xface + .008), (rim - .045, xface - .012), (rm + .02, xface - .020), (rm - .02, xface - .018), (rb + .045, xface + .004), (rb + .012, xface + .022), (rb, xface + .030), (rb, end - .030), (rb - .006, end - .024), (axle + .010, end - .024), (axle, end - .020), (axle, end - .008), (axle - .007, end - .002), (axle * .55, end - .002), (axle * .5, end - .010), (0, end - .010)], n), WHEEL, 33)
-        for i in range(6): t = math.pi / 3 * i; w.add(nut(.020, .007), at(axle * .76 * math.cos(t), axle * .76 * math.sin(t), end - .002), 25)
-        for i in range(2): t = math.pi * i + .6; w.add(lathe([(.024, 0), (.024, .004), (.017, .004), (.014, .001), (0, .001)], 14), at(rm * math.cos(t), rm * math.sin(t), xface - .020), 30)
-        w.solids = [(v * [s, 1, 1], f, sm, c, g) for v, f, sm, c, g in w.solids]; p.join(w)
-    p.always(lathe([(axle * .92, -.70), (axle * .86, -.3), (axle * .86, .3), (axle * .92, .70)], seg(20)), WHEEL, 35); return p
+def at(x, y, z, M): q = np.eye(4); q[:3, 3] = x, y, z; return M @ q
 
 
 # ---------- rods (left side)
@@ -142,5 +86,4 @@ def replaced():
     """node name -> its shape in that node's own frame"""
     out = {}
     for k, f in dict(coupling_rod_front=coupling_front, coupling_rod_rear=coupling_rear, connecting_rod=connecting, crosshead_piston=crosshead, combination_lever=lever, radius_rod=radius_rod, expansion_link=link, eccentric_rod=eccentric, lifting_link=lifting, union_link=union, valve_spindle=spindle).items(): p = f(); out[k + '_L'] = p; out[k + '_R'] = p.mirrored()
-    for k in ('leading', 'driving', 'trailing'): out['wheelset_' + k] = coupled(k)
-    b = carrying(.457, .400, .775, .150, .090, .840); t = carrying(.525, .468, .772, .165, .095, .860); out.update({f'bogie_wheelset_{i}': b for i in (1, 2)}); out.update({f'tender_wheelset_{i}': t for i in (1, 2, 3, 4)}); return out
+    return out

@@ -6,6 +6,7 @@ public static class W13Paint
 {
     const string C="Assets/Wardale5AT/Content/",Dir=C+"Textures/W13/";
     static readonly string[] Finish={"DVRT","DVRT_New","Null"};
+    const string Plain=C+"Textures/-8673411132993821156/5AT098_detail_albedo.asset";   // an even grey: no fine layer
     static readonly string[,] Mats={{"-3068308969801765306/5AT_engine_surface","9042075085137641170/5AT_engine_surface","1979917158558990917/SOL_Sandblasted_engine"},{"237305844346663770/5AT_tender_surface","1723231112034213603/5AT_tender_surface","-5464497577512589682/SOL_Sandblasted_tender"},{"4527315155214254525/5AT_cab_surface","W13 DVRT_New/5AT_cab_surface","W13 Null/5AT_cab_surface"}};
     static readonly string[] Sheet={"engine","tender","cab"};
     static Texture2D Bring(string from,string to,TextureImporterType type,bool colour)
@@ -23,13 +24,28 @@ public static class W13Paint
             string n="5AT_"+Sheet[s]+"_",a=folder+"/"+Finish[f]+"/"+n,b=Dir+Finish[f]+"/"+n;      // the texture names stay as they were: skins find their sheet by name
             m.SetTexture("_MainTex",Bring(a+"albedo.png",b+"albedo.png",TextureImporterType.Default,true));m.SetTexture("_MetallicGlossMap",Bring(a+"metallic.png",b+"metallic.png",TextureImporterType.Default,false));m.SetTexture("_BumpMap",Bring(a+"normal.png",b+"normal.png",TextureImporterType.NormalMap,false));
             m.EnableKeyword("_METALLICGLOSSMAP");m.EnableKeyword("_NORMALMAP");m.SetFloat("_GlossMapScale",1);m.SetFloat("_BumpScale",1);m.SetColor("_Color",Color.white);
-            if(m.HasProperty("_DetailNormalMapScale"))m.SetFloat("_DetailNormalMapScale",f==0?.8f:f==1?.15f:.5f);EditorUtility.SetDirty(m);
+            if(s<2&&f!=1){       // worn paint and primer carry a fine layer of chips and scratches, as the game's own locos do: 1.7 m to the picture on both sheets. The new finish stays smooth.
+                m.SetTexture("_DetailAlbedoMap",f==0?Bring(folder+"/oldpaint_a.png",Dir+"oldpaint_a.png",TextureImporterType.Default,true):AssetDatabase.LoadAssetAtPath<Texture2D>(Plain));m.SetTexture("_DetailNormalMap",Bring(folder+"/oldpaint_n.png",Dir+"oldpaint_n.png",TextureImporterType.NormalMap,false));
+                m.SetTextureScale("_DetailAlbedoMap",Vector2.one*(s==0?12f:7.4f));}
+            if(m.HasProperty("_DetailNormalMapScale"))m.SetFloat("_DetailNormalMapScale",f==0?.4f:f==1?.15f:.3f);EditorUtility.SetDirty(m);
         }
         var pack=W13Look.Pack;for(int f=0;f<3;f++){
             var p=pack.PaintSubstitutions.Single(q=>q.Paint==Finish[f]);p.Substitutions=Enumerable.Range(0,3).Select(s=>new PaintSubstitutions.Substitution{Original=AssetDatabase.LoadAssetAtPath<Material>(C+"Materials/"+Mats[s,0]+".mat"),Substitute=AssetDatabase.LoadAssetAtPath<Material>(C+"Materials/"+Mats[s,f]+".mat")}).ToArray();
             p.OnValidate();EditorUtility.SetDirty(p);
         }
-        Reach();AssetDatabase.SaveAssets();Debug.Log("W13PAINT applied");
+        Bare();Reach();AssetDatabase.SaveAssets();Debug.Log("W13PAINT applied");
+    }
+    /// Frames, bogies, buffers and other outside parts that no paint covers. In 1.2 each was one flat near-black; they now share one shader that gives them uneven old black, track dust and a little rust, and needs no picture.
+    static void Bare()
+    {
+        var shader=Shader.Find("5AT/Matte Underframe Geometry AO");
+        foreach(var q in new[]{      // material, colour, dust, rust, metal, smoothness
+            new object[]{"5AT_underframe_matte",new Color32(40,40,40,255),.55f,.22f,.05f,.22f},new object[]{"5AT_brake_shoe_native",new Color32(50,47,44,255),.35f,.40f,.10f,.14f},new object[]{"Buffer",new Color32(33,33,33,255),.20f,.06f,.20f,.46f},
+            new object[]{"5AT098_cast_painted_steel",new Color32(38,38,39,255),.45f,.08f,.05f,.30f},new object[]{"5AT098_generator_and_conduit_paint",new Color32(38,38,39,255),.45f,.08f,.05f,.30f},new object[]{"5AT124 inner well dark grey",new Color32(34,33,32,255),.55f,.25f,.02f,.12f},
+            new object[]{"5AT124 black plastic treads",new Color32(30,30,30,255),.55f,.05f,0f,.14f},new object[]{"098_satin_steel_fittings",new Color32(64,64,63,255),.35f,.08f,.40f,.42f}}){
+            int n=0;foreach(var g in AssetDatabase.FindAssets("t:Material",new[]{C+"Materials"})){var m=AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(g));if(m.name!=(string)q[0])continue;
+                m.shader=shader;m.SetColor("_Color",(Color32)q[1]);m.SetFloat("_DustAmount",(float)q[2]);m.SetFloat("_RustAmount",(float)q[3]);m.SetFloat("_Metallic",(float)q[4]);m.SetFloat("_Glossiness",(float)q[5]);m.SetFloat("_GeometryAOStrength",1);m.SetFloat("_GrainScale",180);m.SetColor("_DustColor",new Color32(92,90,83,255));m.SetColor("_RustColor",new Color32(64,45,34,255));EditorUtility.SetDirty(m);n++;}
+            if(n==0)throw new Exception("no material "+q[0]);}
     }
     /// Every painted surface goes on its paint list. In 1.2 the front casing, the heater casings and the cubby lamp knob were on none, so no can or spray changed them.
     static void Reach()

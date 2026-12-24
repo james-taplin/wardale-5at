@@ -6,7 +6,7 @@ This is the 1.2 source carried forward to 1.3. The 1.2 release itself is untouch
 - **Where things stand:** the top entry of `../HANDOFF.md`
 - **Where the numbers come from:** `MEASUREMENTS.md`
 - **Build, test and draw:** `tools/w13.sh` (run it without arguments for a list). `Build.ps1` still works.
-- **New shapes** come from `Model/*.py` and are placed by `UnityProject/Assets/Editor/W13Parts.cs`. **Paint** comes from `paint/`, **sound** from
+- **New shapes** come from `Model/*.py` and are placed by `UnityProject/Assets/Editor/W13Parts.cs`. **Paint** comes from `paint/` (order: `tools/w13.sh gear`, `paint/bake.sh`, `paint/all.sh`), **sound** from
   `audio/`, **catalogue pages** from `page/`. `Model/Wardale 5AT 1.2.blend` does not contain the 1.3 shapes.
 - `W13_ONLY=Helper,Paints` (or `Helper,Drive`, or `Helper,Extras,Care`) before `tools/w13.sh rehearse` runs one part of the test, so parts can run side by side.
 

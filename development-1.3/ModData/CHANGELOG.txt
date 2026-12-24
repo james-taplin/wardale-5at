@@ -4,12 +4,15 @@ changes from 1.2
 
 looks
 new boiler smokebox chimney dome and feed heaters drawn to the 5at elevation with bands plugs pipework and fittings
-new wheels rods valve gear slidebars and cylinders with correct motion and no parts passing through each other
+new rods valve gear slidebars and cylinders on the 1.2 wheels with correct motion and no parts passing through each other
 new cab detail with pipework burner front floor framing tools and seats
 seats further back and the driver side seat folded down
 dvrt dvrt new and primer repainted for engine tender and cab
 cab interior now follows the paint
-handrails at the cab doors and front steps
+lamp properly mounted on the smokebox door
+slanted window pane ahead of each cab side window
+sandboxes under the running plate with pipes to the rail
+round rails at the cab doors and rails on the tender roof joined up
 
 sounds
 new deeper exhaust

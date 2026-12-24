@@ -68,19 +68,34 @@ def backhead():
 
 
 HX, HY, HR = .435, 3.432, .236
+def heater_paint(s, path=None):
+    """A patch rolled right round the drum, with the end caps and the bent pipe following on along its length."""
+    c = np.array([s * HX, HY]); seg_ = [np.asarray(q, float) for q in path] if path else None
+    def drum(p): d = p[:2] - c; r = math.hypot(*d); z = p[2]; return math.atan2(d[1], d[0]), z - max(HR - r, 0) if z < 1.95 else z + max(HR - r, 0) if z > 3.83 else z
+    def pipe(p):
+        best = None; run = 0
+        for a, b in zip(seg_[:-1], seg_[1:]):
+            k = np.linalg.norm(b - a); w = (b - a) / k; h = np.clip((p - a) @ w, 0, k); d = p - a - h * w; n = unit(np.array([0, w[2], -w[1]])); q = (d @ d, math.atan2(d @ n, d[0]), 4.156 + run + h); best = min(best, q) if best else q; run += k
+        return best[1:]
+    f = pipe if path else drum
+    def lay(p, m):
+        a, l = f(np.asarray(p, float)); a0, _ = f(np.asarray(m, float)); a0 = (a0 + math.pi / 2) % (2 * math.pi); a = (a + math.pi / 2) % (2 * math.pi)
+        if math.hypot(p[0] - c[0], p[1] - c[1]) < 1e-4: a = a0
+        a = a0 + (a - a0 + math.pi) % (2 * math.pi) - math.pi; return np.array([min(max(a - math.pi, -3.25), 3.25) * HR, 3.103 - l])
+    return ('lay', lay, (1913 / 2048, 1304 / 2048), f'heater {s}')
 def heaters():
     """Two feedwater heaters behind the chimney, each a flanged cylinder with a bent exhaust pipe into the smokebox."""
     p = Part(); n = seg(48, 14)
     for s in (1, -1):
-        M = np.array([[1, 0, 0, s * HX], [0, 1, 0, HY], [0, 0, 1, 0], [0, 0, 0, 1.]]); like = ('like', lambda q, s=s: np.array([s * (.43 + (abs(q[0]) - HX) * 1.18), 3.40 + (q[1] - HY) * 1.15, 1.80 + (q[2] - 1.76) * 2.43 / 2.32]))
+        M = np.array([[1, 0, 0, s * HX], [0, 1, 0, HY], [0, 0, 1, 0], [0, 0, 0, 1.]]); like = heater_paint(s)
         p.always(lathe([(0, 1.752), (.09, 1.760), (.160, 1.790), (.206, 1.842), (.226, 1.905), (.228, 1.93), (.250, 1.932), (.250, 1.975), (.236, 1.978), (.236, 2.03), (.236, 2.30), (.2365, 2.7), (.2365, 3.1), (.236, 3.50), (.236, 3.74), (.236, 3.795), (.250, 3.798), (.250, 3.846), (.232, 3.849), (.226, 3.90), (.200, 3.965), (.150, 4.020), (.112, 4.040), (0, 4.044)], n), M, 30, like)
         for z in (2.42, 3.26): p.always(lathe([(.2355, z - .030), (.243, z - .028), (.243, z + .028), (.2355, z + .030)], n), M, 40, like)
         for z, d in ((1.975, 1), (3.798, -1)):
             for i in range(16): a = -.6 + (math.pi + 1.2) * i / 15; p.add(nut(.018, .009), M @ np.array([[1, 0, 0, .2435 * math.cos(a)], [0, 1, 0, .2435 * math.sin(a)], [0, 0, d, z], [0, 0, 0, 1.]]) if d > 0 else M @ np.array([[1, 0, 0, .2435 * math.cos(a)], [0, -1, 0, .2435 * math.sin(a)], [0, 0, -1, z], [0, 0, 0, 1.]]), 25, like)
-        pts = [(s * HX, HY + .010, 4.02), (s * HX, HY + .010, 4.215), (s * (HX + .005), 3.12, 4.300)]; p.always(tube(pts, .100, seg(24, 10), bend=.15), None, 40, like)
-        p.always(lathe([(.100, 4.036), (.136, 4.038), (.136, 4.062), (.100, 4.066)], seg(28, 10)), M @ np.array([[1, 0, 0, 0], [0, 1, 0, .010], [0, 0, 1, 0], [0, 0, 0, 1.]]), 30, like); q = on(math.atan2(3.33 - CY, HX) if s > 0 else math.pi - math.atan2(3.33 - CY, HX), 4.285, -.006); p.always(lathe([(.150, 0), (.150, .016), (.144, .022), (.09, .022)], seg(32, 10)), q, 30, like)
-        for i in range(8): a = math.pi / 4 * i; p.add(nut(.018, .009), M @ np.array([[1, 0, 0, .119 * math.cos(a)], [0, 1, 0, .010 + .119 * math.sin(a)], [0, 0, 1, 4.062], [0, 0, 0, 1.]]), 25, like); p.add(nut(.018, .009), q @ np.array([[1, 0, 0, .130 * math.cos(a)], [0, 1, 0, .130 * math.sin(a)], [0, 0, 1, .020], [0, 0, 0, 1.]]), 25, like)
-        for z in (2.15, 3.62): p.always(block(s * HX - .20, s * HX + .20, 3.10, 3.34, z - .035, z + .035, .004), None, 30, like)
+        pts = [(s * HX, HY + .010, 4.02), (s * HX, HY + .010, 4.215), (s * (HX + .005), 3.12, 4.300)]; p.always(tube(pts, .100, seg(24, 10), bend=.15), None, 40, heater_paint(s, pts))
+        p.always(lathe([(.100, 4.036), (.136, 4.038), (.136, 4.062), (.100, 4.066)], seg(28, 10)), M @ np.array([[1, 0, 0, 0], [0, 1, 0, .010], [0, 0, 1, 0], [0, 0, 0, 1.]]), 30, like); q = on(math.atan2(3.33 - CY, HX) if s > 0 else math.pi - math.atan2(3.33 - CY, HX), 4.285, -.006); p.always(lathe([(.150, 0), (.150, .016), (.144, .022), (.09, .022)], seg(32, 10)), q, 30)
+        for i in range(8): a = math.pi / 4 * i; p.add(nut(.018, .009), M @ np.array([[1, 0, 0, .119 * math.cos(a)], [0, 1, 0, .010 + .119 * math.sin(a)], [0, 0, 1, 4.062], [0, 0, 0, 1.]]), 25, like); p.add(nut(.018, .009), q @ np.array([[1, 0, 0, .130 * math.cos(a)], [0, 1, 0, .130 * math.sin(a)], [0, 0, 1, .020], [0, 0, 0, 1.]]), 25)
+        for z in (2.15, 3.62): p.always(block(s * HX - .20, s * HX + .20, 3.10, 3.34, z - .035, z + .035, .004), None, 30)
     return p
 
 
@@ -118,16 +133,17 @@ def dome():
 
 
 def rails():
-    p = Part(); y = 3.24
+    """One handrail on each side, at the height the drawing gives."""
+    p = Part(); y = 3.19
     for s in (1, -1):
-        posts = (3.53, 2.19, .795, -.54, -1.40); pts = [(s * side(y, 3.70, .062), y, 3.70)] + [(s * side(y, z, .062), y, z) for z in (2.8, 1.9, 1.0, .30)] + [(s * side(y, -.40, .062), y, -.12), (s * side(y, -.8, .062), y, -.8), (s * side(y, -1.8, .062), y, -1.80)]
-        p.always(tube(pts, .0145, seg(12, 6), bend=.12), None, 40); p.add(ball(.021, 12), frame(pts[0], (0, 0, 1)), 60)
-        for z in posts: x = side(y, z); q = (s * (x + .062), y, z); d = (s, 0, 0); p.add(lathe([(.030, 0), (.030, .006), (.016, .010), (.011, .022), (.011, .040), (.022, .050)], seg(14)), frame((s * (x - .006), y, z), d), 35, only=1); p.add(ball(.0245, seg(14)), frame(q, d), 60, only=1)
+        posts = (3.53, 2.19, .795, -.54, -1.70); pts = [(s * side(y, 3.70, .090), y, 3.70)] + [(s * side(y, z, .090), y, z) for z in (2.8, 1.9, 1.0, .30)] + [(s * side(y, -.40, .090), y, -.12), (s * side(y, -.8, .090), y, -.8), (s * side(y, -1.75, .090), y, -1.75)]
+        p.always(tube(pts, .0145, seg(12, 6), bend=.12), None, 40); [p.add(ball(.021, 12), frame(q, (0, 0, 1)), 60) for q in (pts[0], pts[-1])]
+        for z in posts: x = side(y, z); q = (s * (x + .090), y, z); d = (s, 0, 0); p.add(lathe([(.030, 0), (.030, .006), (.016, .010), (.011, .024), (.011, .066), (.022, .078)], seg(14)), frame((s * (x - .006), y, z), d), 35, only=1); p.add(ball(.0245, seg(14)), frame(q, d), 60, only=1)
     return p
 
 
 def valves():
-    """Safety valves and the hooter, in brass, where the old ones stood."""
+    """Safety valves and the hooter, where the old ones stood."""
     p = Part()
     for x in (-.130, .130): p.add(lathe([(.082, 3.585), (.082, 3.632), (.058, 3.638), (.058, 3.668), (.072, 3.674), (.072, 3.690), (.052, 3.694), (.052, 3.706), (.070, 3.710), (.070, 3.726), (.050, 3.730), (.050, 3.742), (.066, 3.746), (.066, 3.764), (.040, 3.772), (.022, 3.790), (.022, 3.812), (.012, 3.816), (.012, 3.846), (0, 3.848)], seg(24)), np.array([[1, 0, 0, x], [0, 0, 1, 0], [0, -1, 0, -1.48], [0, 0, 0, 1.]]), 30, only=2); ringed(p, np.array([[1, 0, 0, x], [0, 0, 1, 3.632], [0, -1, 0, -1.48], [0, 0, 0, 1.]]), .070, 8, .016)
     p.add(lathe([(.060, 3.585), (.060, 3.612), (.026, 3.618), (.026, 3.690), (.034, 3.694), (.034, 3.712), (.050, 3.722), (.057, 3.728), (.057, 3.738), (.044, 3.740), (.044, 3.746), (.057, 3.750), (.059, 3.930), (.050, 3.946), (.014, 3.952), (.014, 3.966), (0, 3.968)], seg(24)), np.array([[1, 0, 0, 0], [0, 0, 1, 0], [0, -1, 0, -1.72], [0, 0, 0, 1.]]), 32, only=2); return p
@@ -135,39 +151,59 @@ def valves():
 
 def clacks():
     """Feed clack valves on the leading barrel section, with their delivery pipes."""
-    b, c = Part(), Part()
+    p = Part()
     for s in (1, -1):
-        a = .56 if s > 0 else math.pi - .56; M = on(a, 3.02); b.add(lathe([(.080, -.004), (.080, .014), (.050, .020), (.046, .060)], seg(24)), M, 32, only=1); ringed(b, M @ xy(.014), .066, 8, .015); q = (M @ np.array([0, 0, .085, 1]))[:3]
-        b.add(lathe([(.030, -.105), (.030, -.080), (.050, -.075), (.050, .065), (.056, .068), (.056, .090), (.036, .094), (.030, .108), (0, .110)], seg(24)), frame(q, (0, 1, 0)), 32, only=1); b.add(nut(.056, .022), frame(q + [0, .094, 0], (0, 1, 0)), 25); b.add(nut(.068, .026), frame(q - [0, .106, 0], (0, -1, 0)), 25)
-        down = [q - [0, .10, 0]] + [np.array([s * side(y, 3.02, .045), y, 3.02]) for y in (2.90, 2.80, 2.70, 2.60, 2.50, 2.40, 2.30, 2.20)]; c.add(tube(down, .026, seg(12), bend=.06), None, 40, only=1)
-    return b, c
+        a = .50 if s > 0 else math.pi - .50; M = on(a, 3.02); p.add(lathe([(.080, -.004), (.080, .014), (.050, .020), (.046, .060)], seg(24)), M, 32, only=1); ringed(p, M @ xy(.014), .066, 8, .015); q = (M @ np.array([0, 0, .100, 1]))[:3]
+        p.add(lathe([(.030, -.105), (.030, -.080), (.050, -.075), (.050, .065), (.056, .068), (.056, .090), (.036, .094), (.030, .108), (0, .110)], seg(24)), frame(q, (0, 1, 0)), 32, only=1); p.add(nut(.056, .022), frame(q + [0, .094, 0], (0, 1, 0)), 25); p.add(nut(.068, .026), frame(q - [0, .106, 0], (0, -1, 0)), 25)
+        down = [q - [0, .10, 0]] + [np.array([s * side(y, 3.02, o), y, 3.02]) for y, o in ((2.95, .108), (2.86, .108), (2.72, .070), (2.60, .040), (2.50, .040), (2.40, .040), (2.30, .040), (2.20, .040))]; p.add(tube(down, .030, seg(12), bend=.06), None, 40, only=1)
+    return p
 
 
-def dogleg():
-    """The long steam pipe on the left, stepping up at the firebox."""
-    p = Part(); s = -1; f = lambda y, z: np.array([s * side(y, z, .034), y, z]); pts = [f(2.916, 3.70)] + [f(2.916, z) for z in (2.7, 1.7, .62)] + [f(3.333, .40), np.array([s * side(3.333, -.40, .034), 3.333, -.14]), f(3.333, -1.0), f(3.333, -1.95)]; p.add(tube(pts, .0190, seg(12, 6), bend=.09), None, 40, only=2)
-    for y, z in ((2.916, 3.3), (2.916, 2.05), (2.916, .85), (3.333, -.6), (3.333, -1.35)): q = f(y, z); p.add(tube([q - [0, 0, .010], q + [0, 0, .010]], .025, seg(12)), None, 40); p.add(block(min(q[0], q[0] + .04), max(q[0], q[0] + .04), y - .010, y + .010, z - .009, z + .009, .002), None, 30)
-    for z in (2.6, -.95): y = 2.916 if z > 0 else 3.333; p.add(nut(.052, .040), frame(f(y, z) - [0, 0, .02], (0, 0, 1)), 25)
+def flanges(p, q, d, r):
+    """A pair of bolted pipe flanges at q."""
+    M = frame(q, d); p.add(lathe([(r * 1.10, -.022), (r * 1.62, -.020), (r * 1.62, -.002), (r * 1.52, 0), (r * 1.62, .002), (r * 1.62, .020), (r * 1.10, .022)], seg(20, 8)), M, 32, only=1); ringed(p, M @ xy(.018), r * 1.36, 6, .012)
+def strap(p, q, r, s):
+    """A band round a pipe, with its foot on the cladding."""
+    p.add(tube([q - [0, 0, .014], q + [0, 0, .014]], r + .004, seg(14)), None, 40, only=1); p.add(block(min(q[0], q[0] - s * (r + .030)), max(q[0], q[0] - s * (r + .030)), q[1] - .013, q[1] + .013, q[2] - .013, q[2] + .013, .002), None, 30)
+def outward(y, z, s=1):
+    """Which way the cladding faces."""
+    d = .01; t = np.array([side(y + d, z) - side(y - d, z), 2 * d]); return unit([s * t[1], -t[0], 0])
+def entry(p, q, d, r): p.add(lathe([(r, -.004), (r * 1.75, -.004), (r * 1.75, .009), (r * 1.15, .012), (r * 1.10, .022)], seg(20, 8)), frame(q, d), 32, only=1); ringed(p, frame(q + d * .009, d), r * 1.45, 6, .010)
+def steam_pipe():
+    """Steam pipe from the dome straight down the barrel into the running plate. The drawing takes it forward to the smokebox just below the handrail and back along the firebox just above it;
+    side by side the two look like a double railing, which James did not want, so nothing runs beside the handrail."""
+    p = Part(); s = -1; r = .029; zd = .49; R = barrel(zd) + r + .010; round_ = lambda a: np.array([s * R * math.cos(math.radians(a)), CY + R * math.sin(math.radians(a)), zd]); foot = 2.215
+    pts = [np.array([s * .390, 3.535, zd]), np.array([s * .600, 3.535, zd])] + [round_(a) for a in (46, 40, 34, 28, 22, 16, 10, 4, -2, -8, -14, -20)]; pts.append(np.array([pts[-1][0], foot, zd]))
+    p.always(tube(pts, r, seg(14, 6), bend=[.075] + [.06] * 12), None, 40); entry(p, np.array([s * .436, 3.535, zd]), np.array([s, 0, 0.]), r); entry(p, pts[-1], np.array([0, 1., 0]), r)
+    up = lambda a: np.array([math.sin(math.radians(a)) * -s, math.cos(math.radians(a)), 0]); flanges(p, round_(8), up(8), r)
+    for a in (30, -13):
+        q, d = round_(a), up(a); o = np.array([s * math.cos(math.radians(a)), math.sin(math.radians(a)), 0]); p.add(tube([q - d * .014, q + d * .014], r + .004, seg(14)), None, 40, only=1); p.add(box(.026, .026, .030, .002), frame(q - o * (r + .006), o), 30)
     return p
 def lagged():
     """Lagged feed pipe along the right-hand side, from the pump up to the clack valve's level."""
-    p = Part(); f = lambda y, z: np.array([side(y, z, .046), y, z]); p.add(tube([np.array([side(2.36, 3.02, .045), 2.36, 3.02]), f(2.36, 2.0), f(2.36, .95), f(2.36, .28), np.array([side(2.36, -.4, .046), 2.36, .05]), f(2.36, -.7), f(2.36, -1.5)], .034, seg(14), bend=.10), None, 40, only=1); return p
-def lag_clips():
-    p = Part()
-    for z in (2.7, 2.1, 1.5, .9, -.5, -1.1): q = np.array([side(2.36, z, .046), 2.36, z]); p.add(tube([q - [0, 0, .010], q + [0, 0, .010]], .0365, seg(14)), None, 40)
+    p = Part(); f = lambda y, z: np.array([side(y, z, .046), y, z]); p.add(tube([np.array([side(2.36, 3.02, .045), 2.36, 3.02]), f(2.36, 2.0), f(2.36, .95), f(2.36, .28), np.array([side(2.36, -.4, .046), 2.36, .05]), f(2.36, -.7), f(2.36, -1.38), f(2.36, -1.38) * [1, 0, 1] + [0, 2.19, 0]], .034, seg(14), bend=[.10] * 5 + [.075]), None, 40, only=1); entry(p, f(2.36, -1.38) * [1, 0, 1] + [0, 2.215, 0], np.array([0, 1., 0]), .034)
+    for z in (2.7, 2.1, 1.5, .9, -.5, -1.1): strap(p, f(2.36, z), .034, 1)
     return p
 
 
 def lubricators():
-    """Mechanical lubricators on the running plate, each feeding a fan of small copper pipes."""
-    b, c, d = Part(), Part(), Part()
+    """Mechanical lubricators on the running plate, each feeding a fan of small pipes."""
+    p = Part()
     for s, z in ((-1, 1.62), (1, 1.62)):
-        x = s * 1.12; y = 2.222; b.add(block(x - .070, x + .070, y, y + .135, z - .125, z + .125, .010), None, 30, only=1); b.add(block(x - .078, x + .078, y + .135, y + .150, z - .133, z + .133, .005), None, 30, only=1); b.add(block(x - .088, x + .088, y - .012, y + .006, z - .150, z + .150, .003), None, 30)
-        b.add(lathe([(.020, 0), (.020, .020), (.026, .022), (.026, .034), (0, .036)], 12), frame((x, y + .150, z + .07), (0, 1, 0)), 35); b.add(lathe([(.030, 0), (.030, .020), (.012, .022), (.012, .045), (0, .046)], 14), frame((x + s * .070, y + .07, z), (s, 0, 0)), 35); b.add(plate(capsule(.016, .010, .11), .008, .001), frame((x + s * .108, y + .07, z), (s, 0, 0), (0, -.8, -.6)), 30)
+        x = s * 1.12; y = 2.222; p.add(block(x - .070, x + .070, y, y + .135, z - .125, z + .125, .010), None, 30, only=1); p.add(block(x - .078, x + .078, y + .135, y + .150, z - .133, z + .133, .005), None, 30, only=1); p.add(block(x - .088, x + .088, y - .012, y + .006, z - .150, z + .150, .003), None, 30)
+        p.add(lathe([(.020, 0), (.020, .020), (.026, .022), (.026, .034), (0, .036)], 12), frame((x, y + .150, z + .07), (0, 1, 0)), 35); p.add(lathe([(.030, 0), (.030, .020), (.012, .022), (.012, .045), (0, .046)], 14), frame((x + s * .070, y + .07, z), (s, 0, 0)), 35); p.add(plate(capsule(.016, .010, .11), .008, .001), frame((x + s * .108, y + .07, z), (s, 0, 0), (0, -.8, -.6)), 30)
         for i in range(6):
-            zz = z - .095 + .038 * i; d.add(nut(.016, .014), frame((x - s * .070, y + .10, zz), (-s, 0, 0)), 25); a = .16 + .030 * i; X = side(y + .02, z); pts = [(x - s * .080, y + .10, zz), (s * (X + .055), y + .10 + .004 * i, zz), (s * (side(y + .16 + .012 * i, z + .3) + .012), y + .16 + .012 * i, z + .28 + .02 * i), (s * (side(y + .16 + .012 * i, 2.35) + .012), y + .16 + .012 * i, 2.35), (s * (side(y + .16 + .012 * i, 3.45 + .03 * i) + .012), y + .16 + .012 * i, 3.45 + .03 * i), (s * (side(y - .02, 3.50 + .03 * i) + .012), y - .02, 3.50 + .03 * i)]; c.add(tube(pts, .0045, 5, bend=.03), None, 50)
-        for zz in (2.1, 2.75, 3.3): M = np.array([s * side(y + .19, zz, .010), y + .19, zz]); d.add(block(M[0] - .008, M[0] + .008, y + .150, y + .232, zz - .008, zz + .008, .002), None, 30)
-    return b, c, d
+            zz = z - .095 + .038 * i; p.add(nut(.016, .014), frame((x - s * .070, y + .10, zz), (-s, 0, 0)), 25); X = side(y + .02, z); pts = [(x - s * .080, y + .10, zz), (s * (X + .055), y + .10 + .004 * i, zz), (s * (side(y + .16 + .012 * i, z + .3) + .012), y + .16 + .012 * i, z + .28 + .02 * i), (s * (side(y + .16 + .012 * i, 2.35) + .012), y + .16 + .012 * i, 2.35), (s * (side(y + .16 + .012 * i, 3.45 + .03 * i) + .012), y + .16 + .012 * i, 3.45 + .03 * i), (s * (side(y - .02, 3.50 + .03 * i) + .012), y - .02, 3.50 + .03 * i)]; p.add(tube(pts, .0045, 5, bend=.03), None, 50)
+        for zz in (2.1, 2.75, 3.3): M = np.array([s * side(y + .19, zz, .010), y + .19, zz]); p.add(block(M[0] - .008, M[0] + .008, y + .150, y + .232, zz - .008, zz + .008, .002), None, 30)
+    return p
+
+
+def pump_pipes():
+    """From the top of each pump round and into the side of the firebox."""
+    p = Part()
+    for s, z, y0, y in ((-1, -1.15, 1.83, 1.950), (-1, -1.47, 1.81, 1.925), (1, -1.30, 1.745, 1.950)):
+        x = side(y, z); d = np.array([s, 0, 0.]); p.add(tube([(s * 1.11, y0, z), (s * 1.11, y, z), (s * (x - .03), y, z)], .0135, seg(12, 6), bend=.05), None, 40, only=1); p.add(lathe([(.033, 0), (.033, .013), (.019, .016), (.019, .026)], seg(16, 8)), frame((s * 1.11, y0, z), (0, 1, 0)), 32, only=1); p.add(nut(.036, .018), frame((s * 1.02, y, z), d), 25); entry(p, np.array([s * x, y, z]), d, .0135)
+    return p
 
 
 def pumps():
@@ -183,19 +219,24 @@ def pumps():
     return p
 
 
+DOOR = .875, 5.87                                         # the door is part of a ball: its radius, and where its middle lies
+LAMP = 3.270, 6.600                                       # the lamp's middle line, and the front of its glass (W13Parts.cs puts the light there)
+def on_door(x, y, up=0.): q = np.array([x, y - CY, math.sqrt(DOOR[0] ** 2 - x * x - (y - CY) ** 2)]); return q * (1 + up / DOOR[0]) + [0, CY, DOOR[1]]
 def lamp():
-    """Headlamp faired into the top of the smokebox door."""
-    p = Part(); M = np.array([[1, 0, 0, 0], [0, 1, 0, 3.21], [0, 0, 1, 0], [0, 0, 0, 1.]]); p.always(lathe([(.215, 6.40), (.165, 6.485), (.128, 6.555), (.104, 6.625), (.094, 6.690), (.099, 6.693), (.099, 6.712), (.080, 6.715), (.075, 6.700), (.050, 6.665), (0, 6.655)], seg(32, 10)), M, 34); return p
-
-
-def lens(): p = Part(); p.always(lathe([(.0765, 6.700), (.070, 6.7035), (.045, 6.710), (.020, 6.713), (0, 6.7135)], seg(32, 12)), np.array([[1, 0, 0, 0], [0, 1, 0, 3.21], [0, 0, 1, 0], [0, 0, 0, 1.]]), 60); return p
+    """Headlamp where the drawing has it: a short round case high on the smokebox door. Its back edge and its bolted flange follow the curve of the door, so nothing hangs in the air."""
+    p = Part(); y, z = LAMP; n = seg(40, 14); turn = [(math.cos(a), math.sin(a)) for a in np.arange(n) * 2 * math.pi / n]; foot = lambda r, up: [on_door(r * c, y + r * s, up) for c, s in turn]; face = lambda r, q: [np.array([r * c, y + r * s, q]) for c, s in turn]
+    p.always(loft([foot(.130, -.004), foot(.130, .007), foot(.126, .010), foot(.086, .010), foot(.086, -.004)], loop=True), None, 32)
+    p.always(loft([foot(.090, -.012), face(.090, z - .052), face(.098, z - .048), face(.101, z - .043), face(.101, z - .002), face(.098, z + .003), face(.084, z + .003), face(.081, z - .010), face(.030, z - .012)], cap1=True), None, 32)
+    for i in range(6): a = math.pi / 3 * (i + .5); q = on_door(.111 * math.cos(a), y + .111 * math.sin(a), .009); p.add(nut(.017, .009), frame(q, q - [0, CY, DOOR[1]]), 25)
+    p.add(tube([(-.026, y + .106, z - .046), (.026, y + .106, z - .046)], .008, 10), None, 40); p.add(block(-.012, .012, y + .086, y + .110, z - .080, z - .040, .003), None, 30); p.add(block(-.010, .010, y - .116, y - .094, z - .050, z - .006, .003), None, 30)          # hinge above, catch below
+    return p
+def lens(): z = LAMP[1]; p = Part(); p.always(lathe([(.0815, z - .009), (.070, z - .004), (.045, z), (.020, z + .002), (0, z + .0025)], seg(32, 12)), np.array([[1, 0, 0, 0], [0, 1, 0, LAMP[0]], [0, 0, 1, 0], [0, 0, 0, 1.]]), 60); return p
 
 
 ALL = ((-9, -9, -9), (9, 9, 9))
 def edits():
-    root = 'PROTO5AT_template/Model/5AT/engine/'; b, c = clacks(); lb, lc, ld = lubricators()
-    fixed = {root + 'boiler': ([((0, 1.39, -2.71), (.99, 3.61, 6.49)), ((0, 1.63, .5), (.99, 3.61, 3.78)), ((0, 1.88, 6.48), (.74, 3.35, 6.80)), ((.89, 2.95, -1.49), (.93, 3.03, -.53))], {0: Part().join(shell(), bands(), backhead())}, [((-1, 1.60, 3.71), (1, 3.60, 3.77)), ((-1, 1.60, 2.61), (1, 3.60, 2.67)), ((-1, 1.60, 1.41), (1, 3.60, 1.47)), ((-1, 1.60, .51), (1, 3.62, .57)), ((-.93, 2.94, -1.49), (.93, 3.04, -.52))]),
-             root + 'boiler_fittings': ([ALL], {0: Part().join(dome(), rails())}), root + 'chimney': ([ALL], {0: chimney()}), root + 'compressor_feedpump': ([ALL], {0: pumps()}), root + 'front_lamps': ([((0, 3.14, 6.6), (.10, 3.28, 6.72))], {0: lamp()}),
-             'PROTO5AT_template/Artwork106 heater casings LOD*': ([ALL], {0: heaters()}), 'PROTO5AT_template/Artwork106 heater hardware LOD*': ([((.10, 3.05, 2.15), (.75, 3.60, 2.25)), ((.10, 3.05, 3.74), (.75, 3.62, 4.06)), ((.54, 3.20, -1.55), (.92, 3.28, 3.95))], {})}
-    new = {'Brass valves': ('brass', Part().join(valves())), 'Clack valves': ('brass', b), 'Clack pipes': ('copper', c), 'Steam pipe L': ('steel', dogleg()), 'Lagged feed pipe': ('lagging', lagged()), 'Feed pipe clips': ('steel', lag_clips()), 'Lubricators': ('iron', lb), 'Lubricator pipes': ('copper', lc), 'Lubricator unions': ('brass', ld), 'Smokebox lens': ('glass', lens(), 'mesh')}
-    return fixed, new
+    root = 'PROTO5AT_template/Model/5AT/engine/'                                                               # pipes and fittings belong to the boiler's own mesh and wear its paint, whichever paint or skin that is
+    fixed = {root + 'boiler': ([((0, 1.39, -2.71), (.99, 3.61, 6.49)), ((0, 1.63, .5), (.99, 3.61, 3.78)), ((0, 1.88, 6.48), (.74, 3.35, 6.80)), ((.89, 2.95, -1.49), (.93, 3.03, -.53))], {0: Part().join(shell(), bands(), backhead(), clacks(), steam_pipe(), lagged(), lubricators(), pump_pipes())}, [((-1, 1.60, 3.71), (1, 3.60, 3.77)), ((-1, 1.60, 2.61), (1, 3.60, 2.67)), ((-1, 1.60, 1.41), (1, 3.60, 1.47)), ((-1, 1.60, .51), (1, 3.62, .57)), ((-.93, 2.94, -1.49), (.93, 3.04, -.52))]),
+             root + 'boiler_fittings': ([ALL], {0: Part().join(dome(), rails(), valves())}), root + 'chimney': ([ALL], {0: chimney()}), root + 'compressor_feedpump': ([ALL], {0: pumps()}), root + 'front_lamps': ([((0, 3.14, 6.6), (.10, 3.28, 6.72))], {0: lamp()}),
+             'PROTO5AT_template/Artwork106 heater casings LOD*': ([ALL], {0: heaters()}), 'PROTO5AT_template/Artwork106 heater hardware LOD*': ([((.10, 3.05, 2.15), (.75, 3.60, 2.25)), ((.10, 3.05, 3.74), (.75, 3.62, 4.06)), ((.54, 3.20, -1.55), (.92, 3.28, 3.95)), ((.85, 1.735, -1.52), (1.145, 2.06, -.885)), ((.98, 1.70, -1.60), (1.24, 1.86, -1.00)), ((.67, 3.00, 3.76), (.77, 3.18, 3.84))], {})}
+    return fixed, {'Smokebox lens': ('glass', lens(), 'mesh')}

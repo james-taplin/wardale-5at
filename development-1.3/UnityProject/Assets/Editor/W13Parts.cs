@@ -9,9 +9,9 @@ public static class W13Parts
     const string Prefabs="Assets/Wardale5AT/Content/Prefabs/",Meshes="Assets/Wardale5AT/Content/Meshes/W13",Mats="Assets/Wardale5AT/Content/Materials/W13";
     // name, colour, metallic, smoothness, texture (see model/stuff.py), pictures to the metre: the bare metals, wood and leather that no paint covers
     static readonly object[][] Stuff={
-        new object[]{"brass",new Color(.80f,.61f,.31f),1f,.86f,"metal",2f},new object[]{"copper",new Color(.78f,.44f,.31f),1f,.76f,"metal",2f},new object[]{"steel",new Color(.62f,.63f,.64f),1f,.84f,"metal",2f},new object[]{"iron",new Color(.17f,.17f,.18f),.35f,.34f,null,1f},
+        new object[]{"brass",new Color(.60f,.49f,.32f),.85f,.72f,"metal",2f},new object[]{"copper",new Color(.40f,.285f,.225f),.70f,.66f,"metal",2f},new object[]{"steel",new Color(.40f,.395f,.385f),.80f,.58f,"metal",2f},new object[]{"iron",new Color(.17f,.17f,.18f),.35f,.34f,null,1f},
         new object[]{"tread",Color.white,1f,1f,"tread",2f},new object[]{"wood",Color.white,0f,1f,"wood",1f},new object[]{"rubber",new Color(.045f,.045f,.048f),0f,.32f,null,1f},new object[]{"lagging",new Color(.34f,.32f,.28f),0f,.12f,null,1f},
-        new object[]{"red",new Color(.46f,.045f,.035f),0f,.55f,null,1f},new object[]{"leather",new Color(.10f,.068f,.05f),0f,.33f,null,1f},new object[]{"cream",new Color(.55f,.52f,.44f),0f,.12f,null,1f},new object[]{"black",new Color(.05f,.05f,.055f),0f,.45f,null,1f}};
+        new object[]{"red",new Color(.36f,.060f,.050f),0f,.50f,null,1f},new object[]{"leather",new Color(.062f,.054f,.050f),0f,.20f,null,1f},new object[]{"cream",new Color(.23f,.225f,.20f),0f,.12f,null,1f},new object[]{"black",new Color(.05f,.05f,.055f),0f,.45f,null,1f}};
     const string Pictures="Assets/Wardale5AT/Content/Textures/W13/";
     static Texture2D Picture(string name)
     {
@@ -35,21 +35,23 @@ public static class W13Parts
         AssetDatabase.SaveAssets();string more=Path.Combine(dir,"fresh-import.json");File.WriteAllText(more,"{\"meshes\":["+string.Join(",",edits.ToArray())+"]}");WardaleSourceTools.ImportModelAt(more);
         foreach(var home in list.Where(f=>f.home!="mesh").GroupBy(f=>f.home)){string path=Prefabs+home.Key+".prefab";var root=PrefabUtility.LoadPrefabContents(path);
             try{var holder=root.transform.Find("W13 details");if(!holder){holder=new GameObject("W13 details").transform;holder.SetParent(root.transform,false);holder.gameObject.layer=root.transform.childCount>1?root.transform.GetChild(0).gameObject.layer:root.layer;}
-                foreach(var name in home.Select(f=>f.name).Distinct())foreach(Transform old in holder.Cast<Transform>().Where(t=>t.name.StartsWith(name+" LOD")).ToArray())UnityEngine.Object.DestroyImmediate(old.gameObject);
-                var group=root.GetComponent<LODGroup>();var lods=group?group.GetLODs():null;
+                foreach(Transform old in holder.Cast<Transform>().ToArray())UnityEngine.Object.DestroyImmediate(old.gameObject);   // the list is always complete: what it no longer names is gone
+                var group=root.GetComponent<LODGroup>();var lods=group?group.GetLODs():null;if(lods!=null)for(int i=0;i<lods.Length;i++)lods[i].renderers=lods[i].renderers.Where(x=>x).ToArray();
                 foreach(var f in home){var g=new GameObject(f.name+" LOD"+f.lod);g.transform.SetParent(holder,false);g.layer=holder.gameObject.layer;g.AddComponent<MeshFilter>().sharedMesh=AssetDatabase.LoadAssetAtPath<Mesh>(Meshes+"/"+f.name+" "+f.lod+".asset");var r=g.AddComponent<MeshRenderer>();r.sharedMaterial=Of(f.stuff);
                     if(lods!=null)lods[f.lod].renderers=lods[f.lod].renderers.Where(x=>x).Concat(new Renderer[]{r}).ToArray();}
                 if(lods!=null)group.SetLODs(lods);PrefabUtility.SaveAsPrefabAsset(root,path);}finally{PrefabUtility.UnloadPrefabContents(root);}
         }
+        var kept=new HashSet<string>(list.Select(f=>f.name+" "+f.lod));foreach(var path in Directory.GetFiles(Meshes,"* ?.asset").Select(q=>q.Replace('\\','/')).Where(q=>!kept.Contains(Path.GetFileNameWithoutExtension(q))).ToArray()){AssetDatabase.DeleteAsset(path);Debug.Log("W13 parts: gone "+path);}
         if(list.Any(f=>f.name=="Smokebox lens"))Lens();
         AssetDatabase.SaveAssets();Debug.Log("W13 parts: "+list.Length+" new meshes placed");
     }
-    /// In 1.2 the glass of the smokebox lamp lay between the frames, far below its lamp. All four copies (unlit and three beams) now get the new lens, in its lamp.
+    static readonly Vector3 Lamp=new Vector3(0,3.270f,6.597f);   // where the smokebox lamp shines from: LAMP in model/boiler.py
+    /// In 1.2 the glass of the smokebox lamp lay between the frames, far below its lamp. All four copies (unlit and three beams) now get the new lens, in its lamp, and the light starts there.
     static void Lens()
     {
         string path=Prefabs+"PROTO5AT_template.prefab";var root=PrefabUtility.LoadPrefabContents(path);var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(Meshes+"/Smokebox lens 0.asset");int n=0;
         try{foreach(var t in root.GetComponentsInChildren<Transform>(true)){bool unlit=t.name=="lamp_F_smokebox_white"&&t.GetComponent<MeshFilter>(),lit=t.name=="Lens"&&t.parent.parent.name.EndsWith("lamp_F_smokebox_white");if(!unlit&&!lit)continue;
-                t.GetComponent<MeshFilter>().sharedMesh=mesh;t.position=root.transform.TransformPoint(new Vector3(0,0,lit?.0015f:0));t.rotation=root.transform.rotation;var s=t.parent.lossyScale;t.localScale=new Vector3(1/s.x,1/s.y,1/s.z);n++;}
+                if(lit)t.parent.parent.position=root.transform.TransformPoint(Lamp);t.GetComponent<MeshFilter>().sharedMesh=mesh;t.position=root.transform.TransformPoint(new Vector3(0,0,lit?.0015f:0));t.rotation=root.transform.rotation;var s=t.parent.lossyScale;t.localScale=new Vector3(1/s.x,1/s.y,1/s.z);n++;}
             if(n!=4)throw new Exception("Smokebox lens: expected 4 nodes, found "+n);PrefabUtility.SaveAsPrefabAsset(root,path);}finally{PrefabUtility.UnloadPrefabContents(root);}
     }
     // What the player walks on and what dropped things rest on follow the new boiler: its own simplest detail level, plus the chimney and heaters, which had no solid shape before.
@@ -57,7 +59,7 @@ public static class W13Parts
     {
         W13Sound.Edit("PROTO5AT_template",root=>{
             MeshFilter Far(string guid){var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(AssetDatabase.GUIDToAssetPath(guid));return root.GetComponentsInChildren<MeshFilter>(true).First(m=>m.sharedMesh==mesh&&m.GetComponent<MeshRenderer>());}
-            var from=new Dictionary<string,MeshFilter>{{"mc_boiler",Far("50c6562620426f546a55bff351f92cae")},{"mc_chimney",Far("6892ecc53ab92674b8a66c46730830b5")},{"mc_heater_casings",Far("9c4d826c3ebdba34c979acc35b99b600")}};
+            var from=new Dictionary<string,MeshFilter>{{"mc_boiler",Far("50c6562620426f546a55bff351f92cae")},{"mc_chimney",Far("6892ecc53ab92674b8a66c46730830b5")},{"mc_heater_casings",Far("9c4d826c3ebdba34c979acc35b99b600")},{"mc_front_lamps",Far("8837189a938da0743bc12551d0ba18a7")}};
             foreach(string group in new[]{"[walkable]","[items]"}){var at=root.transform.Find("[colliders]/"+group);foreach(var f in from){
                 var t=at.Find(f.Key);if(!t){t=new GameObject(f.Key).transform;t.SetParent(at,false);t.gameObject.layer=at.gameObject.layer;t.gameObject.AddComponent<MeshCollider>();}
                 t.SetPositionAndRotation(f.Value.transform.position,f.Value.transform.rotation);var c=t.GetComponent<MeshCollider>();c.convex=false;c.sharedMesh=f.Value.sharedMesh;Debug.Log("W13 solid "+group+" "+f.Key+": "+f.Value.sharedMesh.name+", "+f.Value.sharedMesh.triangles.Length/3+" triangles");}}});

@@ -16,14 +16,16 @@ def move(v, M): return np.asarray(v, float) @ M[:3, :3].T + M[:3, 3]
 
 
 def flip(c):
-    if not isinstance(c, tuple): return c
-    k = np.array([-1., 1, 1]); return (c[0], lambda p, f=c[1]: f(np.asarray(p) * k) * k) if c[0] in ('like', 'old') else (c[0], np.asarray(c[1]) * k)
+    if not isinstance(c, tuple) or c[0] == 'uv': return c
+    k = np.array([-1., 1, 1])
+    if c[0] == 'lay': return ('lay', lambda p, m, f=c[1]: f(np.asarray(p) * k, np.asarray(m) * k), c[2], c[3])
+    return (c[0], lambda p, f=c[1]: f(np.asarray(p) * k) * k) if c[0] in ('like', 'old') else (c[0], np.asarray(c[1]) * k)
 
 
 class Part:
     def __init__(s): s.solids = []
     def add(s, vf, M=None, smooth=35, paint='near', only=0):
-        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place; ('like', function) looks at the old surface at function(position); ('old', function) does the same but may also use old pieces that are otherwise kept out; only: the last level of detail that still has it."""
+        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place; ('like', function) looks at the old surface at function(position); ('old', function) does the same but may also use old pieces that are otherwise kept out; ('uv', place) names the place on the sheet itself; ('lay', function, place, name) lays the solid out itself, in metres from the middle of its patch: everything with one name shares a patch near that place; only: the last level of detail that still has it."""
         if Q > only: return s
         v, f = vf; v = np.asarray(v, float); v = move(v, M) if M is not None else v; s.solids.append((v, f, smooth, paint, only >= 9)); return s
     def always(s, vf, M=None, smooth=35, paint='near'): return s.add(vf, M, smooth, paint, only=9)
@@ -207,6 +209,17 @@ class Paint:
             return a
         for a, b, c in key[tri]: ra, rb, rc = root(a), root(b), root(c); par[rb] = ra; par[root(c)] = ra
         s.island = np.array([root(a) for a in key[tri[:, 0]]]); s.trees = {}
+        a, b = p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]; A = np.linalg.norm(np.cross(a, b), axis=1); q = uv[tri]; e, g = q[:, 1] - q[:, 0], q[:, 2] - q[:, 0]; B = abs(e[:, 0] * g[:, 1] - e[:, 1] * g[:, 0]); k = np.sqrt(B / np.maximum(A, 1e-12)); o = np.argsort(k); s.scale = float(k[o][np.searchsorted(np.cumsum(A[o]), A.sum() / 2)])       # sheet widths to the metre
+    def settle(s, v, tri, solid, rules, U):
+        """A face that stands square to the old surface would drag a single line of paint across itself. Such faces are laid out at true scale and ask for a patch of their own, near where they would have looked; place.py hands the patches out once every shape is made."""
+        p = v[tri]; a, b = p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]; n = np.cross(a, b); A = np.linalg.norm(n, axis=1) / 2; x = a / np.maximum(np.linalg.norm(a, axis=1, keepdims=True), 1e-12); y = np.cross(n / np.maximum(2 * A, 1e-15)[:, None], x); ax, bx, by = (a * x).sum(1), (b * x).sum(1), (b * y).sum(1); d = np.maximum(ax * by, 1e-15); e, g = U[:, 1] - U[:, 0], U[:, 2] - U[:, 0]; J = np.stack([e * (by / d)[:, None], (g * ax[:, None] - e * bx[:, None]) / d[:, None]], 2); f = (J ** 2).sum((1, 2)); det = abs(J[:, 0, 0] * J[:, 1, 1] - J[:, 0, 1] * J[:, 1, 0]); least = np.sqrt(np.maximum(f - np.sqrt(np.maximum(f * f - 4 * det * det, 0)), 0) / 2)
+        poor = least < .4 * s.scale; k = np.abs(n).argmax(1); side_ = 2 * k + (np.take_along_axis(n, k[:, None], 1)[:, 0] > 0); key = solid * 6 + side_; order = np.argsort(key, kind='stable'); cuts = np.flatnonzero(np.diff(key[order])) + 1
+        groups = [g for g in np.split(order, cuts) if not (isinstance(rules[solid[g[0]]], tuple)) and A[g][poor[g]].sum() > .3 * A[g].sum()]
+        for g in groups:
+            i, j = ((2, 1), (2, 0), (0, 1))[side_[g[0]] // 2]; q = p[g][:, :, [i, j]]; lo, hi = q.min((0, 1)), q.max((0, 1)); big = g[A[g].argmax()]; here = np.clip(U[big].mean(0), .002, .998); U[g] = here + (q - (lo + hi) / 2) * s.scale; s.wish(g, U, here)
+    def wish(s, g, U, here, key=''):
+        """Faces g want a free patch near 'here'; all faces that give the same key share one."""
+        s.part_of[g] = len(s.ask); s.ask.append((here[0], here[1], *(2 * np.abs(U[g] - here).max((0, 1))), key))
     def at(s, f, p):
         a, b, c = s.v[s.tri[f]]; u, w, q = b - a, c - a, p - a; uu, uw, ww, qu, qw = u @ u, u @ w, w @ w, q @ u, q @ w; d = uu * ww - uw * uw
         if abs(d) < 1e-18: return s.uv[s.tri[f][0]]
@@ -222,10 +235,12 @@ class Paint:
         ids, tree = s.trees[island]; loc, _, f, _ = tree.find_nearest(Vector(p)); return s.at(ids[f], np.array(loc))
     def map(s, v, n, tri, solid, rules, grain=.02):
         """-> new vertex order (index list), uv, triangles. Each triangle takes its paint from one old piece; vertices split where neighbours take theirs from different places."""
-        out, src, uv, T, spot, like = {}, [], [], np.zeros_like(tri), {}, {}
+        out, src, uv, T, spot, all_, lay = {}, [], [], np.zeros_like(tri), {}, np.zeros((len(tri), 3, 2)), {}; s.ask, s.part_of, of = [], np.full(len(tri), -1), []
         for t, ids in enumerate(tri):
             r = rules[solid[t]]; q = v[ids]
-            if isinstance(r, tuple) and r[0] == 'spot':
+            if isinstance(r, tuple) and r[0] == 'uv': d = q - spot.setdefault(solid[t], q.mean(0)); U = np.asarray(r[1], float) + np.c_[d[:, 2] + .5 * d[:, 0], d[:, 1] + .5 * d[:, 0]] * .0005
+            elif isinstance(r, tuple) and r[0] == 'lay': m = q.mean(0); U = np.asarray(r[2]) + np.array([r[1](p, m) for p in q]) * s.scale; lay.setdefault((r[2], r[3]), []).append(t)
+            elif isinstance(r, tuple) and r[0] == 'spot':
                 if solid[t] not in spot: loc, _, f, _ = s.tree.find_nearest(Vector(np.asarray(r[1], float))); spot[solid[t]] = (s.at(f, np.array(loc)), np.asarray(r[1], float))
                 base, p0 = spot[solid[t]]; d = q - p0; U = base + np.clip(np.c_[d[:, 2] + .5 * d[:, 0], d[:, 1] + .5 * d[:, 0]] * grain, -.004, .004)
             else:
@@ -237,11 +252,16 @@ class Paint:
                     e = z.on(z.island[f], p); reach = k * np.linalg.norm(p - m)
                     if np.linalg.norm(e - here) > 2.2 * reach + .003 and D > 1e-14: e = flat(p); e = here + (e - here) * min(1, 1.5 * reach / (np.linalg.norm(e - here) + 1e-9))      # across a seam: carry on from the middle of the triangle instead
                     U.append(e)
+            all_[t] = U
+        if Q == 0: s.settle(v, tri, solid, rules, all_)                                      # from afar the plain paint does
+        for (here, key), g in lay.items(): s.wish(np.array(g), all_, np.asarray(here), key)
+        for t, ids in enumerate(tri):
+            U = all_[t]
             for j, i in enumerate(ids):
-                key = (i, round(U[j][0], 4), round(U[j][1], 4))
-                if key not in out: out[key] = len(src); src.append(i); uv.append(U[j])
+                key = (i, round(U[j][0], 4), round(U[j][1], 4), s.part_of[t])
+                if key not in out: out[key] = len(src); src.append(i); uv.append(U[j]); of.append(s.part_of[t])
                 T[t, j] = out[key]
-        return np.array(src), np.array(uv), T
+        s.of = np.array(of, int); return np.array(src), np.array(uv), T
 
 
 def hemisphere(n):

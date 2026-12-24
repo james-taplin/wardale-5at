@@ -36,6 +36,31 @@ def write(path, m):
         for q in m.sub: f.write(struct.pack('<ii', 0, q.size)); f.write(q.astype('<i4').tobytes())
 
 
+def opened(g, world, hole, near, far):
+    """A mesh with a convex opening cut through its upright side plates. hole: counter-clockwise (z, y) in engine axes; near, far: the plates' distance from the middle. Everything the vertices carry is carried over to the new corners, so the paint does not move."""
+    w = g.v @ world[:3, :3].T + world[:3, 3]; H = np.array(hole, float); weights, corners, count = [], [], len(g.v); sub = []
+    for tris in g.sub:
+        keep = []
+        for t in tris:
+            q = w[t]; ax = np.abs(q[:, 0])
+            if ax.min() < near or ax.max() > far: keep.append(t); continue
+            flat = q[:, [2, 1]]; left = np.eye(3); out = []                                      # corners as shares of the old triangle's corners
+            for a, b in zip(H, np.roll(H, -1, 0)):
+                s = (left @ flat - a) @ np.array([a[1] - b[1], b[0] - a[0]]) / np.linalg.norm(b - a); inside, outside = [], []
+                for i in range(len(left)):
+                    j = (i + 1) % len(left); (inside if s[i] >= 0 else outside).append(left[i])
+                    if (s[i] >= 0) != (s[j] >= 0): c = left[i] + (left[j] - left[i]) * s[i] / (s[i] - s[j]); inside.append(c); outside.append(c)
+                if len(outside) > 2: out.append(outside)
+                left = np.array(inside)
+                if len(left) < 3: break
+            if len(left) < 3: keep.append(t); continue                                           # does not reach into the opening
+            for poly in out:
+                ids = list(range(count, count + len(poly))); count += len(poly); weights += poly; corners += [t] * len(poly); keep += [np.array([ids[0], ids[i], ids[i + 1]]) for i in range(1, len(poly) - 1) if np.linalg.norm(np.cross((poly[i] - poly[0]) @ q, (poly[i + 1] - poly[0]) @ q)) > 1e-10]
+        sub.append(np.array(keep, int).reshape(-1, 3))
+    if not weights: return g
+    W, C = np.array(weights), np.array(corners); mix = lambda a: np.concatenate([a, np.einsum('ij,ijk->ik', W, a[C])]); return Mesh(mix(g.v), mix(g.n), {c: mix(u) for c, u in g.uv.items()}, sub)
+
+
 class Model:
     def __init__(s, folder):
         s.dir = folder; d = json.load(open(os.path.join(folder, 'model.json'))); s.nodes = d['nodes']; s.files = {m['guid']: m for m in d['meshes']}; s.materials = {m['path']: m for m in d['materials']}; s._mesh = {}; s.world = []

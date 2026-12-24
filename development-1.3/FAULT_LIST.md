@@ -34,13 +34,35 @@ of it has been played: that is James's test.** The checks are listed at the end.
 
 | # | Fault in 1.2 | 1.3 |
 |---|---|---|
-| C1 | Running gear passed through itself: connecting rod through the expansion link in 48 of 96 positions, combination lever through the rod in 38 and the crosshead in 35, wheels through the frame in all 96 | Fixed. New gear, no clash between moving parts. The reversing shaft still sits in its bearings and the reach rod still runs through the cab front, as intended |
+| C1 | Running gear passed through itself: connecting rod through the expansion link in 48 of 96 positions, combination lever through the rod in 38 and the crosshead in 35, wheels through the frame in all 96 | Fixed. New rods and valve gear on the 1.2 wheels, no clash between moving parts. The reversing shaft still sits in its bearings and the reach rod still runs through the cab front, as intended |
 | C2 | Smokebox .72 m in radius against .832 m on the drawing. Bands, plugs, heaters, dome and chimney did not follow it either | Fixed. New boiler to the Wardale side view |
-| C3 | The smokebox lamp's glass sat between the frames | Fixed |
+| C3 | The smokebox lamp's glass sat between the frames, and nothing joined the lamp to the door | Fixed. The lamp stands on a curved flange bolted to the smokebox door |
 | C4 | DVRT was a flat near-black, DVRT New dull, Primer cream. Several materials had no metal or shine at all | All three repainted for engine, tender and cab |
 | C5 | Paint missed the heater and front casings and the cubby knob. The cab looked the same in every paint | Fixed. All 274 engine and 50 tender surfaces change |
 | C6 | Low-detail cab | New pipework, burner front, floor, framing, tools and seats. Nothing hides a control |
-| C7 | No handrails at the cab doors or front steps | Added |
+| C7 | Flat square bars at the cab doors | Round rails on pillars, one on each side of a door, as drawn |
+| C8 | Bare plate where the drawing has the slanted pane ahead of each cab side window | Added, both sides, through the wall |
+| C9 | The two bent rails on top of the tender ended in the air | They now land on the roof |
+| C10 | No sandboxes, although the drawing shows four on each side under the running plate | Added, with their pipes to the rail |
+
+### What James found in the first 1.3 test version, and what was done
+
+James looked at the pictures of the first complete test version (24 December, 08:14) and found parts of it worse than 1.2.
+He was right. Everything outside was then compared again with 1.2 from fifteen fixed places, and with the side elevation laid over a
+true side view.
+
+| What James saw | Cause | Now |
+|---|---|---|
+| Headlight not joined to the boiler | The lamp was moved but never given a mounting | Curved, bolted flange on the smokebox door |
+| "Horrible double railings" | The steam pipe the drawing shows runs close beside the handrail for its whole length, and cab doors had two bars | One handrail. The pipe now drops straight from the dome to the running plate, a deliberate departure from the drawing. One rail each side of a door |
+| Pipes and lines not matching the loco | Raw copper, brass and steel on a sooty engine | All outside pipework is in the loco's own paint. Boiler bands and handrail are dull steel, as in 1.2 |
+| Everything very reddish | Far too much orange rust, and a dull red line. 39 % of the engine sheet was orange-brown, against 0.5 % in 1.2 | Neutral black, grey dust, soot near the chimney; 0 % orange-brown. The line is a soft cream-grey. Blue finish: golden yellow panels again as in 1.2, orange only for the lining |
+| Wants the old wheels back | They had been replaced | 1.2 wheels, with the large holes. The balance weight is set off in all three finishes; in 1.2 it could hardly be seen |
+| Triangular window missing | See C8 | Added |
+| Rails loose on top of the tender | See C9 | Joined |
+
+Also found while looking: a mistake in the paint program left three out of four rows of every sheet without shading, which
+showed as fine stripes and ticks; the sand pipes ran through the brake hangers; bracket and slidebar touched the cap of the leading crank pin; in two existing skins a few small new parts borrowed paint from a yellow spot (`paint/agree.py` now groups the spots that look alike in all ten known skins). All corrected.
 
 ## D. Catalogue, licence and page
 
