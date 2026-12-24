@@ -17,8 +17,12 @@ James asked for a bug sweep, whether the fire still goes out with a flat battery
 - **Installed:** yes, 24 December 2026, 22:30, at James's word; every file matches `build-1.3-test4`. The build it replaced is `build-1.3-test3`,
   proven identical to the installed files just before.
 - **`BuiltinPaints` stays**, decided by James. The mod's version is 1.3.
-- **Committed:** locally. **Pushed:** no: James asked for main to be pushed, but there is no remote and no 5AT repository on GitHub yet;
-  asked James about creating one. **Published:** no. **Played:** no.
+- **Committed and pushed:** `main` is public at https://github.com/james-taplin/wardale-5at since 24 December 2026, at James's word, under The Unlicense.
+  Before the first push the history was rewritten once: private e-mail replaced by GitHub's own address, Windows user name in paths replaced by `USER`,
+  and all but two files moved out of Git LFS, whose free downloads are limited. Contents are otherwise identical, checked version by version. Commit numbers
+  written down before that day belong to the old history, kept in `_Repository Backups/CCL_5AT-git-before-public-2026-12-24`: never push from there.
+- **Tender page:** done in 1.3 together with the engine's; picture in `development-1.3/evidence/after/catalogue_page_tender.jpg`.
+- **1.3 released on Nexus:** no. **Played:** no.
 
 ## 24 December 2026, midday — body, material and paint pass after James's verdict: second 1.3 test version
 
