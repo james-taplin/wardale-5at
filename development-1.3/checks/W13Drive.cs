@@ -71,6 +71,9 @@ public static partial class W13Rehearsal
 
     // ------------------------------------------------------------------ driving, with the game's own simulation
     static Dictionary<string, object> port, fuse; static MethodInfo tick; static float clock, speed, wheel, load, bank, drain; static bool rolling, coupled = true; static float Bank; const float Radius = .94f;
+    static float climb; static bool wet;
+    /// <summary>What the three driven axles of five can hold, by the game's own rule: grip falls with the gradient, and on soaked rails to half, which the sander brings back to three quarters. Dry rails are without sand.</summary>
+    static float Grip(float grade, bool soaked) => 80300 * 9.81f * 3 / 5 * .31005773f * (1 - 5 * Mathf.Atan(grade) * Mathf.Rad2Deg / 90) * (soaked ? .75f : 1);
     /// <summary>What the tender holds. In the game its own simulation passes this on to the engine.</summary>
     static readonly Dictionary<string, float> supply = new Dictionary<string, float>();
     static float V(string id) => (float)Get(port[id], "Value");
@@ -87,7 +90,7 @@ public static partial class W13Rehearsal
     {
         for (float t = 0; t < seconds; t += step)
         {
-            if (until != null && until()) return true; if (rolling) { float weight = 159800, force = Mathf.Clamp(V("traction.TORQUE_IN") / Radius, -weight * .5f * 9.81f * .3f, weight * .5f * 9.81f * .3f), mass = weight + load, drag = mass * 9.81f * .0018f + 7 * speed * speed; speed = Mathf.Max(0, speed + (force - (speed > 0 || force > drag ? drag : force)) / mass * step); }
+            if (until != null && until()) return true; if (rolling) { float weight = 159800, grip = Grip(climb, wet), force = Mathf.Clamp(V("traction.TORQUE_IN") / Radius, -grip, grip), mass = weight + load, drag = mass * 9.81f * (.0018f + climb) + 7 * speed * speed; speed = Mathf.Max(0, speed + (force - (speed > 0 || force > drag ? drag : force)) / mass * step); }
             foreach (string s in new[] { "tenderCoal", "tenderWater" }) { float left = supply[s] = Mathf.Max(0, supply[s] - V(s + ".CONSUME_EXT_IN")); In(s + ".CONSUME_EXT_IN", 0); Set(port[s + ".AMOUNT"], "value", left); Set(port[s + ".NORMALIZED"], "value", left / V(s + ".CAPACITY")); }
             if (coupled) { float a = V("fiveATCharge.AMOUNT"), ca = V("fiveATCharge.CAPACITY"), move = (bank / Bank - a / ca) * ca * Bank / (ca + Bank); move = Mathf.Sign(move) * Mathf.Min(Mathf.Abs(move), Mathf.Lerp(.02f, .1f, Mathf.Abs(bank / Bank - a / ca)) * step); bank -= move; if (move > 0) In("fiveATCharge.REFILL_EXT_IN", move); else In("fiveATCharge.CONSUME_EXT_IN", -move); if (drain > 0) In("fiveATCharge.CONSUME_EXT_IN", drain * step / 1e6f); }
             wheel = speed; In("traction.FORWARD_SPEED_EXT_IN", speed); In("traction.WHEEL_RPM_EXT_IN", wheel / (2 * Mathf.PI * Radius) * 60); In("traction.WHEEL_SPEED_KMH_EXT_IN", wheel * 3.6f); tick.Invoke(flow, new object[] { step }); clock += step;
@@ -105,8 +108,25 @@ public static partial class W13Rehearsal
         In("atomizerValve.EXT_IN", 1); In("oilValve.EXT_IN", .3f); bool main = Go(30, () => V("oilValve.MAIN_ENABLE") > .5f && V("oilBurner.STOKING_NORMALIZED") > 0); Go(12); Burner(); Go(3); bool alone = V("oilValve.STATE") == 0 && V("firebox.FIRE_ON") > .5f && V("oilValve.MAIN_ENABLE") > .5f;
         if (talk) Test(main && alone, "the main burner lights, and stays lit when the starter is switched off", State); In("dynamoControl.EXT_IN", 1); return main && alone;
     }
+    /// <summary>What it can pull: at a held speed with the best cut-off, and up a hill or along the level with a train, firing and feeding as a driver would. For the catalogue page.</summary>
+    static void Pull(string part)
+    {
+        void Hot() { Begin(); rolling = false; speed = load = climb = 0; wet = false; Start(false); In("oilValve.EXT_IN", .75f); In("blower.EXT_IN", 1); Go(900, () => Bar > 20.5f, .04f); In("lubricatorControl.EXT_IN", 1); }
+        Say("      grip: " + F(Grip(0, false) / 1000) + " kN on the level, " + F(Grip(.02f, false) / 1000) + " on 2 percent, " + F(Grip(.02f, true) / 1000) + " on 2 percent in heavy rain with the sander on"); var row = new List<string>();
+        if (part == "speeds") { Hot(); foreach (float kmh in new[] { 3f, 10f, 20f, 40f, 60f, 80f, 100f, 120f, 160f, 180f }) { float best = 0, at = 0; foreach (float cut in new[] { 1f, .9f, .8f, .7f, .6f }) { speed = kmh / 3.6f; In("throttle.EXT_IN", 0); In("reverser.CONTROL_EXT_IN", .7f); Go(20, () => Bar > 20, .04f); In("reverser.CONTROL_EXT_IN", cut); In("throttle.EXT_IN", 1); Go(2); float sum = 0; int n = 0; for (; n < 100; n++) { Go(.02f); sum += V("traction.TORQUE_IN") / Radius; } if (sum / n > best) { best = sum / n; at = cut; } } row.Add(F(kmh, "F0") + ": " + F(best / 1000, "F0") + " (" + F(at) + ")"); }
+        Say("      pull in kN by km/h, regulator full, best reverser: " + string.Join(", ", row.ToArray())); }
+        foreach (var trial in part == "hill" ? new[] { new[] { .02f, 400f, 0f }, new[] { .02f, 450f, 0f }, new[] { .02f, 500f, 0f } } : part == "rain" ? new[] { new[] { .02f, 300f, 1f }, new[] { .02f, 350f, 1f } } : part == "level" ? new[] { new[] { 0f, 1500f, 0f }, new[] { 0f, 2000f, 0f }, new[] { 0f, 2500f, 0f } } : new float[0][])
+        {
+            Hot(); climb = trial[0]; load = trial[1] * 1000; wet = trial[2] > 0; rolling = true; speed = 0; In("oilValve.EXT_IN", 1); float slip = 0, all = 0, low = 99;
+            for (float t = 0; t < 900; t += 1) { float k = speed * 3.6f, hold = Grip(climb, wet) * .97f; In("reverser.CONTROL_EXT_IN", k < 15 ? 1 : k < 35 ? .85f : k < 70 ? .75f : .7f); float pull = V("traction.TORQUE_IN") / Radius, th = V("throttle.EXT_IN"); In("throttle.EXT_IN", Mathf.Clamp(th + (pull > hold ? -.04f : .02f), .1f, 1)); In("injector.EXT_IN", V("boiler.WATER_LEVEL_NORMALIZED") < .75f ? .6f : 0); Go(1, null, .04f); if (t % 150 == 0 || t == 5) Say("        " + F(t, "F0") + " s: " + F(k) + " km/h, " + F(pull / 1000, "F0") + " kN, regulator " + F(V("throttle.EXT_IN"), "F2") + ", " + F(Bar) + " bar, water " + F(V("boiler.WATER_LEVEL_NORMALIZED") * 100) + "%, injector " + F(V("boiler.INJECTOR_FLOW_NORMALIZED"), "F2") + ", steam " + F(V("fiveATSteamTotal.OUT"), "F2") + " kg/s, tender " + F(supply["tenderWater"], "F0") + ", " + State);
+                all++; if (pull > Grip(climb, wet)) slip++; low = Mathf.Min(low, Bar); }
+            Say("      " + trial[1] + " t " + (climb > 0 ? "up 2 percent" : "on the level") + (wet ? " in heavy rain" : "") + ": " + F(speed * 3.6f) + " km/h after 15 minutes, " + F(Bar) + " bar (lowest " + F(low) + "), water " + F(V("boiler.WATER_LEVEL_NORMALIZED") * 100) + "%, over the grip limit " + F(slip / all * 100, "F0") + "% of the time");
+        }
+        rolling = false; climb = 0; wet = false;
+    }
     static void Drive()
     {
+        string part = Environment.GetEnvironmentVariable("W13_PULL"); if (part != null) { Pull(part); return; }
         errors.Clear(); Begin(); Test(!Lit("fiveATFuse.MAIN") && V("firebox.FIRE_ON") < .5f && Bar < .1f, "a new loco stands cold and switched off"); Start(true); float start = V("fiveATCharge.NORMALIZED");
         bool full = Go(900, () => Bar >= 20.5f); Test(full, "working pressure", F(clock) + " s from cold; battery " + F(start * 100) + "% after the start, " + F(V("fiveATCharge.NORMALIZED") * 100) + "% now with the dynamo running"); Go(120); Test(Bar < 22.5f && V("boiler.IS_BROKEN") < .5f, "the safety valves hold", F(Bar) + " bar"); Errors("nothing complains during a start");
 

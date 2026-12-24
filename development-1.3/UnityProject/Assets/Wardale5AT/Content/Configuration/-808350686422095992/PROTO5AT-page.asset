@@ -12,30 +12,30 @@ MonoBehaviour:
   m_Script: {fileID: 1615646900, guid: b247489fc36790c41b197410cd8386d9, type: 3}
   m_Name: PROTO5AT-page
   m_EditorClassIdentifier: 
-  HeaderColour: {r: 0.60784316, g: 0.6627451, b: 0.6784314, a: 1}
+  HeaderColour: {r: 0.475, g: 0.604, b: 0.894, a: 1}
   PageName:
     Items:
     - Language: 0
       Value: Wardale 5AT
   ConsistUnits: 1/2
-  HasNickname: 1
+  HasNickname: 0
   Nickname:
     Items:
     - Language: 0
-      Value: Proposed design / game adaptation
-  ProductionYears: 
+      Value: Advanced Technology Class 5
+  ProductionYears: 2000-2006
   Type: 1
-  Role1: 21
+  Role1: 20
   Role2: 0
-  ShowLoadRatings: 0
+  ShowLoadRatings: 1
   LoadFlat:
-    Tonnage: 1200
+    Tonnage: 1500
     Rating: 1
   LoadIncline:
-    Tonnage: 300
-    Rating: 2
+    Tonnage: 400
+    Rating: 1
   LoadInclineWet:
-    Tonnage: 250
+    Tonnage: 300
     Rating: 2
   DiagramLayout: {fileID: 1160412961122851733, guid: 6e41b9d681b2ab4468a2d89cd6e48614,
     type: 3}
@@ -49,146 +49,146 @@ MonoBehaviour:
   TechList:
     Tech1:
       Icon: 16
-      Description: wardale5at/catalogue/PROTO5AT/tech0/description
-      Type: wardale5at/catalogue/PROTO5AT/tech0/type
+      Description: wardale5at/catalogue/PROTO5AT/steam
+      Type: vc/techtype/steam
     Tech2:
       Icon: 13
-      Description: wardale5at/catalogue/PROTO5AT/tech1/description
-      Type: wardale5at/catalogue/PROTO5AT/tech1/type
+      Description: vc/techdesc/mech_trans/s282a
+      Type: vc/techtype/mech_trans
     Tech3:
-      Icon: 5
-      Description: wardale5at/catalogue/PROTO5AT/tech2/description
-      Type: wardale5at/catalogue/PROTO5AT/tech2/type
+      Icon: 10
+      Description: wardale5at/catalogue/PROTO5AT/heat
+      Type: vc/techtype/heat_management
     Tech4:
-      Icon: 2
-      Description: wardale5at/catalogue/PROTO5AT/tech3/description
-      Type: wardale5at/catalogue/PROTO5AT/tech3/type
+      Icon: 5
+      Description: vc/techdesc/air_brake/selflap
+      Type: vc/techtype/air_brake
     Tech5:
-      Icon: 1
-      Description: wardale5at/catalogue/PROTO5AT/tech4/description
-      Type: wardale5at/catalogue/PROTO5AT/tech4/type
+      Icon: 8
+      Description: wardale5at/catalogue/PROTO5AT/power
+      Type: vc/techtype/electric_power
     Tech6:
-      Icon: 1
-      Description: wardale5at/catalogue/PROTO5AT/tech5/description
-      Type: wardale5at/catalogue/PROTO5AT/tech5/type
+      Icon: 2
+      Description: vc/techdesc/cab_open/s282a
+      Type: vc/techtype/cab_closed
     Tech7:
       Icon: 17
-      Description: wardale5at/catalogue/PROTO5AT/tech6/description
-      Type: wardale5at/catalogue/PROTO5AT/tech6/type
+      Description: vc/techdesc/unit/primary
+      Type: vc/techdesc/unit/primary_score
   HidePrice: 0
   EaseOfOperation:
-    TotalScoreDisplay: 0
+    TotalScoreDisplay: 1
     LearningSimplicity:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 1
     BrakeOperation:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     WarningSystems:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     MisuseTolerance:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     RemoteConnectivity:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 1
     ControlsLayout:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     ItemStorage:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     ReversingComfort:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 2
     LightingOperation:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     SoundComfort:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 2
   Maintenance:
-    TotalScoreDisplay: 0
+    TotalScoreDisplay: 1
     EnergyEconomy:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 1
     RepairEconomy:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     SanderAdjustability:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
     WheelsLifetime:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     PowertrainLifetime:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
     CollisionToughness:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
   Hauling:
-    TotalScoreDisplay: 0
+    TotalScoreDisplay: 1
     LoadRating:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     TopSpeed:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
     AdhesionControl:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     HeatManagement:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
     Range:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 5
     CruiseDrivingEase:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     HillclimbDrivingEase:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 2
     DynamicBraking:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 2
   Shunting:
-    TotalScoreDisplay: 0
+    TotalScoreDisplay: 1
     Visibility:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 1
     Responsiveness:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     ShuntAcceleration:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     AccelerationDrivingEase:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 4
     SoloBraking:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
     CompressorStrength:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 2
     Compactness:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 1
     OutsideAccess:
-      ScoreType: 1
-      Value: 0
+      ScoreType: 2
+      Value: 3
   _pageNameJson: '{"Items":[{"Language":"English","Value":"Wardale 5AT"}]}'
-  _nicknameJson: '{"Items":[{"Language":"English","Value":"Proposed design / game
-    adaptation"}]}'
-  _loadJson: '{"Rating":"Medium","Tonnage":1200}'
-  _loadInclineJson: '{"Rating":"Bad","Tonnage":300}'
-  _loadInclineWetJson: '{"Rating":"Bad","Tonnage":250}'
+  _nicknameJson: '{"Items":[{"Language":"English","Value":"Advanced Technology Class
+    5"}]}'
+  _loadJson: '{"Rating":"Medium","Tonnage":1500}'
+  _loadInclineJson: '{"Rating":"Medium","Tonnage":400}'
+  _loadInclineWetJson: '{"Rating":"Bad","Tonnage":300}'
   _diagramJson: '{"HasFrontBumper":true,"HasRearBumper":false,"Height":3950,"IsThinVehicle":false,"Length":12366,"Width":3052}'
-  _techJson: '{"Tech1":{"Description":"wardale5at/catalogue/PROTO5AT/tech0/description","Icon":"SteamEngine","Type":"wardale5at/catalogue/PROTO5AT/tech0/type"},"Tech2":{"Description":"wardale5at/catalogue/PROTO5AT/tech1/description","Icon":"MechanicalTransmission","Type":"wardale5at/catalogue/PROTO5AT/tech1/type"},"Tech3":{"Description":"wardale5at/catalogue/PROTO5AT/tech2/description","Icon":"CompressedAirBrakeSystem","Type":"wardale5at/catalogue/PROTO5AT/tech2/type"},"Tech4":{"Description":"wardale5at/catalogue/PROTO5AT/tech3/description","Icon":"ClosedCab","Type":"wardale5at/catalogue/PROTO5AT/tech3/type"},"Tech5":{"Description":"wardale5at/catalogue/PROTO5AT/tech4/description","Icon":"Generic","Type":"wardale5at/catalogue/PROTO5AT/tech4/type"},"Tech6":{"Description":"wardale5at/catalogue/PROTO5AT/tech5/description","Icon":"Generic","Type":"wardale5at/catalogue/PROTO5AT/tech5/type"},"Tech7":{"Description":"wardale5at/catalogue/PROTO5AT/tech6/description","Icon":"UnitEffect","Type":"wardale5at/catalogue/PROTO5AT/tech6/type"}}'
-  _easeScore: '{"BrakeOperation":{"ScoreType":"NotApplicable","Value":0},"ControlsLayout":{"ScoreType":"NotApplicable","Value":0},"ItemStorage":{"ScoreType":"NotApplicable","Value":0},"LearningSimplicity":{"ScoreType":"NotApplicable","Value":0},"LightingOperation":{"ScoreType":"NotApplicable","Value":0},"MisuseTolerance":{"ScoreType":"NotApplicable","Value":0},"RemoteConnectivity":{"ScoreType":"NotApplicable","Value":0},"ReversingComfort":{"ScoreType":"NotApplicable","Value":0},"SoundComfort":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","WarningSystems":{"ScoreType":"NotApplicable","Value":0}}'
-  _maintScore: '{"CollisionToughness":{"ScoreType":"NotApplicable","Value":0},"EnergyEconomy":{"ScoreType":"NotApplicable","Value":0},"PowertrainLifetime":{"ScoreType":"NotApplicable","Value":0},"RepairEconomy":{"ScoreType":"NotApplicable","Value":0},"SanderAdjustability":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","WheelsLifetime":{"ScoreType":"NotApplicable","Value":0}}'
-  _haulScore: '{"AdhesionControl":{"ScoreType":"NotApplicable","Value":0},"CruiseDrivingEase":{"ScoreType":"NotApplicable","Value":0},"DynamicBraking":{"ScoreType":"NotApplicable","Value":0},"HeatManagement":{"ScoreType":"NotApplicable","Value":0},"HillclimbDrivingEase":{"ScoreType":"NotApplicable","Value":0},"LoadRating":{"ScoreType":"NotApplicable","Value":0},"Range":{"ScoreType":"NotApplicable","Value":0},"TopSpeed":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None"}'
-  _shuntScore: '{"AccelerationDrivingEase":{"ScoreType":"NotApplicable","Value":0},"Compactness":{"ScoreType":"NotApplicable","Value":0},"CompressorStrength":{"ScoreType":"NotApplicable","Value":0},"OutsideAccess":{"ScoreType":"NotApplicable","Value":0},"Responsiveness":{"ScoreType":"NotApplicable","Value":0},"ShuntAcceleration":{"ScoreType":"NotApplicable","Value":0},"SoloBraking":{"ScoreType":"NotApplicable","Value":0},"TotalScoreDisplay":"None","Visibility":{"ScoreType":"NotApplicable","Value":0}}'
+  _techJson: '{"Tech1":{"Description":"wardale5at/catalogue/PROTO5AT/steam","Icon":"SteamEngine","Type":"vc/techtype/steam"},"Tech2":{"Description":"vc/techdesc/mech_trans/s282a","Icon":"MechanicalTransmission","Type":"vc/techtype/mech_trans"},"Tech3":{"Description":"wardale5at/catalogue/PROTO5AT/heat","Icon":"HeatManagement","Type":"vc/techtype/heat_management"},"Tech4":{"Description":"vc/techdesc/air_brake/selflap","Icon":"CompressedAirBrakeSystem","Type":"vc/techtype/air_brake"},"Tech5":{"Description":"wardale5at/catalogue/PROTO5AT/power","Icon":"ElectricPowerSupplyAndTransmission","Type":"vc/techtype/electric_power"},"Tech6":{"Description":"vc/techdesc/cab_open/s282a","Icon":"ClosedCab","Type":"vc/techtype/cab_closed"},"Tech7":{"Description":"vc/techdesc/unit/primary","Icon":"UnitEffect","Type":"vc/techdesc/unit/primary_score"}}'
+  _easeScore: '{"BrakeOperation":{"ScoreType":"Score","Value":4},"ControlsLayout":{"ScoreType":"Score","Value":3},"ItemStorage":{"ScoreType":"Score","Value":3},"LearningSimplicity":{"ScoreType":"Score","Value":1},"LightingOperation":{"ScoreType":"Score","Value":3},"MisuseTolerance":{"ScoreType":"Score","Value":3},"RemoteConnectivity":{"ScoreType":"Score","Value":1},"ReversingComfort":{"ScoreType":"Score","Value":2},"SoundComfort":{"ScoreType":"Score","Value":2},"TotalScoreDisplay":"Average","WarningSystems":{"ScoreType":"Score","Value":4}}'
+  _maintScore: '{"CollisionToughness":{"ScoreType":"Score","Value":5},"EnergyEconomy":{"ScoreType":"Score","Value":1},"PowertrainLifetime":{"ScoreType":"Score","Value":5},"RepairEconomy":{"ScoreType":"Score","Value":3},"SanderAdjustability":{"ScoreType":"Score","Value":5},"TotalScoreDisplay":"Average","WheelsLifetime":{"ScoreType":"Score","Value":4}}'
+  _haulScore: '{"AdhesionControl":{"ScoreType":"Score","Value":3},"CruiseDrivingEase":{"ScoreType":"Score","Value":4},"DynamicBraking":{"ScoreType":"Score","Value":2},"HeatManagement":{"ScoreType":"Score","Value":5},"HillclimbDrivingEase":{"ScoreType":"Score","Value":2},"LoadRating":{"ScoreType":"Score","Value":3},"Range":{"ScoreType":"Score","Value":5},"TopSpeed":{"ScoreType":"Score","Value":5},"TotalScoreDisplay":"Average"}'
+  _shuntScore: '{"AccelerationDrivingEase":{"ScoreType":"Score","Value":4},"Compactness":{"ScoreType":"Score","Value":1},"CompressorStrength":{"ScoreType":"Score","Value":2},"OutsideAccess":{"ScoreType":"Score","Value":3},"Responsiveness":{"ScoreType":"Score","Value":3},"ShuntAcceleration":{"ScoreType":"Score","Value":4},"SoloBraking":{"ScoreType":"Score","Value":3},"TotalScoreDisplay":"Average","Visibility":{"ScoreType":"Score","Value":1}}'
