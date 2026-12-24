@@ -48,7 +48,7 @@ of it has been played: that is James's test.** The checks are listed at the end.
 ### What James found in the first 1.3 test version, and what was done
 
 James looked at the pictures of the first complete test version (24 December, 08:14) and found parts of it worse than 1.2.
-He was right. Everything outside was then compared again with 1.2 from fifteen fixed places, and with the side elevation laid over a
+He was right. Everything outside was then compared again with 1.2 from 24 fixed places, and with the side elevation laid over a
 true side view.
 
 | What James saw | Cause | Now |
@@ -63,6 +63,15 @@ true side view.
 
 Also found while looking: a mistake in the paint program left three out of four rows of every sheet without shading, which
 showed as fine stripes and ticks; the sand pipes ran through the brake hangers; bracket and slidebar touched the cap of the leading crank pin; in two existing skins a few small new parts borrowed paint from a yellow spot (`paint/agree.py` now groups the spots that look alike in all ten known skins). All corrected.
+
+Found in the last round, by the checks and by looking once more beside the S282:
+
+- With the second bar at the cab doors the hidden guides beside the steps had gone too, and a climber starting at an angle slid
+  off. The access check caught it (4 of 83 failed); the guides are back, unseen.
+- The worn front had broad dark bars that all began at one height. Now thin and broken up, as on the S282.
+- The thin oil pipes looked frayed: on the sheet they shared pixels with the boiler behind them. They now wear one calm spot of its paint.
+- A change to one part could move the paint of another. `Model/patches.tsv` now holds the layout that was looked at in all three
+  finishes and all ten skins; only new or changed pieces are given a place. `paint/suits.py` compares new pieces with the ten skins.
 
 ## D. Catalogue, licence and page
 
@@ -96,7 +105,7 @@ showed as fine stripes and ticks; the sand pipes ran through the brake hangers; 
 
 ## The checks
 
-All run from `tools/w13.sh`, without starting the game. Results on the test build of 24 December 2026, 08:14:
+All run from `tools/w13.sh`, without starting the game. Results on the test build of 24 December 2026, 11:23 (`build-1.3-test3`):
 
 | Check | 1.2 | 1.3 test build | Record in `evidence/` |
 |---|---|---|---|

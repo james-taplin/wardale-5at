@@ -25,7 +25,7 @@ def flip(c):
 class Part:
     def __init__(s): s.solids = []
     def add(s, vf, M=None, smooth=35, paint='near', only=0):
-        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place; ('like', function) looks at the old surface at function(position); ('old', function) does the same but may also use old pieces that are otherwise kept out; ('uv', place) names the place on the sheet itself; ('lay', function, place, name) lays the solid out itself, in metres from the middle of its patch: everything with one name shares a patch near that place; only: the last level of detail that still has it."""
+        """paint: 'near' takes the paint of the old surface behind each face; ('spot', point) gives the whole solid the paint of one place, and with 'under' behind it the sheet there stays the paint of what lies beneath; ('like', function) looks at the old surface at function(position); ('old', function) does the same but may also use old pieces that are otherwise kept out; ('uv', place) names the place on the sheet itself; ('lay', function, place, name) lays the solid out itself, in metres from the middle of its patch: everything with one name shares a patch near that place; only: the last level of detail that still has it."""
         if Q > only: return s
         v, f = vf; v = np.asarray(v, float); v = move(v, M) if M is not None else v; s.solids.append((v, f, smooth, paint, only >= 9)); return s
     def always(s, vf, M=None, smooth=35, paint='near'): return s.add(vf, M, smooth, paint, only=9)
@@ -255,6 +255,8 @@ class Paint:
             all_[t] = U
         if Q == 0: s.settle(v, tri, solid, rules, all_)                                      # from afar the plain paint does
         for (here, key), g in lay.items(): s.wish(np.array(g), all_, np.asarray(here), key)
+        for k, r in enumerate(rules):
+            if isinstance(r, tuple) and r[0] == 'spot' and 'under' in r and k in spot: s.wish(np.flatnonzero(np.asarray(solid) == k), all_, spot[k][0], '=')      # stays where it is, as a guest
         for t, ids in enumerate(tri):
             U = all_[t]
             for j, i in enumerate(ids):

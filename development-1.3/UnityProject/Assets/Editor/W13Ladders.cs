@@ -10,9 +10,10 @@ public static class W13Ladders
     // name, distance of the solid face from the centre line, floor above, bottom
     static readonly Dictionary<string,(float face,float deck,float low)> Loco=new Dictionary<string,(float,float,float)>{{"Cab left",(1.32f,1.40f,Low)},{"Cab right",(1.32f,1.40f,Low)},{"Front left running board",(1.37f,1.847f,Low)},{"Front right running board",(1.37f,1.847f,Low)}},
         Tender=new Dictionary<string,(float,float,float)>{{"Rear left",(1.42f,3.021f,Low)},{"Rear right",(1.42f,3.021f,Low)},{"Vestibule to tank top",(.35f,3.736f,1.45f)}};
-    // Handrails beside a ladder: distance along the loco from the ladder's middle, distance of the rail from the centre line, bottom, top. Each stands where the model has a rail (model/cab.py; the tender's hooped rails). The front steps have none.
+    // Solid guides either side of a ladder, unseen: they keep a climber who starts off centre or at an angle on the steps. Distance along the loco from the ladder's middle, distance from the centre line, bottom, top.
+    // At the cab and tender they stand within a hand's width of the visible rails. The front steps have no rails; there the guides stand out only 6 cm, so that nobody walking past catches on them.
     static readonly Dictionary<string,(float along,float x,float low,float high)[]> Rails=new Dictionary<string,(float,float,float,float)[]>{
-        {"Cab",new[]{(-.435f,1.352f,1.24f,2.42f),(.395f,1.352f,1.24f,2.42f)}},{"Rear",new[]{(-.365f,1.47f,1.20f,3.52f),(.365f,1.47f,1.20f,3.52f)}},{"Vestibule",new[]{(.36f,-.30f,1.93f,4.18f)}}};
+        {"Cab",new[]{(-.345f,1.385f,1.14f,2.96f),(.345f,1.385f,1.14f,2.96f)}},{"Front",new[]{(-.39f,1.37f,.84f,2.06f),(.39f,1.37f,.84f,2.06f)}},{"Rear",new[]{(-.365f,1.47f,1.20f,3.52f),(.365f,1.47f,1.20f,3.52f)}},{"Vestibule",new[]{(.36f,-.30f,1.93f,4.18f)}}};
     static float Deep(string n)=>n.StartsWith("Rear")?.20f:Depth;   // the tender ladders are tall: a little more to catch hold of when stepping over the edge
     static BoxCollider Box(Transform walk,string n,Vector3 c,Vector3 size,bool teleport=false){var g=new GameObject(n);g.layer=walk.gameObject.layer;g.transform.SetParent(walk,false);g.transform.position=c;var b=g.AddComponent<BoxCollider>();b.size=size;if(teleport)g.AddComponent<TeleportArcPassThroughProxy>();return b;}
     static void Set(GameObject root,Dictionary<string,(float face,float deck,float low)> list)
@@ -23,7 +24,7 @@ public static class W13Ladders
             t.position=new Vector3(solid+o*Deep(l.name)/2,mid,p.z);b.center=Vector3.zero;b.size=new Vector3(width,top-low,Deep(l.name));
             foreach(Transform old in walk.Cast<Transform>().Where(q=>q.name=="ladder step "+l.name||q.name=="handrail "+l.name||q.name=="door head "+l.name).ToArray())UnityEngine.Object.DestroyImmediate(old.gameObject);
             Box(walk,"ladder step "+l.name,new Vector3(solid-o*Depth/2,(top+low+.05f)/2,p.z),new Vector3(Depth,top-low-.05f,width+.01f));
-            if(Rails.ContainsKey(l.name.Split(' ')[0]))foreach(var r in Rails[l.name.Split(' ')[0]])Box(walk,"handrail "+l.name,new Vector3(inside?r.x:s*r.x,(r.low+r.high)/2,p.z+r.along),new Vector3(.12f,r.high-r.low,.037f),true);
+            foreach(var r in Rails[l.name.Split(' ')[0]])Box(walk,"handrail "+l.name,new Vector3(inside?r.x:s*r.x,(r.low+r.high)/2,p.z+r.along),new Vector3(.12f,r.high-r.low,.037f),true);
 if(l.name.StartsWith("Front"))Box(walk,"ladder step "+l.name,new Vector3(s*(face-.22f),deck-.03f,p.z),new Vector3(.36f,.06f,width+.01f));   // a flat landing over the rounded edge of the front casing
             Debug.Log("W13 ladder "+l.name+" at "+t.position.ToString("F3")+" size "+b.size.ToString("F3"));}
     }

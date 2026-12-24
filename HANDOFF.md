@@ -1,6 +1,6 @@
 # Wardale 5AT — current handover
 
-## 24 December 2026, midday — body, material and paint pass after James's verdict
+## 24 December 2026, midday — body, material and paint pass after James's verdict: second 1.3 test version
 
 James looked at the first complete 1.3 test version and found parts of it worse than 1.2: lamp not joined to the boiler, double
 railings, pipes that did not match, everything reddish; he wants the 1.2 wheels back. Later he added: the triangular cab windows are missing, and the
@@ -15,10 +15,16 @@ rails on top of the tender end in the air. All of it is dealt with in `developme
   stand on. `paint/ship.py` renews `ModData/BuiltinPaints`; before, that folder still held the reddish sheets. In the blue finish door, front and rear are golden yellow
   again as in 1.2, with orange only for the lining.
 - **Clearance:** 96 positions, only the four bearing openings 1.2 has too (`evidence/gear-clearance-1.3.txt`).
-- **Compared with 1.2** from fifteen fixed spots plus close-ups, and with six installed skins on the new shapes.
+- **Compared with 1.2** from 24 fixed spots in all three finishes, and all ten skins in use on the new shapes.
+- **Layout is fixed:** `Model/patches.tsv` holds which patch of paint each new piece has. Only new or changed pieces are given one; after that look at
+  every finish, run `paint/suits.py` (compares with the ten skins), then `W13_KEEP=1 tools/w13.sh gear` adds them to the list.
 
-- **Built:** not yet from this state. Next: `W13Parts.Run`, sheets into the project (`W13Paint.cs`), one build, then the access, rehearsal and paint checks.
-- **Installed:** NO. The game still has the earlier checkpoint build (ccl_bundle 3c1ff62a…). Show James pictures first, then ask.
+- **Built:** yes, 24 December 11:23, `development-1.3/build-1.3-test3` (not in Git). ccl_bundle SHA-256
+  47e296c3b32d94928c03d80efbfe10c177d1aadd4c96c0076898b3748d31b603.
+- **Checked outside the game, on that build:** loading, driving, paint, licence, damage and saving 117 of 117; ladders, cab, teleport and reach 83 of 83;
+  pictures of the built file match the working files in all three finishes (`W13_MOD=<mod folder> tools/w13.sh render`).
+- **Installed:** NO. The game still has the earlier checkpoint build (ccl_bundle 3c1ff62a…). James was shown the pictures; ask before replacing it.
+- **Committed:** locally.
 - **Pushed, packaged for release, published:** no. **Played:** no.
 
 Do not repeat: judging paint by numbers or in poor light; raw copper, brass or bright steel outside; anything running beside the handrail; new wheels.

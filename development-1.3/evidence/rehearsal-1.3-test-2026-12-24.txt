@@ -1,4 +1,4 @@
-Build of 24 December 2026, 08:14. Each check once.
+Build of 24 December 2026, 11:23 (build-1.3-test3). Each check once.
 117 passed, 0 failed
 
 == Loading and driving
@@ -165,7 +165,7 @@ pass  the game's own paint code has no complaints
 pass  Skin Manager has no complaints
 pass  the six paints handed to Skin Manager look like the built-in ones
 
-== Licence, controls, damage, saving
+== Licence, damage, saving and care
 pass  the licence mod reads the licence the locomotive asks for   "WARDALE5AT", $75000; tender asks for ""
 pass  the licence has a picture   256 x 256
 pass  no other installed mod uses that licence name

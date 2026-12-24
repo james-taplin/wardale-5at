@@ -7,7 +7,9 @@ public static class W13Look
     static string Env(string n,string d=null){var v=Environment.GetEnvironmentVariable(n);return string.IsNullOrEmpty(v)?d:v;}
     static float F(string s)=>float.Parse(s,CultureInfo.InvariantCulture);
     static Vector3 V(string s){var p=s.Split(',');return new Vector3(F(p[0]),F(p[1]),F(p[2]));}
-    public static CCL.Types.CustomCarPack Pack=>AssetDatabase.LoadAssetAtPath<CCL.Types.CustomCarPack>(WardaleSourceTools.PackPath);
+    static CCL.Types.CustomCarPack built;
+    /// The project's pack or, with W13_MOD, the one inside a built mod folder: shows what a build really contains.
+    public static CCL.Types.CustomCarPack Pack{get{var mod=Env("W13_MOD");if(mod==null)return AssetDatabase.LoadAssetAtPath<CCL.Types.CustomCarPack>(WardaleSourceTools.PackPath);if(!built)built=AssetBundle.LoadFromFile(Path.Combine(mod,"ccl_bundle")).LoadAllAssets<CCL.Types.CustomCarPack>().Single();return built;}}
     static string PathOf(Transform t){string s=t.name;while(t.parent){t=t.parent;s=t.name+"/"+s;}return s;}
 
     /// Every object of every prefab: path, active, mesh, triangles, materials, distance level, other parts.
