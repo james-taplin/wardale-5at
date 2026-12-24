@@ -14,7 +14,11 @@ James asked for a bug sweep, whether the fire still goes out with a flat battery
   `evidence/fire-battery-links-1.3-test4-2026-12-24.txt`.
 - **Build:** `development-1.3/build-1.3-test4` (not in Git): the same ccl_bundle as below (47e296c3…), new library
   (SHA-256 f7fea327dbf58e9f7a5dbda4dacf0c56b4489884ffed88bb46db5c540ed04791), readme and changelog. All checks pass.
-- **Installed:** NO, the game has the build of 11:23. Ask James. **Committed:** locally. **Pushed, published:** no. **Played:** no.
+- **Installed:** yes, 24 December 2026, 22:30, at James's word; every file matches `build-1.3-test4`. The build it replaced is `build-1.3-test3`,
+  proven identical to the installed files just before.
+- **`BuiltinPaints` stays**, decided by James. The mod's version is 1.3.
+- **Committed:** locally. **Pushed:** no: James asked for main to be pushed, but there is no remote and no 5AT repository on GitHub yet;
+  asked James about creating one. **Published:** no. **Played:** no.
 
 ## 24 December 2026, midday — body, material and paint pass after James's verdict: second 1.3 test version
 
