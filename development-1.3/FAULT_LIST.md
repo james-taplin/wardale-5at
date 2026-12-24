@@ -14,7 +14,7 @@ of it has been played: that is James's test.** The checks are listed at the end.
 | A2 | Open cab doors blocked teleporting | 310 of 1,692 aims landed on a door | Fixed |
 | A3 | The main flame died when the battery ran flat | Rehearsal: fire out within seconds | Fixed. A proved flame needs only steam, oil and air |
 | A4 | The fire could go out after a reload | Happened when the tender joined half a second late | Fixed |
-| A6 | A save made in steam with a flat battery, or MAIN off, came back with the fire out | Reload check: failed in 1.2 and in the build of 24 December 11:23 | Fixed in test 4 |
+| A6 | A save made in steam with a flat battery, or MAIN off, came back with the fire out | Reload check: failed in the build of 24 December 11:23. In 1.2 the fire was already out before the save | Fixed in test 4 |
 | A5 | The battery was very small | 1,111 Wh: fans at full for 43 minutes, lights for 129 | Fixed. 10,000 Wh: 6 hours and 19 hours |
 
 ## B. Played wrongly
