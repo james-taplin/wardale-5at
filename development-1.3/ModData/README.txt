@@ -112,7 +112,8 @@ moment and switch MAIN on again. Lighting a new fire needs the battery.
 AUDIO AND COMPATIBILITY
 The hooter sounds one 450 Hz note. At about full pull with 14 bar (200 psi) or more
 in the boiler it breaks into its overtone, three times as high. With less pressure or
-less pull it keeps its note. This is an interpretation, not a measured 5AT whistle.
+less pull it keeps its note. The pitch follows the handle a little, so it can be played.
+This is an interpretation, not a measured 5AT whistle.
 The exhaust is new: deeper, heavier single beats that run into a continuous roar
 at speed. Burner, fan and buzzer sounds are unchanged.
 See AUDIO_CREDITS.txt for where the sounds come from.

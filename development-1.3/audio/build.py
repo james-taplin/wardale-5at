@@ -1,6 +1,6 @@
-"""Writes the 5AT's exhaust clips in the voice James chose (B, deep and heavy) and the two hooter loops.
+"""Writes the 5AT's exhaust clips in the voice James chose (B, deep and heavy) and the four hooter clips (A, British).
 
-    python build.py            writes into the Unity project
+    python build.py            writes into the Unity project (python build.py hooter: only the hooter)
 Levels: a beat in the running loop and the same beat on its own share one gain, so the change-over at 7 to 9 beats a second is not heard. That gain makes each load
 as loud to the ear as 1.2's was, plus a little, so the balance against the wheels, the fan and the hooter stays as approved.
 """
@@ -8,7 +8,7 @@ import sys, numpy as np
 from multiprocessing import Pool
 from chuff import *
 from audition import loud
-from hooter import loops as hooter
+from hooter_voices import game as hooter
 VOICE = VOICES['B']; OUT = os.path.join(HERE, '../UnityProject/Assets/Wardale5AT/Audio')
 EAR = {l: float(loud(read(f'{HERE}/../../source-release-1.2/Wardale 5AT Source 1.2/UnityProject/Assets/Wardale5AT/Audio/5at_{l}_12chuffs_loop.wav'))) for l in POWER}         # loudness of 1.2's 12-beat loops
 LOUDER = 1.15
@@ -25,6 +25,7 @@ def bank(load):
 
 
 if __name__ == '__main__':
+    if 'hooter' in sys.argv: hooter(OUT); sys.exit()
     print('1.2:', {l: round(e, 4) for l, e in EAR.items()})
     with Pool(3) as p: print('\n'.join(r for rows in p.map(bank, POWER) for r in rows))
-    for n, x in zip(('note', 'overtone'), hooter()): write(f'{OUT}/5at_hooter_{n}_loop.wav', x); print('hooter', n, 'peak', round(abs(x).max(), 2), 'ear', round(float(loud(x)), 3))
+    hooter(OUT)

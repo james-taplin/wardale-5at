@@ -1,5 +1,16 @@
 # Wardale 5AT — current handover
 
+## 25 December 2026 — new hooter in 1.3.0
+
+- **James chose voice A, British,** from three. What real whistles do and how it is made: `development-1.3/audio/HOOTER_RESEARCH.md`; numbers in `audio/hooter_voices.py`,
+  mirrored in `W13Sound.cs`. Same two pitches at full pull; two layers added (steam, starting squeak); pitch follows boiler pressure times pull (`fiveATHooterPitch`).
+- **Build:** `development-1.3/build-1.3.0-hooterA` (not in Git), version still 1.3.0. ccl_bundle SHA-256 f6dc876705c4c25380e84693cb7655e5fffa72e8fa0b6b6d8fbcd1d78b3b6944.
+  Besides the bundle only README, CHANGELOG and AUDIO_CREDITS differ from the first 1.3.0.
+- **Checked outside the game:** all tests pass, a 1.2 save included (`development-1.3/evidence/hooter-1.3.0-2026-12-25.txt`). In the saved prefabs only the hooter changed.
+- **Installed:** yes, 25 December 2026, at James's word; every file matches the build. The one it replaced is `build-1.3.0`. **Played:** not yet.
+- **ZIP:** `deliveries/5AT Release 1.3.0 new hooter/Wardale_5AT_1.3.0.zip`, SHA-256 9b46fd2cf063bfd42aece1af1d22f6dfa8bec38037f98c69c76446626668110b.
+- **Pushed, published:** no. The 1.3.0 on GitHub still has the old hooter.
+
 ## 24 December 2026, night — 1.3.0 released on GitHub
 
 - **Release:** https://github.com/james-taplin/wardale-5at/releases/tag/v1.3.0, at James's word; James uploads the same ZIP to Nexus.

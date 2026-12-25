@@ -102,10 +102,9 @@ Use the CUBBY switch beside the rear cab door for its downward-facing light;
 MAIN must be on.
 
 AUDIO AND COMPATIBILITY
-The hooter is a single-note 450 Hz interpretation. Pitch gently falls with actual
-boiler pressure towards 423 Hz near zero gauge pressure; available steam still
-limits flow and silences it at zero. A quiet second harmonic emerges over the
-last 15 percent of pull. This is not a measured 5AT whistle.
+The hooter is a single-note 450 Hz interpretation. Pitch falls with boiler pressure
+and with less pull, towards 396 Hz as it is shut. At full pull with 14 bar or more it
+breaks into its overtone, 1350 Hz. This is not a measured 5AT whistle.
 Exhaust uses twelve distinct recorded releases with added jet texture and
 continuous spectrum-derived running beds. See AUDIO_CREDITS.txt for provenance.
 The fan sample is unchanged; pre4 low-speed volume/pitch response is retained

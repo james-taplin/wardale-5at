@@ -31,12 +31,18 @@ public static class W13Sound
     }
     // Note and overtone against the hooter drive. The drive is the pull, held to .8 until the boiler has about 14 bar on the gauge, so only a full pull on a full boiler reaches the top.
     static readonly float[] Note={0,0,.02f,.06f,.10f,.22f,.30f,.48f,.55f,.68f,.80f,.90f,.90f,.92f,.955f,.30f,1,.24f},Over={0,0,.89f,0,.955f,.82f,1,1};
+    // The steam opens first and closes last; the squeak is heard once at the start of a blow. Pitch follows pressure times pull. Same numbers as LEVELS and PITCH in audio/hooter_voices.py.
+    static readonly float[] Steam={0,0,.015f,.30f,.10f,.62f,.35f,.80f,.80f,.92f,1,1},Speak={0,0,.04f,0,.12f,.7f,.5f,.9f,1,1},Bend={0,.88f,.05f,.915f,.12f,.945f,.30f,.968f,.50f,.981f,.75f,.991f,1,1};
+    static readonly string[] HooterClips={"5at_hooter_note_loop","5at_hooter_overtone_loop","5at_hooter_steam_loop","5at_hooter_speak_loop"};
     public static void Hooter(GameObject root)
     {
-        var audio=root.GetComponentsInChildren<LayeredAudioProxy>(true).Single(a=>a.name=="Original 5AT single bell hooter");if(audio.layers.Count!=2)throw new Exception("Expected two hooter layers");
-        var names=new[]{"Hooter note","Hooter overtone"};var clips=new[]{"5at_hooter_note_loop","5at_hooter_overtone_loop"};var curves=new[]{Note,Over};
-        for(int i=0;i<2;i++){var l=audio.layers[i];l.name=l.gameObject.name=names[i];l.source.clip=Clip(clips[i]);l.volumeCurve=Line(curves[i]);}
-        audio.GetComponents<LayeredAudioPortReaderProxy>().Single(r=>r.updateType==LayeredAudioPortReaderProxy.UpdateType.SET_VOLUME).portId="fiveATHooterDrive.MUL_OUT";
+        var audio=root.GetComponentsInChildren<LayeredAudioProxy>(true).Single(a=>a.name=="Original 5AT single bell hooter");
+        while(audio.layers.Count<4){var g=Object.Instantiate(audio.layers[0].gameObject,audio.transform);audio.layers.Add(g.GetComponent<AudioLayerProxy>());}
+        if(audio.layers.Count!=4)throw new Exception("Expected four hooter layers");
+        var names=new[]{"Hooter note","Hooter overtone","Hooter steam","Hooter speak"};var curves=new[]{Note,Over,Steam,Speak};
+        for(int i=0;i<4;i++){var l=audio.layers[i];l.name=l.gameObject.name=names[i];l.source=l.GetComponent<AudioSource>();l.source.clip=Clip(HooterClips[i]);l.volumeCurve=Line(curves[i]);l.usePitchCurve=true;l.pitchCurve=i==2?Line(0,1,1,1):Line(Bend);}
+        var readers=audio.GetComponents<LayeredAudioPortReaderProxy>();readers.Single(r=>r.updateType==LayeredAudioPortReaderProxy.UpdateType.SET_VOLUME).portId="fiveATHooterDrive.MUL_OUT";
+        var pitch=readers.Single(r=>r.updateType==LayeredAudioPortReaderProxy.UpdateType.SET_PITCH);pitch.portId="fiveATHooterPitch.MUL_OUT";pitch.inMapMin=0;pitch.inMapMax=22;
     }
     static T Part<T>(SimConnectionsDefinitionProxy sim,string id,Transform parent) where T:SimComponentDefinitionProxy
     {
@@ -51,8 +57,9 @@ public static class W13Sound
         var top=Part<ConfigurableFunctionDefinitionProxy>(sim,"fiveATHooterTop",parent);top.type=ConfigurableFunctionDefinitionProxy.FunctionType.MIN;var gate=Part<ConfigurableFunctionDefinitionProxy>(sim,"fiveATHooterGate",parent);gate.type=ConfigurableFunctionDefinitionProxy.FunctionType.MAX;
         foreach(var f in new[]{top,gate}){f.readers=new[]{new PortReferenceDefinition(DVPortValueType.GENERIC,"P0"),new PortReferenceDefinition(DVPortValueType.GENERIC,"P1")};f.outReadOut=new PortDefinition(DVPortType.READONLY_OUT,DVPortValueType.GENERIC,"OUT");}
         var drive=Part<ConfigurableMultiplierDefinitionProxy>(sim,"fiveATHooterDrive",parent);drive.aReader=new PortReferenceDefinition(DVPortValueType.GENERIC,"A");drive.bReader=new PortReferenceDefinition(DVPortValueType.GENERIC,"B");drive.mulReadOut=new PortDefinition(DVPortType.READONLY_OUT,DVPortValueType.GENERIC,"MUL_OUT");
+        var bend=Part<ConfigurableMultiplierDefinitionProxy>(sim,"fiveATHooterPitch",parent);bend.aReader=new PortReferenceDefinition(DVPortValueType.PRESSURE,"A");bend.bReader=new PortReferenceDefinition(DVPortValueType.GENERIC,"B");bend.mulReadOut=new PortDefinition(DVPortType.READONLY_OUT,DVPortValueType.GENERIC,"MUL_OUT");Link(sim,"fiveATHooterPitch.A","boiler.PRESSURE");Link(sim,"fiveATHooterPitch.B","exhaust.WHISTLE_FLOW_NORMALIZED");
         Link(sim,"fiveATHooterSteam.IN","boiler.PRESSURE");Link(sim,"fiveATHooterTop.P0","fiveATHooterSteam.OUT");Link(sim,"fiveATHooterTop.P1","fiveATHooterLimits.FULL");Link(sim,"fiveATHooterGate.P0","fiveATHooterTop.OUT");Link(sim,"fiveATHooterGate.P1","fiveATHooterLimits.HELD");Link(sim,"fiveATHooterDrive.A","exhaust.WHISTLE_FLOW_NORMALIZED");Link(sim,"fiveATHooterDrive.B","fiveATHooterGate.OUT");
-        foreach(var p in new SimComponentDefinitionProxy[]{limits,steam,top,gate,drive})p.OnValidate();sim.OnValidate();
+        foreach(var p in new SimComponentDefinitionProxy[]{limits,steam,top,gate,drive,bend})p.OnValidate();sim.OnValidate();
     }
     public static void Edit(string prefab,params Action<GameObject>[] steps)
     {
@@ -61,10 +68,11 @@ public static class W13Sound
     }
     public static void Build()
     {
-        AssetDatabase.Refresh();foreach(var p in Rates.SelectMany(r=>Loads.Select(l=>"5at_"+l+"_"+r+"chuffs_loop")).Concat(new[]{"5at_hooter_note_loop","5at_hooter_overtone_loop"}))Import(Clips+p+".wav");
+        AssetDatabase.Refresh();foreach(var p in Rates.SelectMany(r=>Loads.Select(l=>"5at_"+l+"_"+r+"chuffs_loop")).Concat(HooterClips))Import(Clips+p+".wav");
         Edit("PROTO5AT_Sound",Exhaust,Hooter);Edit("PROTO5AT_template",HooterDrive);
         foreach(var old in Loads.SelectMany(l=>new[]{12,24,36}.Select(r=>"5at_"+l+"_"+r+"chuffs_loop")).Concat(new[]{"5at_single_note_hooter_pre4_body_loop","5at_single_note_hooter_pre4_top_octave_loop"}))AssetDatabase.DeleteAsset(Clips+old+".wav");
         AssetDatabase.SaveAssets();Debug.Log("W13 sound: 4 running loops, 36 single beats, hooter note and overtone");
     }
+    public static void RunHooter(){int code=0;try{AssetDatabase.Refresh();foreach(var p in HooterClips)Import(Clips+p+".wav");Edit("PROTO5AT_Sound",Hooter);Edit("PROTO5AT_template",HooterDrive);AssetDatabase.SaveAssets();Debug.Log("W13 hooter: four layers");}catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);}
     public static void Run(){int code=0;try{Build();}catch(Exception e){code=1;Debug.LogException(e);}EditorApplication.Exit(code);}
 }

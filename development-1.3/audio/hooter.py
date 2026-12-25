@@ -1,4 +1,6 @@
-"""The 5AT's hooter: one stopped bell, 450 Hz, that breaks into its overtone when it is blown hard.
+"""The hooter 1.3.0 first had, kept for comparison; the present one is in hooter_voices.py.
+
+The 5AT's hooter: one stopped bell, 450 Hz, that breaks into its overtone when it is blown hard.
 
 A stopped bell can only sound the odd steps of its note (1, 3, 5 ...). Blown harder than its mouth can hold, it jumps to the next one up, the third: three times the pitch, with the
 old note left faintly underneath. Two loops are made, both from the same bell, so they never beat against each other:

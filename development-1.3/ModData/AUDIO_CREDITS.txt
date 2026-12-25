@@ -1,8 +1,9 @@
 WARDALE 5AT 1.3.0 AUDIO SOURCES
 
 Hooter
-First-party synthesis: a stopped bell of 450 Hz and its overblown third partial, with
-breath noise. No recording is used.
+First-party synthesis: one bell of 450 Hz and its overblown third partial, with steam and
+a short squeak as it starts. How much a real whistle wavers was measured from recordings
+on Wikimedia Commons; no recording is used.
 
 Exhaust
 First-party synthesis: the roar of a steam jet, the push of the pressure pulse and
