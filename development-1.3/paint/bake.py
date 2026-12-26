@@ -14,7 +14,7 @@ for i, p in enumerate(m.path):
     n = m.nodes[i]
     if not n['mesh'] or n['mesh'].startswith('builtin') or n['lod'] or not n['render'] or p.split('/')[0] not in want or 'exploded' in p: continue
     g = geo(i); v, nn = place(i, g)
-    if m.shown(i) and 'Glare' not in p and any(n['materials']): allv.append(v); allt.append(g.tris + kk); kk += len(v)      # the lamps' glow planes and switched-off parts throw no shade
+    if m.shown(i) and 'Glare' not in p and 'plate anchor' not in p and any(n['materials']): allv.append(v); allt.append(g.tris + kk); kk += len(v)      # the lamps' glow planes, the stand-ins for the game's number boards and switched-off parts throw no shade
     for j, q in enumerate(n['materials']):
         if not q or f'5AT_{SHEET}_surface' not in q or 0 not in g.uv or j >= len(g.sub) or not len(g.sub[j]): continue
         name = '/'.join(p.split('/')[-2:]) if 'native' in n['name'] else p.split('/')[-1] ; name = name.split('/native')[0]

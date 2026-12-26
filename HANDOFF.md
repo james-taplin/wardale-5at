@@ -1,5 +1,31 @@
 # Wardale 5AT — current handover
 
+## 26 December 2026 — all five of the game's paints, number boards moved; 1.3.0 held open
+
+- **Asked by James:** fill the game's five paint slots, move the number boards of engine and tender to the places marked on two pictures, mend the blue on
+  the cubby ladder, install for testing.
+
+| Name in the game | Name in the files | Paint |
+|---|---|---|
+| DVRT, Primer | `DVRT`, `Null` | as before |
+| DVRT New | `DVRT_New` | James's skin "5AT SOL Black Maintained 4K", brought to the 2K of the game's own sheets; only places it did not fit are repainted (`paint/adopt.py`) |
+| Demo. New | `Relic` | the blue that was DVRT New |
+| Demo. Old | `Relic_Rusty` | that blue worn out, after the S282's Demo paint (`paint/paint.py`); frames, brakes and fittings rust with it, in this paint only |
+
+- **A new engine is now black,** and so is any existing engine in DVRT New.
+- **Number boards** (`W13Plates.cs`): engine 1.58 m up and 3.0 m behind the middle, tender 1.42 m up over the rear bogie. The old boards had left a dark patch in the
+  baked shading of DVRT and the blue; `paint/bake.py` now leaves them out and all sheets were painted again.
+- **Cubby ladder:** the rails took their paint from the tender side next to them. They now sit on plain steel in every paint (`Model/tender.py`, `BARE`). The roof round
+  the cubby had the cubby's own colour in DVRT, Primer and blue; mended in all.
+- **Fault in the released 1.3.0, now mended:** with Skin Manager installed, DVRT New got DVRT's chipped-paint layer, and DVRT New and Primer got DVRT's
+  worn cab, because every `skin.json` in `BuiltinPaints` named DVRT as its base. Each now names its own.
+- **Checks:** all pass on this build; the new ones fail on the build before it, as they should (`development-1.3/evidence/paints-1.3.0-2026-12-26.txt`).
+- **Build:** `development-1.3/build-1.3.0-paints` (not in Git), version still 1.3.0. SHA-256: ccl_bundle
+  b38434261e5a95f68a25f8d024b5c999678d641cb4d5b22da5679342398e8359, library 1445b95c3c96259abd50abd8fbe6a64d0126bdd2053842b81d055a7c6557da61.
+- **Installed:** yes, 26 December 2026, at James's word; every file matches the build. The one it replaced is `build-1.3.0-hooterA`. **Played:** not yet.
+- **ZIP, pushed, published:** no. The 1.3.0 on GitHub has the old hooter and three paints.
+- **Next:** James's verdict in the game; then a new ZIP and, at James's word only, push and release. The other extra skins stay paused.
+
 ## 25 December 2026 — new hooter in 1.3.0
 
 - **James chose voice A, British,** from three. What real whistles do and how it is made: `development-1.3/audio/HOOTER_RESEARCH.md`; numbers in `audio/hooter_voices.py`,

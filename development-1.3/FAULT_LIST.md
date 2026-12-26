@@ -95,6 +95,16 @@ Found in the last round, by the checks and by looking once more beside the S282:
 - **Licence.** The licence mod reads it, the locomotive asks for the right one, and no other installed mod uses the name.
 - **Leading bogie has brake blocks only at the front of its rear axle.** Intended: the driving wheel is 28 cm behind.
 
+## What James found on 26 December 2026, and what came to light on the way
+
+| Fault | Cause | Now |
+|---|---|---|
+| Number boards sat too high on cab and tender | Places taken over from 1.2 | Low on the cab side and over the rear tender bogie |
+| Blue on the ladder in the tender's cubby | The new rails borrowed paint from the tender side | Plain steel in every paint |
+| Roof round the cubby in another colour | It had the cubby's colour in the 1.2 zones | Same paint as the rest of the roof |
+| Dark patch where the old boards hung | They threw shade in the bake | Left out of the bake, sheets painted again |
+| With Skin Manager: chipped layer on DVRT New, worn cab in DVRT New and Primer | All base themes said DVRT | Each paint names its own; looks the same with and without |
+
 ## F. Open
 
 - **VR.** Three shaders carry corrections for headsets. Only a headset can show whether they work.
@@ -113,6 +123,7 @@ All run from `tools/w13.sh`, without starting the game. Results on the test buil
 | Loading, driving, paint, licence, damage, saving (`rehearse`) | Fails on A3 to A5, B1, B3, B5, D3 and paint | 117 passed, 0 failed | `rehearsal-1.3-test-2026-12-24.txt`, `rehearsal-release-1.2.txt`, `licence-damage-save-release-1.2.txt` |
 | Ladders, cab, teleport, reach (`unity W13Access.Run`) | 54 passed, 29 failed | 83 passed, 0 failed | `access-1.3-test-2026-12-24.txt`, `access-release-1.2.txt` |
 | Flat battery, reload without power, links, package, random driving (`W13_ONLY=Helper,Flame` and so on) | Fire lost in 15 of 15 | Test 4: all passed, 28 random drives without a fault | `fire-battery-links-1.3-test4-2026-12-24.txt` |
+| Five paints with and without Skin Manager, number boards (`W13_ONLY=Helper,Paints` and `Links`) | not run; build of 25 December: 15 failed | Build of 26 December: all passed | `paints-1.3.0-2026-12-26.txt` |
 | Running gear clearance, 96 positions | 10 clashes | 4 left, all bearings and openings | `gear-clearance-*.txt` |
 
 A save made in steam by 1.2 loads in 1.3 and carries on under steam. The paint check stops part-way on 1.2, because one of

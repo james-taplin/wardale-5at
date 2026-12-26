@@ -3,11 +3,11 @@ WARDALE 5AT 1.3.0
 INSTALL
 Close Derail Valley and install this ZIP directly through Unity Mod Manager.
 Requires Custom Car Loader and Custom Licenses. Skin Manager is optional.
-Keep the included DLL and BuiltinPaints folder. The three base paints (DVRT, DVRT New
-and Primer) are included; remove the obsolete separate Builtin Paints companion
-if it is still installed.
+Keep the included DLL and BuiltinPaints folder. All five of the game's paints are included:
+DVRT, DVRT New (gloss black), Primer, Demo. New (blue) and Demo. Old (the blue, worn out).
+Remove the obsolete separate Builtin Paints companion if it is still installed.
 Fully restart the game after installation. Do not hot-reload the mod.
-The three base paints work with the game's own paint cans, sand can and radio.
+The five paints work with the game's own paint cans, sand can and radio.
 The separate Kss brake mod remains optional. Existing saves carry over.
 Older 5AT skin packs still load, but are not yet fitted to the new parts. An updated
 pack will follow.

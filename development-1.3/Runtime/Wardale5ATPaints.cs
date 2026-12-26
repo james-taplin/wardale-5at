@@ -93,8 +93,8 @@ namespace Wardale5AT
                 entry.Logger.Log(entry.Active
                     ? "Registered " + count + " embedded 2K paint definitions after CCL activation."
                     : "Unloaded this pack's Skin Manager definitions.");
-                if (entry.Active && count != 6)
-                    entry.Logger.Warning("Expected six 5AT paint definitions; check the preceding Skin Manager diagnostics.");
+                if (entry.Active && count != 10)
+                    entry.Logger.Warning("Expected ten 5AT paint definitions; check the preceding Skin Manager diagnostics.");
             }
             catch (TargetInvocationException ex)
             {

@@ -26,6 +26,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2d334c24cb3b239479c4343139a79e5b, type: 2}
   - {fileID: 11400000, guid: 9501818ea86781642bc7dafcd8cb3f96, type: 2}
   - {fileID: 11400000, guid: 4d164dd6911e4e64ba3fa0597333b7cf, type: 2}
+  - {fileID: 11400000, guid: 83c318ddb37fc2b489cee2a039267371, type: 2}
+  - {fileID: 11400000, guid: e2f3d2fd053329d4dafc5b2d316c7638, type: 2}
   ProceduralMaterials: {fileID: 0}
   ExtraTranslations: {fileID: 11400000, guid: b713902116e3dc64bb8c482b7b688567, type: 2}
   AdditionalDependencies:

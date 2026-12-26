@@ -1,0 +1,671 @@
+Offline rehearsal of build-1.3.0-paints, 26 December 2026 (tools/w13.sh rehearse, parts side by side)
+
+== links
+77 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  both number boards of the engine hang where they belong   (1.32, 1.58, -3.00) (-1.32, 1.58, -3.00)
+pass  both number boards of the tender hang where they belong   (1.32, 1.42, -2.85) (-1.32, 1.42, -2.85)
+pass  every port and breaker named on the engine exists   216 names
+pass  every port and breaker named on the tender exists   32 names
+pass  no lost meshes, materials or detail levels on the engine   0
+pass  no lost meshes, materials or detail levels on the tender   0
+pass  no lost scripts on the engine
+pass  no lost scripts on the tender
+pass  nothing complains about the 5AT's own library
+pass  nothing complains while looking through the links
+pass  nothing else is in the package
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's simulation controller is there
+pass  the package does not require Skin Manager   "DVCustomCarLoader", "DVCustomLicenses"
+pass  the picture folder holds nothing but the same five   DVRT_New_engine, DVRT_New_tender, DVRT_engine, DVRT_tender, Null_engine, Null_tender, Relic_Rusty_engine, Relic_Rusty_tender, Relic_engine, Relic_tender
+pass  the readme does not offer skins that are being held back
+pass  the vehicle file holds exactly the game's five paints   DVRT, DVRT_New, Null, Relic, Relic_Rusty
+
+== paints
+98 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  Skin Manager has no complaints
+pass  a new engine wears DVRT New   6 painted areas, 370 surfaces
+pass  a new tender wears DVRT New   2 painted areas, 110 surfaces
+pass  engine painted DVRT all over   0 of 370 wrong
+pass  engine painted DVRT_New all over   0 of 370 wrong
+pass  engine painted Null all over   0 of 370 wrong
+pass  engine painted Relic all over   0 of 370 wrong
+pass  engine painted Relic_Rusty all over   0 of 370 wrong
+pass  every surface on the paint lists of the engine is there   0 of 370 gone
+pass  every surface on the paint lists of the tender is there   0 of 110 gone
+pass  no painted part of the engine is forgotten
+pass  no painted part of the tender is forgotten
+pass  nothing complains about the 5AT's own library
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  tender painted DVRT all over   0 of 110 wrong
+pass  tender painted DVRT_New all over   0 of 110 wrong
+pass  tender painted Null all over   0 of 110 wrong
+pass  tender painted Relic all over   0 of 110 wrong
+pass  tender painted Relic_Rusty all over   0 of 110 wrong
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's own paint code has no complaints
+pass  the game's radio and cans accept all five paints on the engine
+pass  the game's radio and cans accept all five paints on the tender
+pass  the game's simulation controller is there
+pass  the ten paints handed to Skin Manager look like the built-in ones
+pass  with Skin Manager DVRT on the engine looks as it does without   0 differences on 370 surfaces
+pass  with Skin Manager DVRT on the tender looks as it does without   0 differences on 110 surfaces
+pass  with Skin Manager DVRT_New on the engine looks as it does without   0 differences on 370 surfaces
+pass  with Skin Manager DVRT_New on the tender looks as it does without   0 differences on 110 surfaces
+pass  with Skin Manager Null on the engine looks as it does without   0 differences on 370 surfaces
+pass  with Skin Manager Null on the tender looks as it does without   0 differences on 110 surfaces
+pass  with Skin Manager Relic on the engine looks as it does without   0 differences on 370 surfaces
+pass  with Skin Manager Relic on the tender looks as it does without   0 differences on 110 surfaces
+pass  with Skin Manager Relic_Rusty on the engine looks as it does without   0 differences on 370 surfaces
+pass  with Skin Manager Relic_Rusty on the tender looks as it does without   0 differences on 110 surfaces
+
+== extras
+80 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  a save made in steam with the older version carries on   17.5 bar, water 81.8%, battery 96.2%, 0 lit main
+pass  all 41 controls light up when a hand comes near   0 do not
+pass  engine damage reaches the game's damage part   steamEngine.GENERATED_MECHANICAL_DAMAGE, oilingPoints.MECHANICAL_DAMAGE; body: 
+pass  engine wheels and machinery can be damaged and repaired   body 8000, wheels 2000, machinery 2500
+pass  no other installed mod uses that licence name
+pass  nothing complains about damage
+pass  nothing complains about licence and spawns
+pass  nothing complains about saving
+pass  nothing complains about the 5AT's own library
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  running without oil wears the machinery, running with oil hardly does   half a minute at 100 km/h: 101.40 with oil, 1062.3 without
+pass  save and reload: pressure, water, fire, battery and breakers come back
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  tender wheels can be damaged and repaired   body 8000, wheels 1000, machinery 0
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's simulation controller is there
+pass  the licence has a picture   256 x 256
+pass  the licence mod reads the licence the locomotive asks for   "WARDALE5AT", $75000; tender asks for ""
+pass  the mod asks for CCL and Custom Licenses; Skin Manager is optional
+pass  the older save loads without complaint
+pass  two minutes after a reload it is still in steam   17.5 bar, 0 lit main
+pass  waits on tracks the game knows   CitySouth with PROTO5AT_tender; CityWest with PROTO5AT_tender
+
+== drive
+90 passed, 0 failed
+pass  350 tonnes on the level: 10 km/h at 13.3 s, 30 km/h at 35.0 s, 60 km/h at 74.2 s, 90 km/h at 127.0 s, 120 km/h at 208.6 s   then 149.1 km/h, 11.3 bar, exhaust 3.9, 28.1 beats/s, water 60.6%, 0 lit main
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  MAIN, the only switched breaker, cuts every electrical load   693 W with everything on
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  a new loco stands cold and switched off
+pass  a proved main flame does not need the battery   0 lit main
+pass  a shut damper puts the fire out   4 out
+pass  cold start: purge, ignition and a proved starter flame   4.3 s, 3 lit
+pass  injector fills the boiler and stops   74.6% to 77.0% in 30 s
+pass  it stays out, and a fresh start lights it again   3 lit main
+pass  low water shuts the burner down   60.0% water, 4 out
+pass  nothing complains about breakers, fuel and air
+pass  nothing complains about the 5AT's own library
+pass  nothing complains during a start
+pass  nothing complains on the road
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  save and reload with a hot main flame   pressure 21.2 -> 21.1, water 76.9% -> 76.7%, 0 lit main
+pass  save and reload with a hot main flame, tender joining half a second later   pressure 21.2 -> 21.1, water 76.9% -> 76.7%, 0 lit main
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  steam to 3 bar on the starter   106.3 s, battery 99.9%
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the batteries last a long shift of lights and two hours of fans   engine and tender hold 10000 Wh: lights at both ends 1163 min (515 W), fans on full 381 min (1563 W), MAIN on and nothing else 349.1 h (15 W)
+pass  the dynamo carries lights and fans and still charges   +35404 W over
+pass  the file opens
+pass  the game's simulation controller is there
+pass  the hooter breaks into its overtone only at full pull with 14 bar or more on the gauge   full pull at 12.0 bar 0.80, most of a pull at 14.3 bar 0.80, full pull 1.00 (overtone from .89)
+pass  the hooter falls silent when the handle is let go
+pass  the hooter has its four sounds, each on a player of its own   5at_hooter_note_loop 5at_hooter_overtone_loop 5at_hooter_steam_loop 5at_hooter_speak_loop
+pass  the hooter is silent when shut, steam comes before the note
+pass  the hooter reads pitch first and loudness second   fiveATHooterPitch.MUL_OUT fiveATHooterDrive.MUL_OUT
+pass  the hooter's pitch rises with the pull   407, 430, 439, 445 Hz at 14.5 bar
+pass  the main burner lights, and stays lit when the starter is switched off   0 lit main
+pass  the safety valves hold   21.2 bar
+pass  the tender fuel master shuts everything off   4 out
+pass  working pressure   365.9 s from cold; battery 99.9% after the start, 100.0% now with the dynamo running
+
+== flame
+78 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  battery runs flat, atomiser a quarter open   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.4 bar, 0 km/h
+pass  battery runs flat, coasting at 60 km/h, regulator shut   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 21.0 bar, 50 km/h
+pass  battery runs flat, damper nearly shut   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.06, 15.2 bar, 0 km/h
+pass  battery runs flat, pulling at 100 km/h   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 3.98, 16.1 bar, 117 km/h
+pass  battery runs flat, pulling at 40 km/h   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 2.95, 19.2 bar, 70 km/h
+pass  battery runs flat, pulling at 60 km/h with the starter still running   3 lit main before, 0 lit main two minutes after, MAIN tripped, air 3.28, 17.8 bar, 87 km/h
+pass  battery runs flat, standing at 4 bar   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 8.4 bar, 0 km/h
+pass  battery runs flat, standing, a small fire   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 16.2 bar, 0 km/h
+pass  battery runs flat, standing, fans off   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.0 bar, 0 km/h
+pass  battery runs flat, standing, fans on   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.2 bar, 0 km/h
+pass  battery runs flat, standing, full oil   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.9 bar, 0 km/h
+pass  battery runs flat, starter still running   3 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 19.7 bar, 0 km/h
+pass  battery runs flat, time steps of 100 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.3 bar, 0 km/h
+pass  battery runs flat, time steps of 200 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.3 bar, 0 km/h
+pass  battery runs flat, time steps of 5 ms   0 lit main before, 0 lit main two minutes after, MAIN tripped, air 0.60, 18.2 bar, 0 km/h
+pass  nothing complains about the 5AT's own library
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's simulation controller is there
+
+== flameback
+74 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  nothing complains about the 5AT's own library
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  save and reload in steam with MAIN out   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 0.0 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 0.5 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with MAIN out, tender 3.0 s late   0 lit main, 15.7 -> 16.2 bar, MAIN out, charge 11.981 MJ
+pass  save and reload in steam with a flat battery   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 0.0 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 0.5 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  save and reload in steam with a flat battery, tender 3.0 s late   0 lit main, 15.8 -> 16.3 bar, MAIN out, charge 0.000 MJ
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's simulation controller is there
+pass  with the battery flat the dynamo charges it again, MAIN goes back in and the fire stays lit   55.6 Wh in two minutes, MAIN in, fans turning, 0 lit main
+
+== flameout
+70 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  flat battery: an empty tender still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: closing the atomiser still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: closing the damper still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: closing the oil feed still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  flat battery: the tender fuel master still puts the fire out   4 out, burning before True (0 lit main, oil 0.400, buffer 0.258, charge 8.407791E-45), out within 10 s True
+pass  nothing complains about flat batteries
+pass  nothing complains about the 5AT's own library
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the electric starter alone, without steam, does need the battery   4 out
+pass  the file opens
+pass  the game's simulation controller is there
+
+== fuzz
+65 passed, 0 failed
+pass  CCL finds the 5 paints
+pass  CCL's own check of 106 parts at load
+pass  PROTO5AT body: all settings of 426 parts survive loading
+pass  PROTO5AT cab: all settings of 229 parts survive loading
+pass  PROTO5AT outside controls: all settings of 62 parts survive loading
+pass  PROTO5AT sounds: 42 parts become the game's own, all 27 links between them kept
+pass  PROTO5AT sounds: all settings of 80 parts survive loading
+pass  PROTO5AT: 155 simulation parts in order
+pass  PROTO5AT: 213 addresses used by the converted parts all exist (305 ports, 9 fuses)
+pass  PROTO5AT: 777 parts become the game's own, all 836 links between them kept
+pass  PROTO5AT: CCL step BogieProcessor
+pass  PROTO5AT: CCL step BufferProcessor
+pass  PROTO5AT: CCL step CabooseDeviceProcessor
+pass  PROTO5AT: CCL step ColliderProcessor
+pass  PROTO5AT: CCL step ControlsProcessor
+pass  PROTO5AT: CCL step CouplerProcessor
+pass  PROTO5AT: CCL step ExternalInteractableProcessor
+pass  PROTO5AT: CCL step GrabberProcessor
+pass  PROTO5AT: CCL step InfoPlateProcessor
+pass  PROTO5AT: CCL step LabelProcessor
+pass  PROTO5AT: CCL step MaterialProcessor
+pass  PROTO5AT: CCL step MiscProcessor
+pass  PROTO5AT: CCL step ObjectInstancerProcessor
+pass  PROTO5AT: CCL step OilingPointsProcessor
+pass  PROTO5AT: CCL step ProxyScriptProcessor
+pass  PROTO5AT: CCL step ShaderProcessor
+pass  PROTO5AT: CCL step SimulationProcessor
+pass  PROTO5AT: saved settings unpack
+pass  PROTO5AT: the game builds the simulation
+pass  PROTO5AT: the sounds convert
+pass  PROTO5AT: the vehicle type converts
+pass  PROTO5AT_tender body: all settings of 194 parts survive loading
+pass  PROTO5AT_tender outside controls: all settings of 43 parts survive loading
+pass  PROTO5AT_tender: 13 simulation parts in order
+pass  PROTO5AT_tender: 178 parts become the game's own, all 231 links between them kept
+pass  PROTO5AT_tender: 35 addresses used by the converted parts all exist (24 ports, 2 fuses)
+pass  PROTO5AT_tender: CCL step BogieProcessor
+pass  PROTO5AT_tender: CCL step BufferProcessor
+pass  PROTO5AT_tender: CCL step CabooseDeviceProcessor
+pass  PROTO5AT_tender: CCL step ColliderProcessor
+pass  PROTO5AT_tender: CCL step ControlsProcessor
+pass  PROTO5AT_tender: CCL step CouplerProcessor
+pass  PROTO5AT_tender: CCL step ExternalInteractableProcessor
+pass  PROTO5AT_tender: CCL step GrabberProcessor
+pass  PROTO5AT_tender: CCL step InfoPlateProcessor
+pass  PROTO5AT_tender: CCL step LabelProcessor
+pass  PROTO5AT_tender: CCL step MaterialProcessor
+pass  PROTO5AT_tender: CCL step MiscProcessor
+pass  PROTO5AT_tender: CCL step ObjectInstancerProcessor
+pass  PROTO5AT_tender: CCL step OilingPointsProcessor
+pass  PROTO5AT_tender: CCL step ProxyScriptProcessor
+pass  PROTO5AT_tender: CCL step ShaderProcessor
+pass  PROTO5AT_tender: CCL step SimulationProcessor
+pass  PROTO5AT_tender: saved settings unpack
+pass  PROTO5AT_tender: the game builds the simulation
+pass  PROTO5AT_tender: the vehicle type converts
+pass  nothing complains about the 5AT's own library
+pass  nothing complains during random driving
+pass  pack, vehicles, liveries, display and page (13): all settings of 13 parts survive loading
+pass  random driving finds no fault in fire, power and water   0 faults in 4 drives
+pass  stand-ins ready, CCL has listed the game's sounds, materials and meshes
+pass  the 5AT's own Burner part installs
+pass  the 5AT's own OriginalAudio part installs
+pass  the file opens
+pass  the game's simulation controller is there
+
+== the same new checks on the previous build (build-1.3.0-hooterA): they must fail there
+FAIL  both number boards of the engine hang where they belong   (1.32, 1.95, -3.00) (-1.32, 1.95, -3.00)
+FAIL  both number boards of the tender hang where they belong   (1.32, 2.75, 0.50) (-1.32, 2.75, 0.50)
+FAIL  the vehicle file holds exactly the game's five paints   DVRT, DVRT_New, Null
+FAIL  engine painted Relic_Rusty all over   274 of 274 wrong
+FAIL  engine painted Relic all over   274 of 274 wrong
+FAIL  engine painted Relic_Rusty all over   274 of 274 wrong
+FAIL  the game's radio and cans accept all five paints on the engine
+FAIL  tender painted Relic_Rusty all over   50 of 50 wrong
+FAIL  tender painted Relic all over   50 of 50 wrong
+FAIL  tender painted Relic_Rusty all over   50 of 50 wrong
+FAIL  the game's radio and cans accept all five paints on the tender
+FAIL  with Skin Manager DVRT_New on the engine looks as it does without   822 differences on 274 surfaces: 5AT_engine_surface_DetailNormalMapScale 0.40 not 0.15; 5AT_engine_surface_DetailAlbedoMap oldpaint_a not 5AT098_detail_albedo; 5AT_engine_surface_DetailN
+FAIL  with Skin Manager Null on the engine looks as it does without   393 differences on 274 surfaces: 5AT_cab_surface_MainTex 5AT_cab_albedo not 5AT_cab_albedo; 5AT_cab_surface_BumpMap 5AT_cab_normal not 5AT_cab_normal; 5AT_cab_surface_MetallicGlossMap 5AT_ca
+FAIL  with Skin Manager DVRT_New on the tender looks as it does without   150 differences on 50 surfaces: 5AT_tender_surface_DetailNormalMapScale 0.40 not 0.15; 5AT_tender_surface_DetailAlbedoMap oldpaint_a not 5AT098_detail_albedo; 5AT_tender_surface_DetailNo
+FAIL  the ten paints handed to Skin Manager look like the built-in ones
+
+== ladders, cab, teleport, reach (W13Access.Run)
+83 passed, 0 failed

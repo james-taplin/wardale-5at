@@ -6,7 +6,7 @@ This is the 1.2 source carried forward to 1.3. The 1.2 release itself is untouch
 - **Where things stand:** the top entry of `../HANDOFF.md`
 - **Where the numbers come from:** `MEASUREMENTS.md`
 - **Build, test and draw:** `tools/w13.sh` (run it without arguments for a list). `Build.ps1` still works.
-- **New shapes** come from `Model/*.py` and are placed by `UnityProject/Assets/Editor/W13Parts.cs`. **Paint** comes from `paint/` (order: `tools/w13.sh gear`, `paint/bake.sh`, `paint/all.sh`; which piece wears which patch of the sheet is kept in `Model/patches.tsv`), **sound** from
+- **New shapes** come from `Model/*.py` and are placed by `UnityProject/Assets/Editor/W13Parts.cs`. **Paint** comes from `paint/` (order: `tools/w13.sh gear`, `paint/bake.sh`, `paint/adopt.py` for DVRT New, `paint/all.sh`; which piece wears which patch of the sheet is kept in `Model/patches.tsv`), **sound** from
   `audio/`, **catalogue pages** from `page/`. `Model/Wardale 5AT 1.2.blend` does not contain the 1.3 shapes.
 - `W13_ONLY=Helper,Paints` (or `Helper,Drive`, or `Helper,Extras,Care`) before `tools/w13.sh rehearse` runs one part of the test, so parts can run side by side.
 
@@ -22,7 +22,7 @@ The rest of this page was written for 1.2 and still holds.
 | Car identities, liveries, simulation, brakes, HUD, catalogue and paint definitions | **Wardale 5AT → Select car pack configuration**, then follow its Inspector references |
 | Running gear and reverser animation curves and blend trees | `UnityProject/Assets/Wardale5AT/AnimationSource` |
 | Parametric running gear design and original baked rig | `Model/Original running gear rig.blend`, `kin.py`, `design.py` and `Rig data` |
-| Both built-in 2K liveries and the runtime paint registration files | `ModData/BuiltinPaints` |
+| The five built-in paints as Skin Manager reads them (engine and tender) | `ModData/BuiltinPaints` |
 | Both optional 4K artwork liveries | `Painting/Optional Artwork 4K` |
 | All embedded paint, detail, normal and AO maps | `Painting/Embedded maps` and `Painting/Texture index.json` |
 | Shading and geometry AO | `UnityProject/Assets/Wardale5AT/Shaders` |

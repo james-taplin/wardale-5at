@@ -7,7 +7,13 @@ new boiler smokebox chimney dome and feed heaters drawn to the 5at elevation wit
 new rods valve gear slidebars and cylinders on the 1.2 wheels with correct motion and no parts passing through each other
 new cab detail with pipework burner front floor framing tools and seats
 seats further back and the driver side seat folded down
-dvrt dvrt new and primer repainted for engine tender and cab
+all five of the game's paints for engine tender and cab
+dvrt and primer repainted
+dvrt new is now gloss black
+demo new is the blue
+demo old is the blue worn out and rusty down to the frames
+paints look the same with and without skin manager
+number boards moved low on the cab side and over the rear tender bogie
 cab interior now follows the paint
 lamp properly mounted on the smokebox door
 slanted window pane ahead of each cab side window

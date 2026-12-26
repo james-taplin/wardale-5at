@@ -16535,7 +16535,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2068659043804493727}
   m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
-  m_LocalPosition: {x: -1.315, y: 1.95, z: -3}
+  m_LocalPosition: {x: -1.315, y: 1.58, z: -3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 338578897196598485}
@@ -31783,6 +31783,12 @@ GameObject:
   - component: {fileID: 7018784021289309317}
   - component: {fileID: 6342863492311310863}
   - component: {fileID: 6552298325774291064}
+  - component: {fileID: 5437229646503249224}
+  - component: {fileID: 5326425673190311371}
+  - component: {fileID: 3585759748039624907}
+  - component: {fileID: 877099069626179943}
+  - component: {fileID: 5000272637002812559}
+  - component: {fileID: 7516405910624438509}
   m_Layer: 0
   m_Name: PROTO5AT_template
   m_TagString: Untagged
@@ -32297,6 +32303,12 @@ MonoBehaviour:
   targetArea: 0
   Sets:
   - {fileID: 6032904611010789780}
+  - {fileID: 5437229646503249224}
+  - {fileID: 5326425673190311371}
+  - {fileID: 3585759748039624907}
+  - {fileID: 877099069626179943}
+  - {fileID: 5000272637002812559}
+  - {fileID: 7516405910624438509}
   buttonRender: 0
 --- !u!114 &6032904611010789780
 MonoBehaviour:
@@ -34032,6 +34044,396 @@ MonoBehaviour:
   affectedGosLengths: 04000000860000003b0000001200000046000000050000000300000003000000010000000300000003000000050000000700000001000000010000000100000001000000010000000100000001000000010000000400000011000000070000000000000001000000010000000100000002000000010000000200000001000000010000000100000003000000010000000100000001000000010000000100000001000000010000001c0000000700000001000000
   go2replace: []
   replaceFabs: []
+--- !u!114 &5437229646503249224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: 26dd4edb2af7f0a439f9722fbda4bfb1, type: 2}
+  Replacements:
+  - Renderer: {fileID: 2941439356669651421}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5821894033667167614}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4562074998057634598}
+    MaterialIndex: 0
+  - Renderer: {fileID: 7764686273099409740}
+    MaterialIndex: 0
+  - Renderer: {fileID: 7229583589365615599}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3578576394585582372}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1592089802573469529}
+    MaterialIndex: 0
+  - Renderer: {fileID: 900499746454700258}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5482599603087372936}
+    MaterialIndex: 0
+  - Renderer: {fileID: 8421857542059734348}
+    MaterialIndex: 0
+  - Renderer: {fileID: 236739456826945680}
+    MaterialIndex: 0
+  - Renderer: {fileID: 526595746141860381}
+    MaterialIndex: 0
+  - Renderer: {fileID: 9076370433445368944}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1215074277314556743}
+    MaterialIndex: 0
+  - Renderer: {fileID: 8666555036468897767}
+    MaterialIndex: 0
+  - Renderer: {fileID: 323851036741107984}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2370062041922028773}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6887471066360475590}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6882272216294841580}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5176887002303488001}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5386225000943748687}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2513196265175289951}
+    MaterialIndex: 0
+  - Renderer: {fileID: 441878660242708350}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3955006894747344163}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1525144676040509555}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3371058070409707850}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5921790875483632132}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6666632853886634911}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2808895140661504964}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5157516586121735491}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5710571303707485704}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4541143658251355115}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5353064773923900554}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5430609377683336862}
+    MaterialIndex: 0
+  - Renderer: {fileID: 772072524706358157}
+    MaterialIndex: 0
+  - Renderer: {fileID: 872759933463744981}
+    MaterialIndex: 0
+  - Renderer: {fileID: 9026015904011884389}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3257915997461483577}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1376291163200226242}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6566892528498640277}
+    MaterialIndex: 0
+  - Renderer: {fileID: 770544190013270524}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1883959490724220316}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4553710696807953907}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4215512526384267573}
+    MaterialIndex: 0
+  - Renderer: {fileID: 171894878321654701}
+    MaterialIndex: 0
+  - Renderer: {fileID: 8048626827483845252}
+    MaterialIndex: 0
+  - Renderer: {fileID: 7704350081381695377}
+    MaterialIndex: 0
+  - Renderer: {fileID: 9198510972086795231}
+    MaterialIndex: 0
+  - Renderer: {fileID: 7311852586974460294}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2458451164511274389}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1908299464363199677}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2973480977740036851}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4714317891008317446}
+    MaterialIndex: 0
+  - Renderer: {fileID: 312730690189467603}
+    MaterialIndex: 0
+  - Renderer: {fileID: 341035448612600374}
+    MaterialIndex: 0
+  - Renderer: {fileID: 5272466405306362923}
+    MaterialIndex: 0
+  - Renderer: {fileID: 965325881953539693}
+    MaterialIndex: 0
+  - Renderer: {fileID: 823967733604078378}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3018595813474887234}
+    MaterialIndex: 0
+  _renderers:
+  - {fileID: 2941439356669651421}
+  - {fileID: 5821894033667167614}
+  - {fileID: 4562074998057634598}
+  - {fileID: 7764686273099409740}
+  - {fileID: 7229583589365615599}
+  - {fileID: 3578576394585582372}
+  - {fileID: 1592089802573469529}
+  - {fileID: 900499746454700258}
+  - {fileID: 5482599603087372936}
+  - {fileID: 8421857542059734348}
+  - {fileID: 236739456826945680}
+  - {fileID: 526595746141860381}
+  - {fileID: 9076370433445368944}
+  - {fileID: 1215074277314556743}
+  - {fileID: 8666555036468897767}
+  - {fileID: 323851036741107984}
+  - {fileID: 2370062041922028773}
+  - {fileID: 6887471066360475590}
+  - {fileID: 6882272216294841580}
+  - {fileID: 5176887002303488001}
+  - {fileID: 5386225000943748687}
+  - {fileID: 2513196265175289951}
+  - {fileID: 441878660242708350}
+  - {fileID: 3955006894747344163}
+  - {fileID: 1525144676040509555}
+  - {fileID: 3371058070409707850}
+  - {fileID: 5921790875483632132}
+  - {fileID: 6666632853886634911}
+  - {fileID: 2808895140661504964}
+  - {fileID: 5157516586121735491}
+  - {fileID: 5710571303707485704}
+  - {fileID: 4541143658251355115}
+  - {fileID: 5353064773923900554}
+  - {fileID: 5430609377683336862}
+  - {fileID: 772072524706358157}
+  - {fileID: 872759933463744981}
+  - {fileID: 9026015904011884389}
+  - {fileID: 3257915997461483577}
+  - {fileID: 1376291163200226242}
+  - {fileID: 6566892528498640277}
+  - {fileID: 770544190013270524}
+  - {fileID: 1883959490724220316}
+  - {fileID: 4553710696807953907}
+  - {fileID: 4215512526384267573}
+  - {fileID: 171894878321654701}
+  - {fileID: 8048626827483845252}
+  - {fileID: 7704350081381695377}
+  - {fileID: 9198510972086795231}
+  - {fileID: 7311852586974460294}
+  - {fileID: 2458451164511274389}
+  - {fileID: 1908299464363199677}
+  - {fileID: 2973480977740036851}
+  - {fileID: 4714317891008317446}
+  - {fileID: 312730690189467603}
+  - {fileID: 341035448612600374}
+  - {fileID: 5272466405306362923}
+  - {fileID: 965325881953539693}
+  - {fileID: 823967733604078378}
+  - {fileID: 3018595813474887234}
+  _indexes: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  buttonRender: 0
+--- !u!114 &5326425673190311371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: f63f5a9b4b3355141bf151daab79d96b, type: 2}
+  Replacements:
+  - Renderer: {fileID: 6506450255963219840}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1465475493030201932}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3183940520132265927}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6565220499291709896}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2269735849178153988}
+    MaterialIndex: 0
+  - Renderer: {fileID: 287105757171265694}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3074432454727312213}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4784698721664292856}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1857312069913528713}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3142643440516374489}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2449429064719156917}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6706301139404567495}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3625866330102035588}
+    MaterialIndex: 0
+  - Renderer: {fileID: 656002179729233048}
+    MaterialIndex: 0
+  - Renderer: {fileID: 7214777326187807599}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4124423759647949502}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4590853536797739479}
+    MaterialIndex: 0
+  - Renderer: {fileID: 3730785530173605595}
+    MaterialIndex: 0
+  _renderers:
+  - {fileID: 6506450255963219840}
+  - {fileID: 1465475493030201932}
+  - {fileID: 3183940520132265927}
+  - {fileID: 6565220499291709896}
+  - {fileID: 2269735849178153988}
+  - {fileID: 287105757171265694}
+  - {fileID: 3074432454727312213}
+  - {fileID: 4784698721664292856}
+  - {fileID: 1857312069913528713}
+  - {fileID: 3142643440516374489}
+  - {fileID: 2449429064719156917}
+  - {fileID: 6706301139404567495}
+  - {fileID: 3625866330102035588}
+  - {fileID: 656002179729233048}
+  - {fileID: 7214777326187807599}
+  - {fileID: 4124423759647949502}
+  - {fileID: 4590853536797739479}
+  - {fileID: 3730785530173605595}
+  _indexes: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  buttonRender: 0
+--- !u!114 &3585759748039624907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: 47401c5af31ab8342afd90e9494c22aa, type: 2}
+  Replacements:
+  - Renderer: {fileID: 3935621916333581806}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2238579180353425759}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4723762428006751409}
+    MaterialIndex: 0
+  _renderers:
+  - {fileID: 3935621916333581806}
+  - {fileID: 2238579180353425759}
+  - {fileID: 4723762428006751409}
+  _indexes: 000000000000000000000000
+  buttonRender: 0
+--- !u!114 &877099069626179943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: c60a8e745b0ee9843b6fb22e4b8c8661, type: 2}
+  Replacements:
+  - Renderer: {fileID: 8224186529994324383}
+    MaterialIndex: 0
+  - Renderer: {fileID: 8089264935539465622}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2424148539750690987}
+    MaterialIndex: 0
+  _renderers:
+  - {fileID: 8224186529994324383}
+  - {fileID: 8089264935539465622}
+  - {fileID: 2424148539750690987}
+  _indexes: 000000000000000000000000
+  buttonRender: 0
+--- !u!114 &5000272637002812559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: 3ee3e344c1d7daf43ba18c6f2e546098, type: 2}
+  Replacements:
+  - Renderer: {fileID: 8659347196039539162}
+    MaterialIndex: 1
+  - Renderer: {fileID: 1198530156178530509}
+    MaterialIndex: 1
+  - Renderer: {fileID: 953728847639524601}
+    MaterialIndex: 1
+  - Renderer: {fileID: 7267325753916962591}
+    MaterialIndex: 1
+  - Renderer: {fileID: 6977950666838526269}
+    MaterialIndex: 1
+  - Renderer: {fileID: 3303171334348894962}
+    MaterialIndex: 1
+  _renderers:
+  - {fileID: 8659347196039539162}
+  - {fileID: 1198530156178530509}
+  - {fileID: 953728847639524601}
+  - {fileID: 7267325753916962591}
+  - {fileID: 6977950666838526269}
+  - {fileID: 3303171334348894962}
+  _indexes: 010000000100000001000000010000000100000001000000
+  buttonRender: 0
+--- !u!114 &7516405910624438509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882729084554616862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1676634044, guid: b247489fc36790c41b197410cd8386d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OriginalMaterial: {fileID: 2100000, guid: b398c490efb68234e964369a0d89e1b7, type: 2}
+  Replacements:
+  - Renderer: {fileID: 7354134749945114992}
+    MaterialIndex: 0
+  - Renderer: {fileID: 6480891576147902807}
+    MaterialIndex: 0
+  - Renderer: {fileID: 2949408233721832672}
+    MaterialIndex: 0
+  - Renderer: {fileID: 1317476920045876782}
+    MaterialIndex: 0
+  - Renderer: {fileID: 4045003836537034293}
+    MaterialIndex: 0
+  - Renderer: {fileID: 175903894612117064}
+    MaterialIndex: 0
+  - Renderer: {fileID: 700103060943683754}
+    MaterialIndex: 0
+  _renderers:
+  - {fileID: 7354134749945114992}
+  - {fileID: 6480891576147902807}
+  - {fileID: 2949408233721832672}
+  - {fileID: 1317476920045876782}
+  - {fileID: 4045003836537034293}
+  - {fileID: 175903894612117064}
+  - {fileID: 700103060943683754}
+  _indexes: 00000000000000000000000000000000000000000000000000000000
+  buttonRender: 0
 --- !u!1 &3899151690024549419
 GameObject:
   m_ObjectHideFlags: 0
@@ -44926,7 +45328,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5436697952167626876}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.315, y: 1.95, z: -3}
+  m_LocalPosition: {x: 1.315, y: 1.58, z: -3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 5380749432058135162}
