@@ -23,8 +23,11 @@
 - **Build:** `development-1.3/build-1.3.0-paints` (not in Git), version still 1.3.0. SHA-256: ccl_bundle
   b38434261e5a95f68a25f8d024b5c999678d641cb4d5b22da5679342398e8359, library 1445b95c3c96259abd50abd8fbe6a64d0126bdd2053842b81d055a7c6557da61.
 - **Installed:** yes, 26 December 2026, at James's word; every file matches the build. The one it replaced is `build-1.3.0-hooterA`. **Played:** not yet.
-- **ZIP, pushed, published:** no. The 1.3.0 on GitHub has the old hooter and three paints.
-- **Next:** James's verdict in the game; then a new ZIP and, at James's word only, push and release. The other extra skins stay paused.
+- **ZIP:** `deliveries/5AT Release 1.3.0 five paints/Wardale_5AT_1.3.0.zip` (not in Git), SHA-256 d2ccfcf93b49b752ce6b88e313547fbcffa05499252e3e8230bd89849f5a979e.
+- **Pushed and released on GitHub:** yes, 26 December 2026, at James's word. The ZIP on release `v1.3.0` was replaced and its notes brought up to date; the public download was
+  fetched again and matches. The tag was not moved: it still marks the first 1.3.0 (`fa582b5`). The source of this ZIP is `e05635e`, as the notes say.
+- **Nexus:** James uploads there; not known to be done.
+- **Next:** James's verdict in the game. The other extra skins stay paused.
 
 ## 25 December 2026 — new hooter in 1.3.0
 
@@ -35,7 +38,7 @@
 - **Checked outside the game:** all tests pass, a 1.2 save included (`development-1.3/evidence/hooter-1.3.0-2026-12-25.txt`). In the saved prefabs only the hooter changed.
 - **Installed:** yes, 25 December 2026, at James's word; every file matches the build. The one it replaced is `build-1.3.0`. **Played:** not yet.
 - **ZIP:** `deliveries/5AT Release 1.3.0 new hooter/Wardale_5AT_1.3.0.zip`, SHA-256 9b46fd2cf063bfd42aece1af1d22f6dfa8bec38037f98c69c76446626668110b.
-- **Pushed, published:** no. The 1.3.0 on GitHub still has the old hooter.
+- **Pushed, published:** not on its own; it went out with the five paints on 26 December 2026.
 
 ## 24 December 2026, night — 1.3.0 released on GitHub
 
